@@ -150,8 +150,8 @@ $$
 $$
 
 where $\Theta$ is the angle between $\hat m$ and $\hat n$. So the sphere
-doubles angles: orthogonal states, with overlap $0$, sit at opposite
-points, $\Theta = 180°$; a state at $45°$ to $|u\rangle$ in
+doubles angles. Orthogonal states, with overlap $0$, sit at opposite
+points, $\Theta = 180°$. A state at $45°$ to $|u\rangle$ in
 $\mathbb C^2$, such as $|r\rangle$ with $|\langle u | r \rangle| = \cos 45°$,
 sits on the equator, at $90°$ from the pole. This is half of what
 [*States Are Vectors*](/quantum/states-are-vectors/) promised when it
