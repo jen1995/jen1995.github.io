@@ -1,0 +1,445 @@
+---
+title: "The Qubit and the Bloch Sphere"
+date: 2026-11-17
+draft: true
+tags: ["quantum", "math"]
+summary: "Every state of a spin is a point on a sphere, and the point is the direction along which the state answers +1 with certainty. Counting the parameters of a state gives two angles; the averages of the three Pauli matrices are the coordinates of the point; the spin along any axis is n·σ, derived from the first post's cosine; the probability of +1 is cos²(Θ/2), because the sphere doubles the angles of the state space; and each Pauli matrix, applied to a state, turns the sphere by 180°."
+math: true
+weight: 53
+---
+
+By now the spin of the first post has a full mathematical description:
+its states are unit vectors of $\mathbb C^2$
+([*States Are Vectors*](/quantum/states-are-vectors/)), its measurable
+quantities are Hermitian operators, the three Pauli matrices among them
+([*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y)),
+and a measurement projects a state onto a definite state
+([*What a Measurement Does*](/quantum/what-a-measurement-does/)). One
+item of the
+[first post's wishlist](/quantum/the-apparatus-and-the-arrow/#the-wishlist)
+is still open, item 5: *geometry must enter*. The apparatus has an arrow
+that points in ordinary space, and the one number the experiments gave
+us, $\langle \sigma \rangle = \cos\theta$, is about the angle between two
+such arrows. The states, on the other hand, live in $\mathbb C^2$. This
+post builds the dictionary between the two: every state of the spin is a
+point on an ordinary sphere, and the point is the direction of an
+arrow.
+
+A system whose states form a two-dimensional complex space is called a
+**qubit**. The spin is one; a photon's polarization and an atom with two
+relevant levels are others. Everything below holds for any qubit; for
+the spin, as this post shows, the states also correspond to directions
+in the lab.
+
+## Two angles are enough
+
+A state of the spin is $|\psi\rangle = a\,|u\rangle + b\,|d\rangle$
+with two complex coordinates. Write each of them in polar form,
+
+$$
+a = |a|\, e^{i\alpha}, \qquad b = |b|\, e^{i\beta} ,
+$$
+
+which gives four real numbers: $|a|$, $|b|$, $\alpha$ and $\beta$. Two
+conditions remove two of them.
+
+**Unit length.** The condition $|a|^2 + |b|^2 = 1$ says that the point
+$(|a|, |b|)$ lies on the unit circle, and both numbers are not
+negative, so it lies on the quarter of the circle in the first quadrant.
+Any such point can be written with one angle:
+
+$$
+|a| = \cos\tfrac{\theta}{2}, \qquad |b| = \sin\tfrac{\theta}{2}, \qquad 0 \le \theta \le \pi .
+$$
+
+**Global phase.** Multiplying the state by a number $e^{i\gamma}$
+[changes nothing measurable](/quantum/states-are-vectors/#global-phase).
+Take $\gamma = -\alpha$:
+
+$$
+e^{-i\alpha} |\psi\rangle = |a|\, |u\rangle + |b|\, e^{i(\beta - \alpha)} |d\rangle .
+$$
+
+Only the difference of the two phases remains. Call it
+$\varphi = \beta - \alpha$, and the state takes the form
+
+$$
+|\psi\rangle = \cos\tfrac{\theta}{2}\, |u\rangle + e^{i\varphi} \sin\tfrac{\theta}{2}\, |d\rangle , \qquad 0 \le \theta \le \pi , \quad 0 \le \varphi \lt 2\pi .
+$$
+
+Two real numbers, $\theta$ and $\varphi$, describe every state of the
+spin. A direction in ordinary space is also described by two angles, and
+the rest of the post connects the two. Why the angle is written as
+$\theta/2$ will become clear in the next section.
+
+The angle $\varphi$ is the relative phase between the two coordinates.
+It is the same phase that, in
+[*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y),
+ran around a circle and took the values $0$, $\pi/2$, $\pi$ and
+$3\pi/2$ at the states $|r\rangle$, $|i\rangle$, $|l\rangle$ and
+$|o\rangle$.
+
+## The Bloch sphere
+
+Read $\theta$ and $\varphi$ as the spherical angles of a unit vector in
+ordinary space: $\theta$ measured from the $z$ axis, $\varphi$ around it
+from the $x$ axis.
+
+> **The Bloch sphere.** The state
+> $\cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$
+> corresponds to the point
+> $\hat n = (\sin\theta\cos\varphi,\ \sin\theta\sin\varphi,\ \cos\theta)$
+> of the unit sphere, called its **Bloch vector**. Every state has one
+> point, and every point has one state, up to a global phase.
+
+The six states we know land on the six ends of the axes:
+
+| state | $\theta$ | $\varphi$ | Bloch vector |
+|---|---|---|---|
+| $\lvert u\rangle$ | $0$ | any | $+z$ |
+| $\lvert d\rangle$ | $\pi$ | any | $-z$ |
+| $\lvert r\rangle = \tfrac{1}{\sqrt 2}(\lvert u\rangle + \lvert d\rangle)$ | $\pi/2$ | $0$ | $+x$ |
+| $\lvert l\rangle = \tfrac{1}{\sqrt 2}(\lvert u\rangle - \lvert d\rangle)$ | $\pi/2$ | $\pi$ | $-x$ |
+| $\lvert i\rangle = \tfrac{1}{\sqrt 2}(\lvert u\rangle + i\lvert d\rangle)$ | $\pi/2$ | $\pi/2$ | $+y$ |
+| $\lvert o\rangle = \tfrac{1}{\sqrt 2}(\lvert u\rangle - i\lvert d\rangle)$ | $\pi/2$ | $3\pi/2$ | $-y$ |
+
+<details>
+<summary>Computing the table</summary>
+
+Compare each state with
+$\cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$.
+
+**The poles.** For $|u\rangle$ the coefficient of $|u\rangle$ is $1$, so
+$\cos\tfrac{\theta}{2} = 1$ and $\theta = 0$; then
+$\sin\tfrac{\theta}{2} = 0$ and $\varphi$ drops out. The Bloch vector is
+$(\sin 0 \cos\varphi,\ \sin 0 \sin\varphi,\ \cos 0) = (0, 0, 1)$. For
+$|d\rangle$ the coefficient of $|u\rangle$ is $0$, so
+$\cos\tfrac{\theta}{2} = 0$ and $\theta = \pi$; the state is then
+$e^{i\varphi}|d\rangle$, which is $|d\rangle$ up to a global phase for
+every $\varphi$. The Bloch vector is $(0, 0, \cos\pi) = (0, 0, -1)$.
+
+**The equator.** The other four states have both coefficients of modulus
+$\tfrac{1}{\sqrt 2}$, so $\cos\tfrac{\theta}{2} = \sin\tfrac{\theta}{2} = \tfrac{1}{\sqrt 2}$
+and $\theta = \pi/2$. Then $e^{i\varphi}$ is the coefficient of
+$|d\rangle$ divided by the coefficient of $|u\rangle$, and the Bloch
+vector is $(\cos\varphi,\ \sin\varphi,\ 0)$:
+
+| state | $e^{i\varphi}$ | $\varphi$ | $(\cos\varphi, \sin\varphi, 0)$ |
+|---|---|---|---|
+| $\lvert r\rangle$ | $1$ | $0$ | $(1, 0, 0)$ |
+| $\lvert l\rangle$ | $-1$ | $\pi$ | $(-1, 0, 0)$ |
+| $\lvert i\rangle$ | $i$ | $\pi/2$ | $(0, 1, 0)$ |
+| $\lvert o\rangle$ | $-i$ | $3\pi/2$ | $(0, -1, 0)$ |
+
+</details>
+
+At the poles $\varphi$ does not matter, because $\sin\tfrac{\theta}{2}$
+or $\cos\tfrac{\theta}{2}$ is zero there. The circle of relative phases
+from *Observables Are Hermitian Operators* is the equator.
+
+![The Bloch sphere: the states |u⟩ and |d⟩ at the poles, |r⟩, |l⟩, |i⟩, |o⟩ on the equator along ±x and ±y, and a general state at polar angle θ and azimuth φ](bloch_sphere.png)
+
+**Why half angles.** The states $|u\rangle$ and $|d\rangle$ are
+orthogonal: in $\mathbb C^2$ they are at $90°$ to each other. On the
+sphere they are at the two poles, $180°$ apart. In general, for two
+states with Bloch vectors $\hat m$ and $\hat n$,
+
+$$
+|\langle \psi_{\hat n} | \psi_{\hat m} \rangle|^2 = \frac{1 + \hat m \cdot \hat n}{2} = \cos^2 \frac{\Theta}{2} ,
+$$
+
+where $\Theta$ is the angle between $\hat m$ and $\hat n$. So the sphere
+doubles angles: orthogonal states, with overlap $0$, sit at opposite
+points, $\Theta = 180°$; a state at $45°$ to $|u\rangle$ in
+$\mathbb C^2$, such as $|r\rangle$, sits on the equator, at $90°$ from
+the pole. This is the dictionary that
+[*States Are Vectors*](/quantum/states-are-vectors/) promised when it
+noted that up and down are opposite in the lab but orthogonal in state
+space.
+
+<details>
+<summary>Proof of the overlap formula</summary>
+
+Write $|\psi_{\hat n}\rangle = \cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$
+and $|\psi_{\hat m}\rangle = \cos\tfrac{\theta'}{2}|u\rangle + e^{i\varphi'}\sin\tfrac{\theta'}{2}|d\rangle$.
+Then
+
+$$
+\langle \psi_{\hat n} | \psi_{\hat m} \rangle = \cos\tfrac{\theta}{2}\cos\tfrac{\theta'}{2} + e^{i(\varphi' - \varphi)} \sin\tfrac{\theta}{2}\sin\tfrac{\theta'}{2} .
+$$
+
+With $A = \cos\tfrac{\theta}{2}\cos\tfrac{\theta'}{2}$,
+$B = \sin\tfrac{\theta}{2}\sin\tfrac{\theta'}{2}$ and
+$\delta = \varphi' - \varphi$, the squared modulus is
+
+$$
+\begin{aligned}
+|A + B e^{i\delta}|^2 &= A^2 + B^2 + 2AB\cos\delta \\
+&= \tfrac12 \big( 1 + \cos\theta\cos\theta' + \sin\theta\sin\theta'\cos\delta \big) ,
+\end{aligned}
+$$
+
+using $\cos^2\tfrac{x}{2} = \tfrac{1 + \cos x}{2}$,
+$\sin^2\tfrac{x}{2} = \tfrac{1 - \cos x}{2}$ and
+$2\sin\tfrac{x}{2}\cos\tfrac{x}{2} = \sin x$. The bracket contains
+$\cos\theta\cos\theta' + \sin\theta\sin\theta'\cos(\varphi' - \varphi)$,
+which is $\hat m \cdot \hat n$ written in spherical angles. The last
+step is $\tfrac{1 + \cos\Theta}{2} = \cos^2\tfrac{\Theta}{2}$.
+
+</details>
+
+![Angles in state space and on the sphere: |u⟩ and |d⟩ are at 90° in the plane of real coordinates and at 180° on the sphere; |r⟩ is at 45° from |u⟩ in the plane and at 90° on the sphere](half_angle.png)
+
+## The averages are the coordinates
+
+The point on the sphere has a physical meaning, and it is found by
+measuring. Take the averages of the three Pauli matrices in the state
+$|\psi\rangle = a|u\rangle + b|d\rangle$, with
+$a = \cos\tfrac{\theta}{2}$ and $b = e^{i\varphi}\sin\tfrac{\theta}{2}$.
+Each matrix is applied first, and then the inner product with
+$|\psi\rangle$ is taken, as in
+[*What a Measurement Does*](/quantum/what-a-measurement-does/).
+
+$$
+\begin{aligned}
+\langle \psi | \sigma_z | \psi \rangle &= |a|^2 - |b|^2 = \cos\theta , \\
+\langle \psi | \sigma_x | \psi \rangle &= a^* b + b^* a = \sin\theta\cos\varphi , \\
+\langle \psi | \sigma_y | \psi \rangle &= -i a^* b + i b^* a = \sin\theta\sin\varphi .
+\end{aligned}
+$$
+
+The first line uses $\cos^2\tfrac{\theta}{2} - \sin^2\tfrac{\theta}{2} = \cos\theta$.
+The other two use $a^* b = \tfrac12 \sin\theta\, e^{i\varphi}$: the sum
+of this number and its conjugate is $\sin\theta\cos\varphi$, and
+$-i$ times their difference is $\sin\theta\sin\varphi$. So
+
+> **The averages are the Bloch vector.** In every state of the spin,
+> the averages of $\sigma_x$, $\sigma_y$ and $\sigma_z$ are the three
+> coordinates of the state's Bloch vector $\hat n$.
+
+The classical model of the first post imagined the spin as an arrow
+$\vec\sigma$ whose components the apparatus would read. The window never
+shows such components, only $\pm 1$. But the *averages* of the three
+readings form exactly such an arrow, of unit length, and it is the
+Bloch vector.
+
+![The averages of three measurements, along x, y and z, in one state: each is a number between −1 and +1, and together they are the coordinates of the Bloch vector of the state](averages_vector.png)
+
+## The spin along any axis
+
+So far the apparatus pointed along $x$, $y$ or $z$. Now point it along
+any unit vector $\hat n$. Which operator $\sigma_{\hat n}$ belongs to
+this measurement? The answer comes from the first post's
+[experiment three](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow):
+a spin prepared with $+1$ along $\hat m$ and measured along $\hat n$
+gives the average $\hat m \cdot \hat n$.
+
+The argument has three steps.
+
+1. **The prepared state.** Call $|\hat m\rangle$ the state of a spin
+   prepared with $+1$ along $\hat m$; the first post prepared such
+   states along any axis. Experiment three with $\hat n$ along $x$, $y$
+   and $z$ says that the averages of $\sigma_x$, $\sigma_y$, $\sigma_z$
+   in $|\hat m\rangle$ are $m_x$, $m_y$, $m_z$. By the last section,
+   the state with these averages is the state with Bloch vector
+   $\hat m$. So the state prepared along $\hat m$ sits on the sphere at
+   the point $\hat m$.
+2. **The averages along $\hat n$.** Experiment three along $\hat n$
+   gives, in every prepared state,
+   $$\langle \hat m | \sigma_{\hat n} | \hat m \rangle = \hat m \cdot \hat n = \sum_k n_k\, m_k = \sum_k n_k \langle \hat m | \sigma_k | \hat m \rangle = \langle \hat m | \hat n \cdot \vec\sigma | \hat m \rangle ,$$
+   where $\hat n \cdot \vec\sigma = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$.
+3. **The operator.** Every state is prepared along some axis, its own
+   Bloch vector. So $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have
+   the same average in every state, and by the
+   [polarization lemma](/quantum/heisenbergs-table/#polarization) two
+   operators with the same averages in every state are equal.
+
+> **The spin along $\hat n$.**
+> $$\sigma_{\hat n} = \hat n \cdot \vec\sigma = \begin{pmatrix} n_z & n_x - i n_y \\ n_x + i n_y & -n_z \end{pmatrix} .$$
+
+**Outcomes.** Square the matrix:
+
+$$
+(\hat n \cdot \vec\sigma)^2 = \begin{pmatrix} n_z^2 + n_x^2 + n_y^2 & 0 \\ 0 & n_x^2 + n_y^2 + n_z^2 \end{pmatrix} = \hat I ,
+$$
+
+since $\hat n$ has unit length. If $\hat n \cdot \vec\sigma\,|v\rangle = \lambda |v\rangle$,
+then $|v\rangle = \lambda^2 |v\rangle$, so $\lambda = \pm 1$. Along every
+axis the window shows $+1$ or $-1$, never anything in between: the
+[first post's](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow)
+"never $0$" now follows from the formula.
+
+**Definite states.** The state with Bloch vector $\hat n$ is the
+eigenvector with eigenvalue $+1$. With
+$\hat n = (\sin\theta\cos\varphi, \sin\theta\sin\varphi, \cos\theta)$,
+the off-diagonal entries are $n_x \mp i n_y = \sin\theta\, e^{\mp i\varphi}$,
+and applying the matrix to
+$(\cos\tfrac{\theta}{2},\ e^{i\varphi}\sin\tfrac{\theta}{2})^{\mathsf T}$
+gives
+
+$$
+\begin{aligned}
+\cos\theta\cos\tfrac{\theta}{2} + \sin\theta\sin\tfrac{\theta}{2} &= \cos\tfrac{\theta}{2} , \\
+e^{i\varphi}\big( \sin\theta\cos\tfrac{\theta}{2} - \cos\theta\sin\tfrac{\theta}{2} \big) &= e^{i\varphi}\sin\tfrac{\theta}{2} ,
+\end{aligned}
+$$
+
+by the formulas for $\cos(\theta - \tfrac{\theta}{2})$ and
+$\sin(\theta - \tfrac{\theta}{2})$. The vector comes back unchanged. The
+eigenvector with eigenvalue $-1$ is orthogonal to it, and by the overlap
+formula orthogonal states sit at opposite points, so it is $-\hat n$.
+
+> **The dictionary.** The point $\hat n$ of the Bloch sphere is the
+> state that gives $+1$ with certainty when the apparatus points along
+> $\hat n$. Its antipode $-\hat n$ is the state that gives $-1$ along
+> the same axis.
+
+![An apparatus with its arrow along a direction n in the lab, and the Bloch sphere: the definite state +1 of this apparatus is the point n, and the definite state −1 is the opposite point −n](axis_dictionary.png)
+
+## The cosine and its half
+
+Now prepare along $\hat m$ and measure along $\hat n$, at an angle
+$\Theta$ between them; the first post called this angle $\theta$, a
+letter that here belongs to the polar angle. By the
+[definition of a measurement](/quantum/what-a-measurement-does/#the-definition),
+the probability of $+1$ is the squared overlap with the definite state
+$|\hat n\rangle$, and the overlap formula of the Bloch sphere section
+gives it at once:
+
+$$
+P(+1) = |\langle \hat n | \hat m \rangle|^2 = \cos^2 \frac{\Theta}{2} , \qquad P(-1) = \sin^2 \frac{\Theta}{2} .
+$$
+
+The average is $P(+1) - P(-1) = \cos\Theta$, the first post's formula.
+The two formulas describe two different things. The cosine of the
+whole angle is the average reading, which the first post saw as the
+classical projection. The squared cosine of half the angle is the
+probability of a single $+1$. An apparatus turned by $90°$ gives $+1$
+half the time; turned by $180°$, never; turned by $60°$, three times in
+four.
+
+![The probability of +1, cos²(Θ/2), and the average reading, cos Θ, as functions of the angle Θ between the preparation and the apparatus](cos_half.png)
+
+## What the Pauli matrices do to the sphere
+
+The Pauli matrices were built as observables, but they can also be
+applied to a state, as $\sigma_z$ was applied to $|r\rangle$ in
+[*What a Measurement Does*](/quantum/what-a-measurement-does/#applying-is-not-measuring).
+Each of them squares to the identity, $\sigma_k^2 = \hat I$, and is
+Hermitian, so $\sigma_k^\dagger \sigma_k = \hat I$. A matrix with this
+property is called **unitary**: it keeps inner products, so it sends
+unit vectors to unit vectors, and states to states. Where on the sphere
+does it send them?
+
+Apply $\sigma_z$ to the state with angles $\theta$ and $\varphi$. It
+keeps the coordinate along $|u\rangle$ and changes the sign of the
+coordinate along $|d\rangle$:
+
+$$
+\sigma_z \big( \cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle \big) = \cos\tfrac{\theta}{2}|u\rangle + e^{i(\varphi + \pi)}\sin\tfrac{\theta}{2}|d\rangle .
+$$
+
+The angle $\theta$ stays and $\varphi$ grows by $\pi$: the point turns
+by $180°$ around the $z$ axis. In the same way $\sigma_x$ turns the
+sphere by $180°$ around the $x$ axis and $\sigma_y$ around the $y$ axis.
+
+<details>
+<summary>Why σ_x and σ_y turn the sphere around their axes</summary>
+
+The Bloch vector of $\sigma_x|\psi\rangle$ is made of the averages
+$\langle \psi | \sigma_x \sigma_k \sigma_x | \psi \rangle$. Multiplying
+the matrices gives $\sigma_x \sigma_x \sigma_x = \sigma_x$,
+$\sigma_x \sigma_y \sigma_x = -\sigma_y$ and
+$\sigma_x \sigma_z \sigma_x = -\sigma_z$. So if $|\psi\rangle$ has the
+Bloch vector $(n_x, n_y, n_z)$, then $\sigma_x|\psi\rangle$ has
+$(n_x, -n_y, -n_z)$: the $x$ coordinate stays and the other two change
+sign, which is a turn by $180°$ around $x$. The same computation for
+$\sigma_y$ gives $(-n_x, n_y, -n_z)$. For the operator of any axis,
+$\hat n \cdot \vec\sigma$, the result is a turn by $180°$ around
+$\hat n$.
+
+</details>
+
+![The three Pauli matrices applied to a state: each turns the Bloch sphere by 180° around its own axis, σ_x around x, σ_y around y, σ_z around z](pauli_rotations.png)
+
+This is the picture behind $\sigma_z|r\rangle = |l\rangle$: the state
+$|r\rangle$ sits at $+x$, and a turn by $180°$ around $z$ takes it to
+$-x$, which is $|l\rangle$. It also shows once more that applying an
+operator is not measuring. A measurement along $z$ sends every state to
+one of the two poles. The matrix $\sigma_z$ turns the sphere around the
+$z$ axis and leaves each state at its own height.
+
+## The sign of $|i\rangle$
+
+[*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y)
+found two candidates for the state $+1$ along $y$,
+$\tfrac{1}{\sqrt 2}(|u\rangle + i|d\rangle)$ and
+$\tfrac{1}{\sqrt 2}(|u\rangle - i|d\rangle)$, chose the first, and
+promised that this post would say why. Each choice gives the same
+probabilities for every measurement along every axis, since those
+depend only on the dot products of Bloch vectors, and a mirror image of
+the sphere keeps all dot products. The difference is in the algebra of
+the Pauli matrices. With the standard choice, for any two vectors
+$\vec a$ and $\vec b$,
+
+$$
+(\vec a \cdot \vec\sigma)(\vec b \cdot \vec\sigma) = (\vec a \cdot \vec b)\, \hat I + i\, (\vec a \times \vec b) \cdot \vec\sigma ,
+$$
+
+and the cross product here is the right-handed one: for $\vec a = \hat x$
+and $\vec b = \hat y$ it reads $\sigma_x \sigma_y = i\sigma_z$, the
+matrix version of $\hat x \times \hat y = \hat z$. The other choice
+replaces $\sigma_y$ by $-\sigma_y$ and turns every cross product around:
+it describes the mirror image of the lab. Measurements of a single spin
+cannot tell the two apart. The choice matters once the spin is rotated:
+the operators that rotate the spin must combine as rotations of the lab
+do, and that requires $\sigma_x \sigma_y = i\sigma_z$. The dynamics post
+builds these operators.
+
+## What we built
+
+Wishlist item 5 is paid: the geometry of the lab is in the state space.
+
+- **Counting.** A state of the spin is fixed by two angles, $\theta$
+  and $\varphi$, after unit length and global phase remove two of the
+  four real coordinates.
+- **The sphere.** The two angles place each state at a point of a unit
+  sphere. Orthogonal states sit at opposite points, so the sphere
+  doubles angles.
+- **The averages.** The averages of $\sigma_x$, $\sigma_y$, $\sigma_z$
+  in a state are the coordinates of its point.
+- **The spin along any axis.** From the first post's cosine, the
+  operator of the apparatus along $\hat n$ is $\hat n \cdot \vec\sigma$.
+  Its outcomes are $\pm 1$, and its definite states are the points
+  $\pm\hat n$.
+- **The cosine and its half.** The probability of $+1$ is
+  $\cos^2(\Theta/2)$, and the average is $\cos\Theta$.
+- **The Pauli matrices as maps.** Applied to a state, each Pauli matrix
+  turns the sphere by $180°$ around its own axis.
+- **The sign of $|i\rangle$.** Both signs give the same probabilities;
+  the standard one makes the Pauli matrices multiply with the
+  right-handed cross product.
+
+## Onward
+
+Next stop: uncertainty on the spin. The $z$ and $x$ measurements have no
+definite state in common, and the first post saw the $x$ measurement
+erase the $z$ answer. The next post turns this into an inequality: the
+spreads of two measurements cannot both be small, and how small they
+can be is set by the commutator of their operators. After that comes
+a pair of spins, and entanglement.
+
+## References
+
+- Leonard Susskind, Art Friedman. *Quantum Mechanics: The Theoretical
+  Minimum*. Basic Books, 2014 — lecture 2, §2.5 "Counting Parameters",
+  pp. 45–46; lecture 3, §3.6 "3-Vector Operators Revisited",
+  pp. 83–84, where $\sigma_{\hat n} = \vec\sigma \cdot \hat n$ is taken
+  from the analogy with a classical vector; §3.7 "Reaping the Results",
+  pp. 85–87: the eigenvectors of $\sigma_{\hat n}$ and
+  $P(+1) = \cos^2\tfrac{\theta}{2}$, Eq. (3.24); §3.8 "The
+  Spin-Polarization Principle", p. 91: every state of the spin is $+1$
+  along some direction.
+- M. A. Nielsen, I. L. Chuang. *Quantum Computation and Quantum
+  Information*, 10th anniversary ed. Cambridge University Press, 2010 —
+  §1.2, p. 15, Eq. (1.4) and Figure 1.3: the Bloch sphere.

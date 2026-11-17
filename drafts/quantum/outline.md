@@ -149,6 +149,13 @@ The longest post; notes §9–13 + the classical interlude.
   [DRAFT] disclaimer is fine (no regular readership to upset).
   1. QM-4 the qubit and the Bloch sphere (as planned; n·σ, θ/2, the sign
      choice of |i⟩).
+     DRAFT written 2026-11-17: content/quantum/the-qubit-and-the-bloch-sphere
+     (weight 53). n·σ is derived, not assumed: experiment three (average
+     m·n) + "every state is prepared along some axis" (Susskind's
+     spin-polarization principle) + the polarization lemma. Also: the
+     Pauli matrices as 180° turns of the sphere; the sign of |i⟩ via
+     (a·σ)(b·σ) = a·b + i(a×b)·σ (handedness; fixed by rotations, owed to
+     the dynamics post). Six figures, generator gen_qubit.py in scratchpad.
   2. Uncertainty for observables, on the spin: commutator, Robertson
      ΔA ΔB ≥ ½|⟨[A,B]⟩| with the Cauchy–Schwarz proof, variance from post
      51; [σ_x, σ_y] = 2iσ_z ⇒ Δσ_x Δσ_y ≥ |⟨σ_z⟩|, equality in |u⟩; the
