@@ -347,7 +347,7 @@ by $180°$ around the $z$ axis. In the same way $\sigma_x$ turns the
 sphere by $180°$ around the $x$ axis and $\sigma_y$ around the $y$ axis.
 
 <details>
-<summary>Why σ_x and σ_y turn the sphere around their axes</summary>
+<summary>Why $\sigma_x$ and $\sigma_y$ turn the sphere around their axes</summary>
 
 The Bloch vector of $\sigma_x|\psi\rangle$ is made of the averages
 $\langle \psi | \sigma_x \sigma_k \sigma_x | \psi \rangle$. Multiplying
