@@ -27,9 +27,10 @@ arrow.
 
 A system whose states form a two-dimensional complex space is called a
 **qubit**. The spin is one; a photon's polarization and an atom with two
-relevant levels are others. Everything below holds for any qubit; for
-the spin, as this post shows, the states also correspond to directions
-in the lab.
+relevant levels are others. The counting of parameters and the sphere
+below hold for any qubit. The link between the points of the sphere and
+directions in the lab is special to the spin, and it comes from the
+experiments of the first post.
 
 ## Two angles are enough
 
@@ -67,17 +68,17 @@ $$
 |\psi\rangle = \cos\tfrac{\theta}{2}\, |u\rangle + e^{i\varphi} \sin\tfrac{\theta}{2}\, |d\rangle , \qquad 0 \le \theta \le \pi , \quad 0 \le \varphi \lt 2\pi .
 $$
 
-Two real numbers, $\theta$ and $\varphi$, describe every state of the
-spin. A direction in ordinary space is also described by two angles, and
-the rest of the post connects the two. Why the angle is written as
-$\theta/2$ will become clear in the next section.
-
-The angle $\varphi$ is the relative phase between the two coordinates.
-It is the same phase that, in
+The angle $\varphi$ is the relative phase of the two coordinates. It is
+the same phase that, in
 [*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y),
 ran around a circle and took the values $0$, $\pi/2$, $\pi$ and
 $3\pi/2$ at the states $|r\rangle$, $|i\rangle$, $|l\rangle$ and
 $|o\rangle$.
+
+Two real numbers, $\theta$ and $\varphi$, describe every state of the
+spin. A direction in ordinary space is also described by two angles, and
+the rest of the post connects the two. Why the angle is written as
+$\theta/2$ will become clear in the next section.
 
 ## The Bloch sphere
 
@@ -102,6 +103,10 @@ The six states we know land on the six ends of the axes:
 | $\lvert l\rangle = \tfrac{1}{\sqrt 2}(\lvert u\rangle - \lvert d\rangle)$ | $\pi/2$ | $\pi$ | $-x$ |
 | $\lvert i\rangle = \tfrac{1}{\sqrt 2}(\lvert u\rangle + i\lvert d\rangle)$ | $\pi/2$ | $\pi/2$ | $+y$ |
 | $\lvert o\rangle = \tfrac{1}{\sqrt 2}(\lvert u\rangle - i\lvert d\rangle)$ | $\pi/2$ | $3\pi/2$ | $-y$ |
+
+At the poles $\varphi$ does not matter, because $\sin\tfrac{\theta}{2}$
+or $\cos\tfrac{\theta}{2}$ is zero there. The circle of relative phases
+from *Observables Are Hermitian Operators* is the equator.
 
 <details>
 <summary>Computing the table</summary>
@@ -133,10 +138,6 @@ vector is $(\cos\varphi,\ \sin\varphi,\ 0)$:
 
 </details>
 
-At the poles $\varphi$ does not matter, because $\sin\tfrac{\theta}{2}$
-or $\cos\tfrac{\theta}{2}$ is zero there. The circle of relative phases
-from *Observables Are Hermitian Operators* is the equator.
-
 ![The Bloch sphere: the states |u⟩ and |d⟩ at the poles, |r⟩, |l⟩, |i⟩, |o⟩ on the equator along ±x and ±y, and a general state at polar angle θ and azimuth φ](bloch_sphere.png)
 
 **Why half angles.** The states $|u\rangle$ and $|d\rangle$ are
@@ -151,11 +152,13 @@ $$
 where $\Theta$ is the angle between $\hat m$ and $\hat n$. So the sphere
 doubles angles: orthogonal states, with overlap $0$, sit at opposite
 points, $\Theta = 180°$; a state at $45°$ to $|u\rangle$ in
-$\mathbb C^2$, such as $|r\rangle$, sits on the equator, at $90°$ from
-the pole. This is the dictionary that
+$\mathbb C^2$, such as $|r\rangle$ with $|\langle u | r \rangle| = \cos 45°$,
+sits on the equator, at $90°$ from the pole. This is half of what
 [*States Are Vectors*](/quantum/states-are-vectors/) promised when it
 noted that up and down are opposite in the lab but orthogonal in state
-space.
+space: a rule that turns angles in $\mathbb C^2$ into angles on the
+sphere. The other half, that the points of the sphere are directions in
+the lab, comes in the section on the spin along any axis.
 
 <details>
 <summary>Proof of the overlap formula</summary>
@@ -248,8 +251,8 @@ The argument has three steps.
    gives, in every prepared state,
    $$\langle \hat m | \sigma_{\hat n} | \hat m \rangle = \hat m \cdot \hat n = \sum_k n_k\, m_k = \sum_k n_k \langle \hat m | \sigma_k | \hat m \rangle = \langle \hat m | \hat n \cdot \vec\sigma | \hat m \rangle ,$$
    where $\hat n \cdot \vec\sigma = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$.
-3. **The operator.** Every state is prepared along some axis, its own
-   Bloch vector. So $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have
+3. **The operator.** By step 1, every state is the state prepared
+   along its own Bloch vector. So $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have
    the same average in every state, and by the
    [polarization lemma](/quantum/heisenbergs-table/#polarization) two
    operators with the same averages in every state are equal.
