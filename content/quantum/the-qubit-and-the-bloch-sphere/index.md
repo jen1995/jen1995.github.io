@@ -260,6 +260,13 @@ vector can be measured:
 > the averages of $\sigma_x$, $\sigma_y$ and $\sigma_z$ are the three
 > coordinates of the state's Bloch vector $\hat n$.
 
+Many texts take this statement as the definition: the Bloch vector of a
+state is the vector of its three averages. Here it is a result, because
+the sphere was built from the two angles alone. Nielsen and Chuang have
+both: in their first chapter the sphere comes from the two angles, and
+in an exercise of the second chapter the Bloch vector comes from the
+averages (see the references).
+
 The classical model of the first post imagined the spin as an arrow
 $\vec\sigma$ whose components the apparatus would read. The window never
 shows such components, only $\pm 1$. But the *averages* of the three
@@ -547,8 +554,13 @@ a pair of spins, and entanglement.
   from the analogy with a classical vector; §3.7 "Reaping the Results",
   pp. 85–87: the eigenvectors of $\sigma_{\hat n}$ and
   $P(+1) = \cos^2\tfrac{\theta}{2}$, Eq. (3.24); §3.8 "The
-  Spin-Polarization Principle", p. 91: every state of the spin is $+1$
-  along some direction.
+  Spin-Polarization Principle", pp. 90–91: every state of the spin is
+  $+1$ along some direction, and
+  $\langle\sigma_x\rangle^2 + \langle\sigma_y\rangle^2 + \langle\sigma_z\rangle^2 = 1$,
+  Eq. (3.27).
 - M. A. Nielsen, I. L. Chuang. *Quantum Computation and Quantum
   Information*, 10th anniversary ed. Cambridge University Press, 2010 —
-  §1.2, p. 15, Eq. (1.4) and Figure 1.3: the Bloch sphere.
+  §1.2, p. 15, Eq. (1.4) and Figure 1.3: the Bloch sphere from the two
+  angles; Exercise 2.72, p. 105: the Bloch vector $\vec r$ through the
+  density matrix $\rho = (\hat I + \vec r \cdot \vec\sigma)/2$, whose
+  components are the averages of the Pauli matrices.
