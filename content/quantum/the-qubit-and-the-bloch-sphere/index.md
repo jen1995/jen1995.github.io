@@ -268,9 +268,13 @@ Bloch vector.
 
 ![The averages of three measurements, along x, y and z, in one state: each is a number between −1 and +1, and together they are the coordinates of the Bloch vector of the state](averages_vector.png)
 
-Many texts take the equality of the averages and the Bloch vector as
-the definition: the Bloch vector of a state is the vector of its three
-averages. Here it is a result, because
+Many texts take this equality as the definition of the Bloch vector:
+
+$$
+\hat n = \big( \langle \sigma_x \rangle,\ \langle \sigma_y \rangle,\ \langle \sigma_z \rangle \big) .
+$$
+
+Here it is a result, because
 the sphere was built from the two angles alone. Nielsen and Chuang have
 both: in their first chapter the sphere comes from the two angles, and
 in an exercise of the second chapter the Bloch vector comes from the
