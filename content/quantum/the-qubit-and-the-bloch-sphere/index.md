@@ -183,8 +183,9 @@ $|d\rangle$ are *up* and *down*, $|r\rangle$ and $|l\rangle$ are
 
 ## The averages are the coordinates
 
-The point on the sphere has a physical meaning, and it is found by
-measuring. Take the averages of the three Pauli matrices in the state
+The Bloch vector can be measured: its three coordinates are the
+averages of the three Pauli matrices. To see this, compute the averages
+in the state
 $|\psi\rangle = a|u\rangle + b|d\rangle$, with
 $a = \cos\tfrac{\theta}{2}$ and $b = e^{i\varphi}\sin\tfrac{\theta}{2}$.
 Each matrix is applied first, and then the inner product with
