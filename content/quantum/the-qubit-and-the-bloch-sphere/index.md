@@ -177,11 +177,9 @@ vector is $(\cos\varphi,\ \sin\varphi,\ 0)$:
 
 </details>
 
-The names of the six states come from where they sit, and the picture
-shows it: $|u\rangle$ and $|d\rangle$ are *up* and *down* along $z$,
-$|r\rangle$ and $|l\rangle$ are *right* and *left* along $x$, and
-$|i\rangle$ and $|o\rangle$ are *in* and *out* along $y$, into the page
-and out of it.
+The name of each state is its place on the sphere: $|u\rangle$ and
+$|d\rangle$ are *up* and *down*, $|r\rangle$ and $|l\rangle$ are
+*right* and *left*, $|i\rangle$ and $|o\rangle$ are *in* and *out*.
 
 ![The Bloch sphere: the states |u⟩ and |d⟩ at the poles, |r⟩, |l⟩, |i⟩, |o⟩ on the equator along ±x and ±y, and a general state at polar angle θ and azimuth φ](bloch_sphere.png)
 
