@@ -100,7 +100,9 @@ left, all the states can be drawn as the points of a two-dimensional
 surface.
 
 Take the unit sphere: read $\theta$ as the angle from the $z$ axis and
-$\varphi$ as the angle around it, counted from the $x$ axis.
+$\varphi$ as the angle around it, counted from the $x$ axis. The state
+then goes to the point
+$\hat n = (\sin\theta\cos\varphi,\ \sin\theta\sin\varphi,\ \cos\theta)$.
 
 ![The parameters of a qubit and the sphere: the rectangle of values of θ and φ, whose top edge θ = 0 is the single state |u⟩, whose bottom edge θ = π is |d⟩, and whose left and right edges φ = 0 and φ = 2π are the same states; on the sphere these become the north pole, the south pole and one meridian, and a point (θ, φ) becomes a unit vector at angle θ from the z axis and angle φ around it](param_to_sphere.png)
 
@@ -121,18 +123,9 @@ The sphere is the natural surface here, for three reasons:
   space. The apparatus also points in a direction, and the rest of the
   post connects the two.
 
-> **The Bloch sphere.** The state
-> $\cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$
-> corresponds to the point of the unit sphere with
-> [spherical angles](https://en.wikipedia.org/wiki/Spherical_coordinate_system)
-> $\theta$ and $\varphi$, that is, to the unit vector
-> $\hat n = (\sin\theta\cos\varphi,\ \sin\theta\sin\varphi,\ \cos\theta)$,
-> called its **Bloch vector**. Every state has one
-> point, and every point has one state, up to a global phase.
-
 The six states we know land on the six ends of the axes:
 
-| state | $\theta$ | $\varphi$ | Bloch vector |
+| state | $\theta$ | $\varphi$ | point |
 |---|---|---|---|
 | $\lvert u\rangle$ | $0$ | any | $+z$ |
 | $\lvert d\rangle$ | $\pi$ | any | $-z$ |
@@ -153,18 +146,18 @@ $\cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$.
 
 **The poles.** For $|u\rangle$ the coefficient of $|u\rangle$ is $1$, so
 $\cos\tfrac{\theta}{2} = 1$ and $\theta = 0$; then
-$\sin\tfrac{\theta}{2} = 0$ and $\varphi$ drops out. The Bloch vector is
+$\sin\tfrac{\theta}{2} = 0$ and $\varphi$ drops out. The point is
 $(\sin 0 \cos\varphi,\ \sin 0 \sin\varphi,\ \cos 0) = (0, 0, 1)$. For
 $|d\rangle$ the coefficient of $|u\rangle$ is $0$, so
 $\cos\tfrac{\theta}{2} = 0$ and $\theta = \pi$; the state is then
 $e^{i\varphi}|d\rangle$, which is $|d\rangle$ up to a global phase for
-every $\varphi$. The Bloch vector is $(0, 0, \cos\pi) = (0, 0, -1)$.
+every $\varphi$. The point is $(0, 0, \cos\pi) = (0, 0, -1)$.
 
 **The equator.** The other four states have both coefficients of modulus
 $\tfrac{1}{\sqrt 2}$, so $\cos\tfrac{\theta}{2} = \sin\tfrac{\theta}{2} = \tfrac{1}{\sqrt 2}$
 and $\theta = \pi/2$. Then $e^{i\varphi}$ is the coefficient of
-$|d\rangle$ divided by the coefficient of $|u\rangle$, and the Bloch
-vector is $(\cos\varphi,\ \sin\varphi,\ 0)$:
+$|d\rangle$ divided by the coefficient of $|u\rangle$, and the point
+is $(\cos\varphi,\ \sin\varphi,\ 0)$:
 
 | state | $e^{i\varphi}$ | $\varphi$ | $(\cos\varphi, \sin\varphi, 0)$ |
 |---|---|---|---|
@@ -174,6 +167,15 @@ vector is $(\cos\varphi,\ \sin\varphi,\ 0)$:
 | $\lvert o\rangle$ | $-i$ | $3\pi/2$ | $(0, -1, 0)$ |
 
 </details>
+
+> **The Bloch sphere.** The state
+> $\cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$
+> corresponds to the point of the unit sphere with
+> [spherical angles](https://en.wikipedia.org/wiki/Spherical_coordinate_system)
+> $\theta$ and $\varphi$, that is, to the unit vector
+> $\hat n = (\sin\theta\cos\varphi,\ \sin\theta\sin\varphi,\ \cos\theta)$,
+> called its **Bloch vector**. Every state has one
+> point, and every point has one state, up to a global phase.
 
 The name of each state is its place on the sphere: $|u\rangle$ and
 $|d\rangle$ are *up* and *down*, $|r\rangle$ and $|l\rangle$ are
