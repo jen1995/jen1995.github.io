@@ -188,9 +188,11 @@ averages of the three Pauli matrices. To see this, compute the averages
 in the state
 $|\psi\rangle = a|u\rangle + b|d\rangle$, with
 $a = \cos\tfrac{\theta}{2}$ and $b = e^{i\varphi}\sin\tfrac{\theta}{2}$.
-Each matrix is applied first, and then the inner product with
-$|\psi\rangle$ is taken, as in
-[*What a Measurement Does*](/quantum/what-a-measurement-does/).
+The average of an observable is the bracket
+$\langle \psi | \hat A | \psi \rangle$ of its operator: this is what
+[*Heisenberg's Table: Where the Matrices and the Born Rule Come From*](/quantum/heisenbergs-table/#what-the-operator-returns-and-what-the-brackets-mean)
+built operators for. Each matrix is applied to $|\psi\rangle$ first,
+and then the inner product with $|\psi\rangle$ is taken.
 
 $$
 \begin{aligned}
