@@ -260,13 +260,6 @@ vector can be measured:
 > the averages of $\sigma_x$, $\sigma_y$ and $\sigma_z$ are the three
 > coordinates of the state's Bloch vector $\hat n$.
 
-Many texts take this statement as the definition: the Bloch vector of a
-state is the vector of its three averages. Here it is a result, because
-the sphere was built from the two angles alone. Nielsen and Chuang have
-both: in their first chapter the sphere comes from the two angles, and
-in an exercise of the second chapter the Bloch vector comes from the
-averages (see the references).
-
 The classical model of the first post imagined the spin as an arrow
 $\vec\sigma$ whose components the apparatus would read. The window never
 shows such components, only $\pm 1$. But the *averages* of the three
@@ -274,6 +267,14 @@ readings form exactly such an arrow, of unit length, and it is the
 Bloch vector.
 
 ![The averages of three measurements, along x, y and z, in one state: each is a number between −1 and +1, and together they are the coordinates of the Bloch vector of the state](averages_vector.png)
+
+Many texts take the equality of the averages and the Bloch vector as
+the definition: the Bloch vector of a state is the vector of its three
+averages. Here it is a result, because
+the sphere was built from the two angles alone. Nielsen and Chuang have
+both: in their first chapter the sphere comes from the two angles, and
+in an exercise of the second chapter the Bloch vector comes from the
+averages (see the references).
 
 ## The spin along any axis
 
