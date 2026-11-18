@@ -63,12 +63,12 @@ from the north pole. That angle runs from $0$ to $180°$, from pole to
 pole. Doubling $\chi$ gives $\theta$ exactly this range, and puts the
 orthogonal states $|u\rangle$ and $|d\rangle$ at opposite poles.
 
+![Angles in state space and on the sphere: |u⟩ and |d⟩ are at 90° in the plane of real coordinates and at 180° on the sphere; |r⟩ is at 45° from |u⟩ in the plane and at 90° on the sphere](half_angle.png)
+
 Here the doubling is checked only at the two ends of the quarter circle.
 [*Why half angles*](#why-half-angles) below shows that it holds for
 every pair of states: the sphere doubles every angle of $\mathbb C^2$,
 and every pair of orthogonal states lands at opposite points.
-
-![Angles in state space and on the sphere: |u⟩ and |d⟩ are at 90° in the plane of real coordinates and at 180° on the sphere; |r⟩ is at 45° from |u⟩ in the plane and at 90° on the sphere](half_angle.png)
 
 **Global phase.** Multiplying the state by a number $e^{i\gamma}$
 [changes nothing measurable](/quantum/states-are-vectors/#global-phase).
