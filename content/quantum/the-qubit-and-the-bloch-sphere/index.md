@@ -185,8 +185,9 @@ $|d\rangle$ are *up* and *down*, $|r\rangle$ and $|l\rangle$ are
 
 <a id="why-half-angles"></a>**Why half angles.** The states $|u\rangle$ and $|d\rangle$ are
 orthogonal: in $\mathbb C^2$ they are at $90°$ to each other. On the
-sphere they are at the two poles, $180°$ apart. In general, for two
-states with Bloch vectors $\hat m$ and $\hat n$,
+sphere they are at the two poles, $180°$ apart. The same doubling
+holds for any two states, not only these two. If their Bloch vectors
+are $\hat m$ and $\hat n$, then
 
 $$
 |\langle \psi_{\hat n} | \psi_{\hat m} \rangle|^2 = \frac{1 + \hat m \cdot \hat n}{2} = \cos^2 \frac{\Theta}{2} ,
