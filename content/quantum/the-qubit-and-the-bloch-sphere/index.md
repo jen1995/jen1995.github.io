@@ -314,14 +314,13 @@ The argument has three steps.
      the three averages of a state, whatever its vector in
      $\mathbb C^2$, are the coordinates of its Bloch vector.
 
-   Write $\vec\sigma = (\sigma_x, \sigma_y, \sigma_z)$ for the triple of
-   Pauli matrices, so that $\langle \vec\sigma \rangle$ is the triple of
-   their averages. The two results are the same three numbers:
-   $$\text{Bloch vector of } |\hat m\rangle = \langle \hat m | \vec\sigma | \hat m \rangle = (m_x, m_y, m_z) = \hat m .$$
+   The two results are the same three numbers:
+   $$\text{Bloch vector of } |\hat m\rangle = \big( \langle \sigma_x \rangle, \langle \sigma_y \rangle, \langle \sigma_z \rangle \big) = (m_x, m_y, m_z) = \hat m .$$
    The state prepared along $\hat m$ sits on the sphere at the point
-   $\hat m$. The letter $\vec\sigma$ is the one the classical model used
-   for its arrow, and on purpose: the averages of the three matrices
-   form the arrow that model was looking for.
+   $\hat m$. From here on, $\vec\sigma = (\sigma_x, \sigma_y, \sigma_z)$
+   is the triple of Pauli matrices. The letter is the one the classical
+   model used for its arrow, and on purpose: the averages of the three
+   matrices form the arrow that model was looking for.
 2. **The averages along $\hat n$.** Let $\sigma_{\hat n}$ be the
    operator of the apparatus along $\hat n$, not known yet. Experiment
    three gives its average in the prepared state:
