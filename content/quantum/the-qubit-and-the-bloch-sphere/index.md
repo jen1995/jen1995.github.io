@@ -327,8 +327,11 @@ The argument has three steps.
    $$\hat m \cdot \hat n = \sum_k n_k\, m_k = \sum_k n_k \langle \hat m | \sigma_k | \hat m \rangle = \langle \hat m | \hat n \cdot \vec\sigma | \hat m \rangle ,$$
    where $\hat n \cdot \vec\sigma = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$.
    The last step holds because the bracket is linear in the operator.
-3. **The operator.** By step 1, every state is the state prepared
-   along its own Bloch vector. So $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have
+3. **The operator.** Take any state, and let $\hat v$ be its Bloch
+   vector. By step 1, the state prepared along $\hat v$ has the same
+   Bloch vector, and each point of the sphere has one state, up to a
+   global phase. So every state is the state prepared along its own
+   Bloch vector, and step 2 applies to it. So $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have
    the same average in every state, and by the
    [polarization lemma](/quantum/heisenbergs-table/#polarization) two
    operators with the same averages in every state are equal.
