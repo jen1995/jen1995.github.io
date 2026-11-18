@@ -343,17 +343,22 @@ formula orthogonal states sit at opposite points, so it is $-\hat n$.
 <a id="sign-of-i"></a>
 ### The sign of $|i\rangle$
 
+The table puts $\tfrac{1}{\sqrt 2}(|u\rangle + i|d\rangle)$ at $+y$:
+these are its spherical angles. That it is also the state an apparatus
+along the lab's $y$ axis confirms is a separate statement.
 [*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y)
-found two definite states for the $y$ axis,
+had two candidates for that state,
 $\tfrac{1}{\sqrt 2}(|u\rangle + i|d\rangle)$ and
-$\tfrac{1}{\sqrt 2}(|u\rangle - i|d\rangle)$, called the first one
-$|i\rangle$, and promised that this post would say why.
+$\tfrac{1}{\sqrt 2}(|u\rangle - i|d\rangle)$, took the first, and
+promised that this post would say why. The other candidate changes the
+sign of $\sigma_y$. The average of $\sigma_y$ in
+[*The averages are the coordinates*](#the-averages-are-the-coordinates)
+then becomes $-\sin\theta\sin\varphi$, and the averages are the
+coordinates of the mirror image of the sphere in the $xz$ plane.
 
-Probabilities cannot decide. Exchanging the names replaces $e^{i\varphi}$
-by $e^{-i\varphi}$, which changes the sign of the $y$ coordinate of every
-Bloch vector: the sphere is mirrored in the $xz$ plane. The overlap
-$(1 + \hat m \cdot \hat n)/2$ depends only on dot products, and a mirror
-keeps them.
+Probabilities cannot decide between the two. They come from overlaps
+$(1 + \hat m \cdot \hat n)/2$, which depend only on dot products, and a
+mirror keeps them.
 
 The difference is in how the Pauli matrices multiply. With the standard
 choice,
@@ -362,8 +367,8 @@ $$
 \sigma_x \sigma_y = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix} = i\sigma_z ,
 $$
 
-the matrix version of $\hat x \times \hat y = \hat z$. Exchanging the
-names changes the sign of $\sigma_y$, and then
+the matrix version of $\hat x \times \hat y = \hat z$. With the other
+candidate $\sigma_y$ changes sign, and then
 $\sigma_x \sigma_y = -i\sigma_z$: the matrices describe the mirror
 image of the lab. Measurements of a single spin cannot tell the two
 apart. The difference shows when the spin is rotated, because the
