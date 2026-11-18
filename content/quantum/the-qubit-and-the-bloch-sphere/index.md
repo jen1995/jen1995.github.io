@@ -266,11 +266,12 @@ $z$ were only names of coordinates. But $\sigma_x$, $\sigma_y$ and
 $\sigma_z$ are the operators of the apparatus along the lab's $x$, $y$
 and $z$ axes:
 [*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y)
-built them from these measurements. So the first coordinate of a point is the average shown
-by the apparatus along the lab's $x$ axis, and the same holds for $y$
-and $z$. The axes of the sphere are the axes of the lab.
+built them from these measurements. So the first coordinate of a
+point is the average shown by the apparatus along the lab's $x$ axis,
+and the same holds for $y$ and $z$. The axes of the sphere are the axes of the lab.
 
-The classical model of the first post imagined the spin as an arrow
+So the Bloch vector is an arrow in the lab itself. The classical model
+of the first post imagined such an arrow: the spin as a vector
 $\vec\sigma$ whose components the apparatus would read. The window never
 shows such components, only $\pm 1$. But the *averages* of the three
 readings form exactly such an arrow, of unit length, and it is the
