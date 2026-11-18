@@ -19,8 +19,11 @@ item of the
 [first post's wishlist](/quantum/the-apparatus-and-the-arrow/#the-wishlist)
 is still open, item 5: *geometry must enter*. The apparatus has an arrow
 that points in ordinary space, and the one number the experiments gave
-us, $\langle \sigma \rangle = \cos\theta$, is about the angle between two
-such arrows. The states, on the other hand, live in $\mathbb C^2$. This
+us is about the angle between two such arrows. In
+[experiment three](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow)
+a spin prepared along one direction and measured with the apparatus
+turned by an angle $\Theta$ from it gives the average
+$\langle \sigma \rangle = \cos\Theta$. The states, on the other hand, live in $\mathbb C^2$. This
 post builds the dictionary between the two: every state of the spin is a
 point on an ordinary sphere, and the point is the direction of an
 arrow.
