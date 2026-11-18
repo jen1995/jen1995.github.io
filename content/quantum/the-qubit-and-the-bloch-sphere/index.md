@@ -47,11 +47,23 @@ conditions remove two of them.
 **Unit length.** The condition $|a|^2 + |b|^2 = 1$ says that the point
 $(|a|, |b|)$ lies on the unit circle, and both numbers are not
 negative, so it lies on the quarter of the circle in the first quadrant.
-Any such point can be written with one angle:
+Such a point is $(\cos\chi, \sin\chi)$, where $\chi$ is its angle
+from the horizontal axis and $0 \le \chi \le \pi/2$. We write this
+angle as $\chi = \theta/2$:
 
 $$
 |a| = \cos\tfrac{\theta}{2}, \qquad |b| = \sin\tfrac{\theta}{2}, \qquad 0 \le \theta \le \pi .
 $$
+
+The reason for the half is where the ends of the quarter circle go. Its
+two ends are $|u\rangle$, with $|a| = 1$ and $\chi = 0$, and
+$|d\rangle$, with $|b| = 1$ and $\chi = 90°$. In the next section
+every state becomes a point of a sphere, with $\theta$ as the angle
+from the north pole. That angle runs from $0$ to $180°$, from pole to
+pole. Doubling $\chi$ gives $\theta$ exactly this range, and puts the
+orthogonal states $|u\rangle$ and $|d\rangle$ at opposite poles. That
+orthogonal states belong at opposite points is shown in
+[*Why half angles*](#why-half-angles) below.
 
 **Global phase.** Multiplying the state by a number $e^{i\gamma}$
 [changes nothing measurable](/quantum/states-are-vectors/#global-phase).
@@ -140,7 +152,7 @@ vector is $(\cos\varphi,\ \sin\varphi,\ 0)$:
 
 ![The Bloch sphere: the states |u⟩ and |d⟩ at the poles, |r⟩, |l⟩, |i⟩, |o⟩ on the equator along ±x and ±y, and a general state at polar angle θ and azimuth φ](bloch_sphere.png)
 
-**Why half angles.** The states $|u\rangle$ and $|d\rangle$ are
+<a id="why-half-angles"></a>**Why half angles.** The states $|u\rangle$ and $|d\rangle$ are
 orthogonal: in $\mathbb C^2$ they are at $90°$ to each other. On the
 sphere they are at the two poles, $180°$ apart. In general, for two
 states with Bloch vectors $\hat m$ and $\hat n$,
