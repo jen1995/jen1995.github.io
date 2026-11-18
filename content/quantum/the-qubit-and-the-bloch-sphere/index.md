@@ -264,7 +264,9 @@ vector can be measured:
 This also says what the axes of the sphere are. Until now $x$, $y$ and
 $z$ were only names of coordinates. But $\sigma_x$, $\sigma_y$ and
 $\sigma_z$ are the operators of the apparatus along the lab's $x$, $y$
-and $z$ axes, so the first coordinate of a point is the average shown
+and $z$ axes:
+[*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y)
+built them from these measurements. So the first coordinate of a point is the average shown
 by the apparatus along the lab's $x$ axis, and the same holds for $y$
 and $z$. The axes of the sphere are the axes of the lab.
 
@@ -299,12 +301,8 @@ The argument has three steps.
 
 1. **The prepared state.** Call $|\hat m\rangle$ the state of a spin
    prepared with $+1$ along $\hat m$. Its vector in $\mathbb C^2$ is not
-   known yet, but its three averages can be found in two ways. Both
-   ways give the same three numbers, because $\sigma_x$, $\sigma_y$,
-   $\sigma_z$ are the operators of the apparatus along the lab's $x$,
-   $y$ and $z$ axes
-   ([*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y)
-   built them from these measurements).
+   known yet, but its averages along the three axes of the lab can be
+   found in two ways.
    - *Measured.* Experiment three with the apparatus along $\hat x$
      gives the average $\hat m \cdot \hat x = m_x$. Along $\hat y$ and
      $\hat z$ it gives $m_y$ and $m_z$.
