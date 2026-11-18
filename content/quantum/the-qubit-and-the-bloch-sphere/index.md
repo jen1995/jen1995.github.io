@@ -286,6 +286,8 @@ this measurement? The answer comes from the first post's
 a spin prepared with $+1$ along $\hat m$ and measured along $\hat n$
 gives the average $\hat m \cdot \hat n$.
 
+![Experiment three of the first post: a spin prepared with +1 along m, the apparatus turned to n at an angle Θ, single readings ±1, and their average following cos Θ](experiment_three.png)
+
 The argument has three steps.
 
 1. **The prepared state.** Call $|\hat m\rangle$ the state of a spin
