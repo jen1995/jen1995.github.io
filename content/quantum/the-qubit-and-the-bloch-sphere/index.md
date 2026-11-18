@@ -291,17 +291,22 @@ gives the average $\hat m \cdot \hat n$.
 The argument has three steps.
 
 1. **The prepared state.** Call $|\hat m\rangle$ the state of a spin
-   prepared with $+1$ along $\hat m$. Two facts about its averages meet
-   here.
+   prepared with $+1$ along $\hat m$. Its vector in $\mathbb C^2$ is not
+   known yet, but its three averages can be found in two ways. Both
+   ways give the same three numbers, because $\sigma_x$, $\sigma_y$,
+   $\sigma_z$ are the operators of the apparatus along the lab's $x$,
+   $y$ and $z$ axes
+   ([*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y)
+   built them from these measurements).
    - *Measured.* Experiment three with the apparatus along $\hat x$
      gives the average $\hat m \cdot \hat x = m_x$. Along $\hat y$ and
      $\hat z$ it gives $m_y$ and $m_z$.
    - *Computed.* By
      [*The averages are the coordinates*](#the-averages-are-the-coordinates),
-     the three averages of any state are the coordinates of its Bloch
-     vector.
+     the three averages of a state, whatever its vector in
+     $\mathbb C^2$, are the coordinates of its Bloch vector.
 
-   Together:
+   The two results are the same three numbers:
    $$\text{Bloch vector of } |\hat m\rangle = \big( \langle \sigma_x \rangle, \langle \sigma_y \rangle, \langle \sigma_z \rangle \big) = (m_x, m_y, m_z) = \hat m .$$
    The state prepared along $\hat m$ sits on the sphere at the point
    $\hat m$.
