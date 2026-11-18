@@ -186,58 +186,6 @@ $|d\rangle$ are *up* and *down*, $|r\rangle$ and $|l\rangle$ are
 
 ![The Bloch sphere: the states |u⟩ and |d⟩ at the poles, |r⟩, |l⟩, |i⟩, |o⟩ on the equator along ±x and ±y, and a general state at polar angle θ and azimuth φ](bloch_sphere.png)
 
-<a id="why-half-angles"></a>**Why half angles.** The states $|u\rangle$ and $|d\rangle$ are
-orthogonal: in $\mathbb C^2$ they are at $90°$ to each other. On the
-sphere they are at the two poles, $180°$ apart. The same doubling
-holds for any two states, not only these two. If their Bloch vectors
-are $\hat m$ and $\hat n$, then
-
-$$
-|\langle \psi_{\hat n} | \psi_{\hat m} \rangle|^2 = \frac{1 + \hat m \cdot \hat n}{2} = \cos^2 \frac{\Theta}{2} ,
-$$
-
-where $\Theta$ is the angle between $\hat m$ and $\hat n$. So the sphere
-doubles angles. Orthogonal states, with overlap $0$, sit at opposite
-points, $\Theta = 180°$. A state at $45°$ to $|u\rangle$ in
-$\mathbb C^2$, such as $|r\rangle$ with $|\langle u | r \rangle| = \cos 45°$,
-sits on the equator, at $90°$ from the pole. This is half of what
-[*States Are Vectors*](/quantum/states-are-vectors/) promised when it
-noted that up and down are opposite in the lab but orthogonal in state
-space: a rule that turns angles in $\mathbb C^2$ into angles on the
-sphere. The other half, that the points of the sphere are directions in
-the lab, comes in the section on the spin along any axis.
-
-<details>
-<summary>Proof of the overlap formula</summary>
-
-Write $|\psi_{\hat n}\rangle = \cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$
-and $|\psi_{\hat m}\rangle = \cos\tfrac{\theta'}{2}|u\rangle + e^{i\varphi'}\sin\tfrac{\theta'}{2}|d\rangle$.
-Then
-
-$$
-\langle \psi_{\hat n} | \psi_{\hat m} \rangle = \cos\tfrac{\theta}{2}\cos\tfrac{\theta'}{2} + e^{i(\varphi' - \varphi)} \sin\tfrac{\theta}{2}\sin\tfrac{\theta'}{2} .
-$$
-
-With $A = \cos\tfrac{\theta}{2}\cos\tfrac{\theta'}{2}$,
-$B = \sin\tfrac{\theta}{2}\sin\tfrac{\theta'}{2}$ and
-$\delta = \varphi' - \varphi$, the squared modulus is
-
-$$
-\begin{aligned}
-|A + B e^{i\delta}|^2 &= A^2 + B^2 + 2AB\cos\delta \\
-&= \tfrac12 \big( 1 + \cos\theta\cos\theta' + \sin\theta\sin\theta'\cos\delta \big) ,
-\end{aligned}
-$$
-
-using $\cos^2\tfrac{x}{2} = \tfrac{1 + \cos x}{2}$,
-$\sin^2\tfrac{x}{2} = \tfrac{1 - \cos x}{2}$ and
-$2\sin\tfrac{x}{2}\cos\tfrac{x}{2} = \sin x$. The bracket contains
-$\cos\theta\cos\theta' + \sin\theta\sin\theta'\cos(\varphi' - \varphi)$,
-which is $\hat m \cdot \hat n$ written in spherical angles. The last
-step is $\tfrac{1 + \cos\Theta}{2} = \cos^2\tfrac{\Theta}{2}$.
-
-</details>
-
 ## The averages are the coordinates
 
 The point on the sphere has a physical meaning, and it is found by
@@ -317,6 +265,58 @@ axis the window shows $+1$ or $-1$, never anything in between: the
 [first post's](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow)
 "never $0$" now follows from the formula.
 
+<a id="why-half-angles"></a>**Why half angles.** The states $|u\rangle$ and $|d\rangle$ are
+orthogonal: in $\mathbb C^2$ they are at $90°$ to each other. On the
+sphere they are at the two poles, $180°$ apart. The same doubling
+holds for any two states, not only these two. If their Bloch vectors
+are $\hat m$ and $\hat n$, then
+
+$$
+|\langle \psi_{\hat n} | \psi_{\hat m} \rangle|^2 = \frac{1 + \hat m \cdot \hat n}{2} = \cos^2 \frac{\Theta}{2} ,
+$$
+
+where $\Theta$ is the angle between $\hat m$ and $\hat n$. So the sphere
+doubles angles. Orthogonal states, with overlap $0$, sit at opposite
+points, $\Theta = 180°$. A state at $45°$ to $|u\rangle$ in
+$\mathbb C^2$, such as $|r\rangle$ with $|\langle u | r \rangle| = \cos 45°$,
+sits on the equator, at $90°$ from the pole. This is half of what
+[*States Are Vectors*](/quantum/states-are-vectors/) promised when it
+noted that up and down are opposite in the lab but orthogonal in state
+space: a rule that turns angles in $\mathbb C^2$ into angles on the
+sphere. The other half, that the points of the sphere are directions in
+the lab, is the dictionary below.
+
+<details>
+<summary>Proof of the overlap formula</summary>
+
+Write $|\psi_{\hat n}\rangle = \cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$
+and $|\psi_{\hat m}\rangle = \cos\tfrac{\theta'}{2}|u\rangle + e^{i\varphi'}\sin\tfrac{\theta'}{2}|d\rangle$.
+Then
+
+$$
+\langle \psi_{\hat n} | \psi_{\hat m} \rangle = \cos\tfrac{\theta}{2}\cos\tfrac{\theta'}{2} + e^{i(\varphi' - \varphi)} \sin\tfrac{\theta}{2}\sin\tfrac{\theta'}{2} .
+$$
+
+With $A = \cos\tfrac{\theta}{2}\cos\tfrac{\theta'}{2}$,
+$B = \sin\tfrac{\theta}{2}\sin\tfrac{\theta'}{2}$ and
+$\delta = \varphi' - \varphi$, the squared modulus is
+
+$$
+\begin{aligned}
+|A + B e^{i\delta}|^2 &= A^2 + B^2 + 2AB\cos\delta \\
+&= \tfrac12 \big( 1 + \cos\theta\cos\theta' + \sin\theta\sin\theta'\cos\delta \big) ,
+\end{aligned}
+$$
+
+using $\cos^2\tfrac{x}{2} = \tfrac{1 + \cos x}{2}$,
+$\sin^2\tfrac{x}{2} = \tfrac{1 - \cos x}{2}$ and
+$2\sin\tfrac{x}{2}\cos\tfrac{x}{2} = \sin x$. The bracket contains
+$\cos\theta\cos\theta' + \sin\theta\sin\theta'\cos(\varphi' - \varphi)$,
+which is $\hat m \cdot \hat n$ written in spherical angles. The last
+step is $\tfrac{1 + \cos\Theta}{2} = \cos^2\tfrac{\Theta}{2}$.
+
+</details>
+
 **Definite states.** The state with Bloch vector $\hat n$ is the
 eigenvector with eigenvalue $+1$. With
 $\hat n = (\sin\theta\cos\varphi, \sin\theta\sin\varphi, \cos\theta)$,
@@ -386,7 +386,8 @@ $\Theta$ between them; the first post called this angle $\theta$, a
 letter that here belongs to the polar angle. By the
 [definition of a measurement](/quantum/what-a-measurement-does/#the-definition),
 the probability of $+1$ is the squared overlap with the definite state
-$|\hat n\rangle$, and the overlap formula of the Bloch sphere section
+$|\hat n\rangle$, and the overlap formula from
+[*Why half angles*](#why-half-angles)
 gives it at once:
 
 $$
