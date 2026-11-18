@@ -145,7 +145,9 @@ The six states we know land on the six ends of the axes:
 
 The circle of relative phases from *Observables Are Hermitian
 Operators* is the equator. Which of the two states $|i\rangle$ and
-$|o\rangle$ sits at $+y$ is a choice, explained in
+$|o\rangle$, *in* and *out*, as
+[*States Are Vectors*](/quantum/states-are-vectors/#the-y-axis) named
+them, sits at $+y$ is a choice, explained in
 [*The sign of $|i\rangle$*](#sign-of-i) below.
 
 <details>
