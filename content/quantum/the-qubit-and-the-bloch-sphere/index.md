@@ -192,20 +192,65 @@ $\langle \psi | \hat A | \psi \rangle$ of its operator: this is what
 built operators for. Each matrix is applied to $|\psi\rangle$ first,
 and then the inner product with $|\psi\rangle$ is taken.
 
+**Along $z$.** The matrix keeps the first coordinate and flips the
+sign of the second:
+
+$$
+\sigma_z |\psi\rangle = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} a \\ -b \end{pmatrix} .
+$$
+
+The inner product with $|\psi\rangle$ conjugates the coordinates of
+$|\psi\rangle$:
+
 $$
 \begin{aligned}
-\langle \psi | \sigma_z | \psi \rangle &= |a|^2 - |b|^2 = \cos\theta , \\
-\langle \psi | \sigma_x | \psi \rangle &= a^* b + b^* a = \sin\theta\cos\varphi , \\
-\langle \psi | \sigma_y | \psi \rangle &= -i a^* b + i b^* a = \sin\theta\sin\varphi .
+\langle \psi | \sigma_z | \psi \rangle &= a^* a - b^* b = \cos^2\tfrac{\theta}{2} - \sin^2\tfrac{\theta}{2} \\
+&= \cos\theta .
 \end{aligned}
 $$
 
-The first line uses $\cos^2\tfrac{\theta}{2} - \sin^2\tfrac{\theta}{2} = \cos\theta$.
-The other two use $a^* b = \tfrac12 \sin\theta\, e^{i\varphi}$: the sum
-of this number and its conjugate is $\sin\theta\cos\varphi$, and
-$-i$ times their difference is $\sin\theta\sin\varphi$. The three
-averages are the three coordinates of $\hat n$, so the Bloch vector can
-be measured:
+**A product needed twice.** The averages along $x$ and $y$ both contain
+$a^* b$ and its conjugate $b^* a$. With
+$2\sin\tfrac{\theta}{2}\cos\tfrac{\theta}{2} = \sin\theta$,
+
+$$
+a^* b = \cos\tfrac{\theta}{2}\, e^{i\varphi} \sin\tfrac{\theta}{2} = \tfrac12 \sin\theta\, e^{i\varphi} , \qquad b^* a = \tfrac12 \sin\theta\, e^{-i\varphi} .
+$$
+
+**Along $x$.** The matrix swaps the two coordinates:
+
+$$
+\sigma_x |\psi\rangle = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} b \\ a \end{pmatrix} ,
+$$
+
+$$
+\begin{aligned}
+\langle \psi | \sigma_x | \psi \rangle &= a^* b + b^* a = \tfrac12 \sin\theta \big( e^{i\varphi} + e^{-i\varphi} \big) \\
+&= \sin\theta\cos\varphi ,
+\end{aligned}
+$$
+
+since $e^{i\varphi} + e^{-i\varphi} = 2\cos\varphi$.
+
+**Along $y$.** The matrix swaps the coordinates and multiplies them by
+$-i$ and $i$:
+
+$$
+\sigma_y |\psi\rangle = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} -i b \\ i a \end{pmatrix} ,
+$$
+
+$$
+\begin{aligned}
+\langle \psi | \sigma_y | \psi \rangle &= -i\, a^* b + i\, b^* a = -\tfrac{i}{2} \sin\theta \big( e^{i\varphi} - e^{-i\varphi} \big) \\
+&= \sin\theta\sin\varphi ,
+\end{aligned}
+$$
+
+since $e^{i\varphi} - e^{-i\varphi} = 2i\sin\varphi$ and
+$-\tfrac{i}{2} \cdot 2i = 1$.
+
+The three averages are the three coordinates of $\hat n$, so the Bloch
+vector can be measured:
 
 > **The averages are the Bloch vector.** In every state of the spin,
 > the averages of $\sigma_x$, $\sigma_y$ and $\sigma_z$ are the three
