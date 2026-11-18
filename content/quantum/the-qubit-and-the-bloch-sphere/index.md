@@ -146,8 +146,8 @@ The six states we know land on the six ends of the axes:
 
 The circle of relative phases from *Observables Are Hermitian
 Operators* is the equator. Which of the two states $|i\rangle$ and
-$|o\rangle$ sits at $+y$ is a choice; the cut
-[at the end of this section](#sign-of-i) explains it.
+$|o\rangle$ sits at $+y$ is a choice, explained in
+[*The sign of $|i\rangle$*](#sign-of-i) below.
 
 <details>
 <summary>Computing the table</summary>
@@ -229,52 +229,6 @@ $2\sin\tfrac{x}{2}\cos\tfrac{x}{2} = \sin x$. The bracket contains
 $\cos\theta\cos\theta' + \sin\theta\sin\theta'\cos(\varphi' - \varphi)$,
 which is $\hat m \cdot \hat n$ written in spherical angles. The last
 step is $\tfrac{1 + \cos\Theta}{2} = \cos^2\tfrac{\Theta}{2}$.
-
-</details>
-
-<a id="sign-of-i"></a>
-<details>
-<summary>Why $|i\rangle$ and not $|o\rangle$ sits at $+y$</summary>
-
-[*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y)
-found two candidates for the state $+1$ along $y$,
-$\tfrac{1}{\sqrt 2}(|u\rangle + i|d\rangle)$ and
-$\tfrac{1}{\sqrt 2}(|u\rangle - i|d\rangle)$, chose the first, and
-promised that this post would say why.
-
-**Probabilities cannot decide.** The other choice replaces $i$ by $-i$
-everywhere, so $e^{i\varphi}$ becomes $e^{-i\varphi}$. The Bloch vector
-$(\sin\theta\cos\varphi,\ \sin\theta\sin\varphi,\ \cos\theta)$ becomes
-$(\sin\theta\cos\varphi,\ -\sin\theta\sin\varphi,\ \cos\theta)$: the
-sphere is mirrored in the $xz$ plane. The probability that a state is
-found in another is $|\langle \psi_{\hat n} | \psi_{\hat m} \rangle|^2 = (1 + \hat m \cdot \hat n)/2$,
-and a mirror keeps every dot product. So every probability is the same
-with either choice.
-
-**The algebra decides.** With the standard choice,
-
-$$
-\sigma_x \sigma_y = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix} = i\sigma_z ,
-$$
-
-the matrix version of $\hat x \times \hat y = \hat z$. In general, with
-$\vec a \cdot \vec\sigma = a_x \sigma_x + a_y \sigma_y + a_z \sigma_z$
-for a vector $\vec a$,
-
-$$
-(\vec a \cdot \vec\sigma)(\vec b \cdot \vec\sigma) = (\vec a \cdot \vec b)\, \hat I + i\, (\vec a \times \vec b) \cdot \vec\sigma ,
-$$
-
-and the cross product here is the right-handed one. The other choice
-replaces $\sigma_y$ by $-\sigma_y$. Then $\sigma_x \sigma_y = -i\sigma_z$,
-and every cross product turns around: the matrices describe the mirror
-image of the lab.
-
-**Where it matters.** Measurements of a single spin cannot tell the two
-choices apart. The choice matters once the spin is rotated: the
-operators that rotate the spin must combine as rotations of the lab do,
-and that requires $\sigma_x \sigma_y = i\sigma_z$. The dynamics post
-builds these operators.
 
 </details>
 
@@ -384,6 +338,49 @@ formula orthogonal states sit at opposite points, so it is $-\hat n$.
 
 ![An apparatus with its arrow along a direction n in the lab, and the Bloch sphere: the definite state +1 of this apparatus is the point n, and the definite state −1 is the opposite point −n](axis_dictionary.png)
 
+<a id="sign-of-i"></a>
+### The sign of $|i\rangle$
+
+[*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y)
+found two candidates for the state $+1$ along $y$,
+$\tfrac{1}{\sqrt 2}(|u\rangle + i|d\rangle)$ and
+$\tfrac{1}{\sqrt 2}(|u\rangle - i|d\rangle)$, chose the first, and
+promised that this post would say why.
+
+**Probabilities cannot decide.** The other choice replaces $i$ by $-i$
+everywhere, so $e^{i\varphi}$ becomes $e^{-i\varphi}$. The Bloch vector
+$(\sin\theta\cos\varphi,\ \sin\theta\sin\varphi,\ \cos\theta)$ becomes
+$(\sin\theta\cos\varphi,\ -\sin\theta\sin\varphi,\ \cos\theta)$: the
+sphere is mirrored in the $xz$ plane. The probability that a state is
+found in another is $|\langle \psi_{\hat n} | \psi_{\hat m} \rangle|^2 = (1 + \hat m \cdot \hat n)/2$,
+and a mirror keeps every dot product. So every probability is the same
+with either choice.
+
+**The algebra decides.** With the standard choice,
+
+$$
+\sigma_x \sigma_y = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix} = i\sigma_z ,
+$$
+
+the matrix version of $\hat x \times \hat y = \hat z$. In general, with
+$\vec a \cdot \vec\sigma = a_x \sigma_x + a_y \sigma_y + a_z \sigma_z$
+for any vector $\vec a$, as for $\hat n$ above,
+
+$$
+(\vec a \cdot \vec\sigma)(\vec b \cdot \vec\sigma) = (\vec a \cdot \vec b)\, \hat I + i\, (\vec a \times \vec b) \cdot \vec\sigma ,
+$$
+
+and the cross product here is the right-handed one. The other choice
+replaces $\sigma_y$ by $-\sigma_y$. Then $\sigma_x \sigma_y = -i\sigma_z$,
+and every cross product turns around: the matrices describe the mirror
+image of the lab.
+
+**Where it matters.** Measurements of a single spin cannot tell the two
+choices apart. The choice matters once the spin is rotated: the
+operators that rotate the spin must combine as rotations of the lab do,
+and that requires $\sigma_x \sigma_y = i\sigma_z$. The dynamics post
+builds these operators.
+
 ## The cosine and its half
 
 Now prepare along $\hat m$ and measure along $\hat n$, at an angle
@@ -467,15 +464,15 @@ Wishlist item 5 is paid: the geometry of the lab is in the state space.
 - **The sphere.** The two angles place each state at a point of a unit
   sphere. Orthogonal states sit at opposite points, so the sphere
   doubles angles.
-- **The sign of $|i\rangle$.** Both signs give the same probabilities;
-  the standard one makes the Pauli matrices multiply with the
-  right-handed cross product.
 - **The averages.** The averages of $\sigma_x$, $\sigma_y$, $\sigma_z$
   in a state are the coordinates of its point.
 - **The spin along any axis.** From the first post's cosine, the
   operator of the apparatus along $\hat n$ is $\hat n \cdot \vec\sigma$.
   Its outcomes are $\pm 1$, and its definite states are the points
   $\pm\hat n$.
+- **The sign of $|i\rangle$.** Both signs give the same probabilities;
+  the standard one makes the Pauli matrices multiply with the
+  right-handed cross product.
 - **The cosine and its half.** The probability of $+1$ is
   $\cos^2(\Theta/2)$, and the average is $\cos\Theta$.
 - **The Pauli matrices as maps.** Applied to a state, each Pauli matrix
