@@ -183,9 +183,7 @@ $|d\rangle$ are *up* and *down*, $|r\rangle$ and $|l\rangle$ are
 
 ## The averages are the coordinates
 
-The Bloch vector can be measured: its three coordinates are the
-averages of the three Pauli matrices. To see this, compute the averages
-in the state
+Compute the averages of the three Pauli matrices in the state
 $|\psi\rangle = a|u\rangle + b|d\rangle$, with
 $a = \cos\tfrac{\theta}{2}$ and $b = e^{i\varphi}\sin\tfrac{\theta}{2}$.
 The average of an observable is the bracket
@@ -205,7 +203,9 @@ $$
 The first line uses $\cos^2\tfrac{\theta}{2} - \sin^2\tfrac{\theta}{2} = \cos\theta$.
 The other two use $a^* b = \tfrac12 \sin\theta\, e^{i\varphi}$: the sum
 of this number and its conjugate is $\sin\theta\cos\varphi$, and
-$-i$ times their difference is $\sin\theta\sin\varphi$. So
+$-i$ times their difference is $\sin\theta\sin\varphi$. The three
+averages are the three coordinates of $\hat n$, so the Bloch vector can
+be measured:
 
 > **The averages are the Bloch vector.** In every state of the spin,
 > the averages of $\sigma_x$, $\sigma_y$ and $\sigma_z$ are the three
