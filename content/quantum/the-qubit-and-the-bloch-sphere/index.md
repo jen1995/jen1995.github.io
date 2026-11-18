@@ -261,6 +261,13 @@ vector can be measured:
 > coordinates of the state's Bloch vector:
 > $$\hat n = \big( \langle \sigma_x \rangle,\ \langle \sigma_y \rangle,\ \langle \sigma_z \rangle \big) .$$
 
+This also says what the axes of the sphere are. Until now $x$, $y$ and
+$z$ were only names of coordinates. But $\sigma_x$, $\sigma_y$ and
+$\sigma_z$ are the operators of the apparatus along the lab's $x$, $y$
+and $z$ axes, so the first coordinate of a point is the average shown
+by the apparatus along the lab's $x$ axis, and the same holds for $y$
+and $z$. The axes of the sphere are the axes of the lab.
+
 The classical model of the first post imagined the spin as an arrow
 $\vec\sigma$ whose components the apparatus would read. The window never
 shows such components, only $\pm 1$. But the *averages* of the three
