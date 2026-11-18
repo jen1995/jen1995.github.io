@@ -55,8 +55,6 @@ $$
 |a| = \cos\tfrac{\theta}{2}, \qquad |b| = \sin\tfrac{\theta}{2}, \qquad 0 \le \theta \le \pi .
 $$
 
-![Unit length: the point (|a|, |b|) lies on the quarter of the unit circle in the first quadrant, at angle χ = θ/2 from the horizontal axis; its projections are cos(θ/2) and sin(θ/2), and the ends of the quarter are |u⟩ and |d⟩](unit_length.png)
-
 The reason for the half is where the ends of the quarter circle go. Its
 two ends are $|u\rangle$, with $|a| = 1$ and $\chi = 0$, and
 $|d\rangle$, with $|b| = 1$ and $\chi = 90°$. In the next section
@@ -66,6 +64,8 @@ pole. Doubling $\chi$ gives $\theta$ exactly this range, and puts the
 orthogonal states $|u\rangle$ and $|d\rangle$ at opposite poles. That
 orthogonal states belong at opposite points is shown in
 [*Why half angles*](#why-half-angles) below.
+
+![Angles in state space and on the sphere: |u⟩ and |d⟩ are at 90° in the plane of real coordinates and at 180° on the sphere; |r⟩ is at 45° from |u⟩ in the plane and at 90° on the sphere](half_angle.png)
 
 **Global phase.** Multiplying the state by a number $e^{i\gamma}$
 [changes nothing measurable](/quantum/states-are-vectors/#global-phase).
@@ -204,8 +204,6 @@ which is $\hat m \cdot \hat n$ written in spherical angles. The last
 step is $\tfrac{1 + \cos\Theta}{2} = \cos^2\tfrac{\Theta}{2}$.
 
 </details>
-
-![Angles in state space and on the sphere: |u⟩ and |d⟩ are at 90° in the plane of real coordinates and at 180° on the sphere; |r⟩ is at 45° from |u⟩ in the plane and at 90° on the sphere](half_angle.png)
 
 ## The averages are the coordinates
 
