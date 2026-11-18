@@ -92,16 +92,16 @@ ran around a circle and took the values $0$, $\pi/2$, $\pi$ and
 $3\pi/2$ at the states $|r\rangle$, $|i\rangle$, $|l\rangle$ and
 $|o\rangle$.
 
-Two real numbers, $\theta$ and $\varphi$, describe every state of the
-spin. A direction in ordinary space is also described by two angles, and
-the rest of the post connects the two. Why the angle is written as
-$\theta/2$ will become clear in the next section.
+So a state of the spin, up to a global phase, is fixed by two real
+numbers: $\theta$ between $0$ and $\pi$, and $\varphi$ between $0$ and
+$2\pi$.
 
 ## The Bloch sphere
 
-Read $\theta$ and $\varphi$ as the spherical angles of a unit vector in
-ordinary space: $\theta$ measured from the $z$ axis, $\varphi$ around it
-from the $x$ axis.
+These are the ranges of the two spherical angles of a direction in
+ordinary space: the angle from the $z$ axis runs from $0$ to $\pi$, and
+the angle around it, counted from the $x$ axis, runs from $0$ to $2\pi$.
+So read $\theta$ and $\varphi$ as these angles.
 
 > **The Bloch sphere.** The state
 > $\cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$
