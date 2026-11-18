@@ -55,6 +55,8 @@ $$
 |a| = \cos\tfrac{\theta}{2}, \qquad |b| = \sin\tfrac{\theta}{2}, \qquad 0 \le \theta \le \pi .
 $$
 
+![Unit length: the point (|a|, |b|) lies on the quarter of the unit circle in the first quadrant, at angle χ = θ/2 from the horizontal axis; its projections are cos(θ/2) and sin(θ/2), and the ends of the quarter are |u⟩ and |d⟩](unit_length.png)
+
 The reason for the half is where the ends of the quarter circle go. Its
 two ends are $|u\rangle$, with $|a| = 1$ and $\chi = 0$, and
 $|d\rangle$, with $|b| = 1$ and $\chi = 90°$. In the next section
