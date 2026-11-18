@@ -101,12 +101,16 @@ $\beta$, and the two conditions removed two of them. With two numbers
 left, all the states can be drawn as the points of a two-dimensional
 surface.
 
-The natural surface is the unit sphere, for three reasons:
+Take the unit sphere: read $\theta$ as the angle from the $z$ axis and
+$\varphi$ as the angle around it, counted from the $x$ axis.
 
-- **The same two angles.** A point of the unit sphere is also fixed by
-  two angles, with the same ranges: the angle from the $z$ axis runs
-  from $0$ to $\pi$, and the angle around the $z$ axis, counted from the
-  $x$ axis, runs from $0$ to $2\pi$.
+![The parameters of a qubit and the sphere: the rectangle of values of θ and φ, whose top edge θ = 0 is the single state |u⟩, whose bottom edge θ = π is |d⟩, and whose left and right edges φ = 0 and φ = 2π are the same states; on the sphere these become the north pole, the south pole and one meridian, and a point (θ, φ) becomes a unit vector at angle θ from the z axis and angle φ around it](param_to_sphere.png)
+
+The sphere is the natural surface here, for three reasons:
+
+- **The same ranges.** On the sphere the angle from the $z$ axis runs
+  from $0$ to $\pi$, and the angle around it runs from $0$ to $2\pi$:
+  the ranges of $\theta$ and $\varphi$.
 - **The same special points.** At $\theta = 0$ the state is $|u\rangle$
   for every $\varphi$, because $\sin\tfrac{\theta}{2} = 0$. At
   $\theta = \pi$ it is $e^{i\varphi}|d\rangle$, which is $|d\rangle$ up
@@ -118,11 +122,6 @@ The natural surface is the unit sphere, for three reasons:
   of a unit vector from the center, that is, a direction in ordinary
   space. The apparatus also points in a direction, and the rest of the
   post connects the two.
-
-So read $\theta$ as the angle from the $z$ axis and $\varphi$ as the
-angle around it:
-
-![The parameters of a qubit and the sphere: the rectangle of values of θ and φ, whose top edge θ = 0 is the single state |u⟩, whose bottom edge θ = π is |d⟩, and whose left and right edges φ = 0 and φ = 2π are the same states; on the sphere these become the north pole, the south pole and one meridian, and a point (θ, φ) becomes a unit vector at angle θ from the z axis and angle φ around it](param_to_sphere.png)
 
 > **The Bloch sphere.** The state
 > $\cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$
