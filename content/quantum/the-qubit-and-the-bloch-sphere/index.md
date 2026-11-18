@@ -281,12 +281,17 @@ The argument has three steps.
 
 1. **The prepared state.** Call $|\hat m\rangle$ the state of a spin
    prepared with $+1$ along $\hat m$; the first post prepared such
-   states along any axis. Experiment three with $\hat n$ along $x$, $y$
-   and $z$ says that the averages of $\sigma_x$, $\sigma_y$, $\sigma_z$
-   in $|\hat m\rangle$ are $m_x$, $m_y$, $m_z$. By the last section,
-   the state with these averages is the state with Bloch vector
-   $\hat m$. So the state prepared along $\hat m$ sits on the sphere at
-   the point $\hat m$.
+   states along any axis. Experiment three measures it with the
+   apparatus along $x$: the average is the cosine of the angle between
+   $\hat m$ and $\hat x$, which is the dot product $\hat m \cdot \hat x = m_x$.
+   With the apparatus along $y$ and $z$ the averages are $m_y$ and $m_z$:
+   $$\langle \hat m | \sigma_x | \hat m \rangle = m_x , \qquad \langle \hat m | \sigma_y | \hat m \rangle = m_y , \qquad \langle \hat m | \sigma_z | \hat m \rangle = m_z .$$
+   These are measured numbers: the three averages of the prepared state
+   are the components of the direction it was prepared along. By
+   [*The averages are the coordinates*](#the-averages-are-the-coordinates),
+   the three averages of a state are the coordinates of its Bloch
+   vector. So the Bloch vector of $|\hat m\rangle$ is $\hat m$: the
+   state prepared along $\hat m$ sits on the sphere at the point $\hat m$.
 2. **The averages along $\hat n$.** Experiment three along $\hat n$
    gives, in every prepared state,
    $$\langle \hat m | \sigma_{\hat n} | \hat m \rangle = \hat m \cdot \hat n = \sum_k n_k\, m_k = \sum_k n_k \langle \hat m | \sigma_k | \hat m \rangle = \langle \hat m | \hat n \cdot \vec\sigma | \hat m \rangle ,$$
