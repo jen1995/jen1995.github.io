@@ -143,8 +143,9 @@ The six states we know land on the six ends of the axes:
 | $\lvert i\rangle = \tfrac{1}{\sqrt 2}(\lvert u\rangle + i\lvert d\rangle)$ | $\pi/2$ | $\pi/2$ | $+y$ |
 | $\lvert o\rangle = \tfrac{1}{\sqrt 2}(\lvert u\rangle - i\lvert d\rangle)$ | $\pi/2$ | $3\pi/2$ | $-y$ |
 
-The circle of relative phases from *Observables Are Hermitian
-Operators* is the equator.
+The circle of relative phases from
+[*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y)
+is the equator.
 
 <details>
 <summary>Computing the table</summary>
@@ -175,6 +176,12 @@ vector is $(\cos\varphi,\ \sin\varphi,\ 0)$:
 | $\lvert o\rangle$ | $-i$ | $3\pi/2$ | $(0, -1, 0)$ |
 
 </details>
+
+The names of the six states come from where they sit, and the picture
+shows it: $|u\rangle$ and $|d\rangle$ are *up* and *down* along $z$,
+$|r\rangle$ and $|l\rangle$ are *right* and *left* along $x$, and
+$|i\rangle$ and $|o\rangle$ are *in* and *out* along $y$, into the page
+and out of it.
 
 ![The Bloch sphere: the states |u⟩ and |d⟩ at the poles, |r⟩, |l⟩, |i⟩, |o⟩ on the equator along ±x and ±y, and a general state at polar angle θ and azimuth φ](bloch_sphere.png)
 
