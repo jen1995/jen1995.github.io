@@ -330,11 +330,11 @@ The argument has three steps.
 3. **The operator.** Take any state, and let $\hat v$ be its Bloch
    vector. By step 1, the state prepared along $\hat v$ has the same
    Bloch vector, and each point of the sphere has one state, up to a
-   global phase. So every state is the state prepared along its own
-   Bloch vector, and step 2 applies to it. So $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have
-   the same average in every state, and by the
-   [polarization lemma](/quantum/heisenbergs-table/#polarization) two
-   operators with the same averages in every state are equal.
+   global phase. Every state is therefore the state prepared along its
+   own Bloch vector, and step 2 applies to it: $\sigma_{\hat n}$ and
+   $\hat n \cdot \vec\sigma$ have the same average in every state. By
+   the [polarization lemma](/quantum/heisenbergs-table/#polarization),
+   two operators with the same averages in every state are equal.
 
 So $\sigma_{\hat n} = \hat n \cdot \vec\sigma$. Its matrix is the sum of
 the three Pauli matrices with the weights $n_x$, $n_y$, $n_z$:
