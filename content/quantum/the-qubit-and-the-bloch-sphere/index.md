@@ -333,6 +333,16 @@ The argument has three steps.
    [polarization lemma](/quantum/heisenbergs-table/#polarization) two
    operators with the same averages in every state are equal.
 
+So $\sigma_{\hat n} = \hat n \cdot \vec\sigma$. Its matrix is the sum of
+the three Pauli matrices with the weights $n_x$, $n_y$, $n_z$:
+
+$$
+\begin{aligned}
+\hat n \cdot \vec\sigma &= n_x \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} + n_y \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} + n_z \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \\
+&= \begin{pmatrix} n_z & n_x - i n_y \\ n_x + i n_y & -n_z \end{pmatrix} .
+\end{aligned}
+$$
+
 > **The spin along $\hat n$.**
 > $$\sigma_{\hat n} = \hat n \cdot \vec\sigma = \begin{pmatrix} n_z & n_x - i n_y \\ n_x + i n_y & -n_z \end{pmatrix} .$$
 
