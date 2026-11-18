@@ -314,24 +314,22 @@ The argument has three steps.
      the three averages of a state, whatever its vector in
      $\mathbb C^2$, are the coordinates of its Bloch vector.
 
-   The two results are the same three numbers:
-   $$\text{Bloch vector of } |\hat m\rangle = \big( \langle \sigma_x \rangle, \langle \sigma_y \rangle, \langle \sigma_z \rangle \big) = (m_x, m_y, m_z) = \hat m .$$
+   Write $\vec\sigma = (\sigma_x, \sigma_y, \sigma_z)$ for the triple of
+   Pauli matrices, so that $\langle \vec\sigma \rangle$ is the triple of
+   their averages. The two results are the same three numbers:
+   $$\text{Bloch vector of } |\hat m\rangle = \langle \hat m | \vec\sigma | \hat m \rangle = (m_x, m_y, m_z) = \hat m .$$
    The state prepared along $\hat m$ sits on the sphere at the point
-   $\hat m$.
+   $\hat m$. The letter $\vec\sigma$ is the one the classical model used
+   for its arrow, and on purpose: the averages of the three matrices
+   form the arrow that model was looking for.
 2. **The averages along $\hat n$.** Let $\sigma_{\hat n}$ be the
    operator of the apparatus along $\hat n$, not known yet. Experiment
    three gives its average in the prepared state:
    $$\langle \hat m | \sigma_{\hat n} | \hat m \rangle = \hat m \cdot \hat n .$$
    The right side can be written through the averages of step 1:
    $$\hat m \cdot \hat n = \sum_k n_k\, m_k = \sum_k n_k \langle \hat m | \sigma_k | \hat m \rangle = \langle \hat m | \hat n \cdot \vec\sigma | \hat m \rangle ,$$
-   where $\vec\sigma = (\sigma_x, \sigma_y, \sigma_z)$ is the triple of
-   Pauli matrices and
-   $\hat n \cdot \vec\sigma = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$.
+   where $\hat n \cdot \vec\sigma = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$.
    The last step holds because the bracket is linear in the operator.
-   The same letter named the classical arrow in
-   [*The averages are the coordinates*](#the-averages-are-the-coordinates),
-   and the choice is deliberate: there the averages of these three
-   matrices turned out to be the Bloch vector, $\langle \vec\sigma \rangle = \hat n$.
 3. **The operator.** By step 1, every state is the state prepared
    along its own Bloch vector. So $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have
    the same average in every state, and by the
