@@ -209,19 +209,21 @@ $$
 \end{aligned}
 $$
 
-**A product needed twice.** The averages along $x$ and $y$ both contain
-$a^* b$ and its conjugate $b^* a$. With
-$2\sin\tfrac{\theta}{2}\cos\tfrac{\theta}{2} = \sin\theta$,
-
-$$
-a^* b = \cos\tfrac{\theta}{2}\, e^{i\varphi} \sin\tfrac{\theta}{2} = \tfrac12 \sin\theta\, e^{i\varphi} , \qquad b^* a = \tfrac12 \sin\theta\, e^{-i\varphi} .
-$$
-
 **Along $x$.** The matrix swaps the two coordinates:
 
 $$
-\sigma_x |\psi\rangle = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} b \\ a \end{pmatrix} ,
+\sigma_x |\psi\rangle = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} b \\ a \end{pmatrix} .
 $$
+
+The inner product with $|\psi\rangle$ contains $a^* b$ and its
+conjugate $b^* a$. With
+$2\sin\tfrac{\theta}{2}\cos\tfrac{\theta}{2} = \sin\theta$,
+
+$$
+a^* b = \cos\tfrac{\theta}{2}\, e^{i\varphi} \sin\tfrac{\theta}{2} = \tfrac12 \sin\theta\, e^{i\varphi} , \qquad b^* a = \tfrac12 \sin\theta\, e^{-i\varphi} ,
+$$
+
+and so
 
 $$
 \begin{aligned}
@@ -236,8 +238,10 @@ since $e^{i\varphi} + e^{-i\varphi} = 2\cos\varphi$.
 $-i$ and $i$:
 
 $$
-\sigma_y |\psi\rangle = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} -i b \\ i a \end{pmatrix} ,
+\sigma_y |\psi\rangle = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} -i b \\ i a \end{pmatrix} .
 $$
+
+The inner product contains the same $a^* b$ and $b^* a$ as along $x$:
 
 $$
 \begin{aligned}
