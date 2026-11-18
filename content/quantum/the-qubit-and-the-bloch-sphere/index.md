@@ -293,7 +293,12 @@ The argument has three steps.
 1. **The prepared state.** Call $|\hat m\rangle$ the state of a spin
    prepared with $+1$ along $\hat m$. By experiment three, its averages
    along $x$, $y$ and $z$ are the cosines of the angles between $\hat m$
-   and the axes, $m_x$, $m_y$ and $m_z$. By
+   and the three axes. For a unit vector these cosines are its
+   coordinates: the angle $\alpha$ between $\hat m$ and $\hat x$ has
+   $\cos\alpha = \hat m \cdot \hat x = m_x$, and the same holds for $y$
+   and $z$. (They are called the
+   [direction cosines](https://en.wikipedia.org/wiki/Direction_cosine)
+   of $\hat m$.) So the averages are $m_x$, $m_y$ and $m_z$. By
    [*The averages are the coordinates*](#the-averages-are-the-coordinates),
    the averages are the Bloch vector, so the Bloch vector of
    $|\hat m\rangle$ is $\hat m$: the state prepared along $\hat m$ sits
