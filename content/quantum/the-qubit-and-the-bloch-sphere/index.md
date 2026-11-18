@@ -92,16 +92,37 @@ ran around a circle and took the values $0$, $\pi/2$, $\pi$ and
 $3\pi/2$ at the states $|r\rangle$, $|i\rangle$, $|l\rangle$ and
 $|o\rangle$.
 
-So a state of the spin, up to a global phase, is fixed by two real
-numbers: $\theta$ between $0$ and $\pi$, and $\varphi$ between $0$ and
-$2\pi$.
-
 ## The Bloch sphere
 
-These are the ranges of the two spherical angles of a direction in
-ordinary space: the angle from the $z$ axis runs from $0$ to $\pi$, and
-the angle around it, counted from the $x$ axis, runs from $0$ to $2\pi$.
-So read $\theta$ and $\varphi$ as these angles.
+So a state of the spin, up to a global phase, is fixed by two real
+numbers: $\theta$ between $0$ and $\pi$, and $\varphi$ between $0$ and
+$2\pi$. We started from four real numbers, $|a|$, $|b|$, $\alpha$ and
+$\beta$, and the two conditions removed two of them. With two numbers
+left, all the states can be drawn as the points of a two-dimensional
+surface.
+
+The natural surface is the unit sphere, for three reasons:
+
+- **The same two angles.** A point of the unit sphere is also fixed by
+  two angles, with the same ranges: the angle from the $z$ axis runs
+  from $0$ to $\pi$, and the angle around the $z$ axis, counted from the
+  $x$ axis, runs from $0$ to $2\pi$.
+- **The same special points.** At $\theta = 0$ the state is $|u\rangle$
+  for every $\varphi$, because $\sin\tfrac{\theta}{2} = 0$. At
+  $\theta = \pi$ it is $e^{i\varphi}|d\rangle$, which is $|d\rangle$ up
+  to a global phase for every $\varphi$. On the sphere the angle around
+  the axis stops mattering at the two poles in the same way. And
+  $\varphi = 0$ and $\varphi = 2\pi$ give the same state, just as one
+  full turn around the axis returns to the same point.
+- **Points are directions.** Every point of the unit sphere is the end
+  of a unit vector from the center, that is, a direction in ordinary
+  space. The apparatus also points in a direction, and the rest of the
+  post connects the two.
+
+So read $\theta$ as the angle from the $z$ axis and $\varphi$ as the
+angle around it:
+
+![The parameters of a qubit and the sphere: the rectangle of values of θ and φ, whose top edge θ = 0 is the single state |u⟩, whose bottom edge θ = π is |d⟩, and whose left and right edges φ = 0 and φ = 2π are the same states; on the sphere these become the north pole, the south pole and one meridian, and a point (θ, φ) becomes a unit vector at angle θ from the z axis and angle φ around it](param_to_sphere.png)
 
 > **The Bloch sphere.** The state
 > $\cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$
@@ -121,9 +142,8 @@ The six states we know land on the six ends of the axes:
 | $\lvert i\rangle = \tfrac{1}{\sqrt 2}(\lvert u\rangle + i\lvert d\rangle)$ | $\pi/2$ | $\pi/2$ | $+y$ |
 | $\lvert o\rangle = \tfrac{1}{\sqrt 2}(\lvert u\rangle - i\lvert d\rangle)$ | $\pi/2$ | $3\pi/2$ | $-y$ |
 
-At the poles $\varphi$ does not matter, because $\sin\tfrac{\theta}{2}$
-or $\cos\tfrac{\theta}{2}$ is zero there. The circle of relative phases
-from *Observables Are Hermitian Operators* is the equator.
+The circle of relative phases from *Observables Are Hermitian
+Operators* is the equator.
 
 <details>
 <summary>Computing the table</summary>
