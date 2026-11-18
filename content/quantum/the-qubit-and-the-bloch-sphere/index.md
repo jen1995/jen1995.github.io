@@ -126,9 +126,11 @@ angle around it:
 
 > **The Bloch sphere.** The state
 > $\cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$
-> corresponds to the point
-> $\hat n = (\sin\theta\cos\varphi,\ \sin\theta\sin\varphi,\ \cos\theta)$
-> of the unit sphere, called its **Bloch vector**. Every state has one
+> corresponds to the point of the unit sphere with
+> [spherical angles](https://en.wikipedia.org/wiki/Spherical_coordinate_system)
+> $\theta$ and $\varphi$, that is, to the unit vector
+> $\hat n = (\sin\theta\cos\varphi,\ \sin\theta\sin\varphi,\ \cos\theta)$,
+> called its **Bloch vector**. Every state has one
 > point, and every point has one state, up to a global phase.
 
 The six states we know land on the six ends of the axes:
