@@ -278,9 +278,9 @@ and the same holds for $y$ and $z$.
 > sphere are the axes of the lab: the coordinate of a point along an
 > axis is the average shown by the apparatus along that axis.
 
-<a id="prepared-state"></a>**The state prepared along a direction.** Which
-vector of $\mathbb C^2$ describes a spin prepared with $+1$ along a
-direction $\hat m$ of the lab? Call it $|\hat m\rangle$.
+<a id="prepared-state"></a>**The state prepared along a direction.** A spin
+is prepared with $+1$ along a direction $\hat m$ of the lab. Which
+vector $|\hat m\rangle$ of $\mathbb C^2$ describes it?
 
 Each point of the sphere has one state, so it is enough to find the
 Bloch vector of $|\hat m\rangle$. Its coordinates are the averages along
