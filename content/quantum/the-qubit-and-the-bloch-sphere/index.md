@@ -339,16 +339,19 @@ The argument has three steps.
    Pauli matrices and
    $\hat n \cdot \vec\sigma = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$.
    The last step holds because the bracket is linear in the operator.
-3. **The operator.** Take any state, and let $\hat v$ be its Bloch
-   vector. By step 1, the state prepared along $\hat v$ has the same
-   Bloch vector, and each point of the sphere has one state, up to a
-   global phase. Every state is therefore the state prepared along its
-   own Bloch vector, and step 2 applies to it: $\sigma_{\hat n}$ and
-   $\hat n \cdot \vec\sigma$ have the same average in every state. By
-   the [polarization lemma](/quantum/heisenbergs-table/#polarization),
-   two operators with the same averages in every state are equal.
+3. **The operator.** Step 2 is about prepared states, but every state
+   is one of them. A state with Bloch vector $\hat v$ and the state
+   prepared along $\hat v$ sit at the same point (step 1), and each
+   point of the sphere has one state, up to a global phase.
 
-So $\sigma_{\hat n} = \hat n \cdot \vec\sigma$. Its matrix is the sum of
+   So $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have the same
+   average in every state.
+
+   By the [polarization lemma](/quantum/heisenbergs-table/#polarization),
+   two operators with the same averages in every state are equal:
+   $\sigma_{\hat n} = \hat n \cdot \vec\sigma$.
+
+The matrix of $\hat n \cdot \vec\sigma$ is the sum of
 the three Pauli matrices with the weights $n_x$, $n_y$, $n_z$:
 
 $$
