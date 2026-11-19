@@ -296,7 +296,7 @@ $\cos\Theta$. With the apparatus along $\hat x$, this cosine is
 $\hat m \cdot \hat x = m_x$. Along $\hat y$ and $\hat z$ it is $m_y$ and
 $m_z$.
 
-![Experiment three of the first post: a spin prepared with +1 along m, the apparatus turned to n at an angle Θ, single readings ±1, and their average following cos Θ](experiment_three.png)
+![A spin prepared with +1 along m and measured along the three axes of the lab: the averages are m_x, m_y and m_z, the components of m](prepared_state.png)
 
 **Formulas.** By the box *The averages are the Bloch vector*, the
 averages of a state with angles $\theta$ and $\varphi$ along $x$, $y$
@@ -359,6 +359,8 @@ or $z$. Now point it along any unit vector $\hat n$. Which operator
 $\sigma_{\hat n}$ belongs to this measurement? The answer comes from
 experiment three again, now with the apparatus along $\hat n$: a spin
 prepared along $\hat m$ gives the average $\hat m \cdot \hat n$.
+
+![Experiment three of the first post: a spin prepared with +1 along m, the apparatus turned to n at an angle Θ, single readings ±1, and their average following cos Θ](experiment_three.png)
 
 The argument has two steps.
 
