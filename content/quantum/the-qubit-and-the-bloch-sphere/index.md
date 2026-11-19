@@ -316,8 +316,13 @@ The argument has three steps.
    same way:
    $$m_x = \sin\theta\cos\varphi , \qquad m_y = \sin\theta\sin\varphi , \qquad m_z = \cos\theta .$$
 
-   So the Bloch vector of $|\hat m\rangle$ is $\hat m$: its angles
-   $\theta$ and $\varphi$ are the spherical angles of $\hat m$, and
+   These are equations for the unknown angles. The third,
+   $\cos\theta = m_z$, gives $\theta$ between $0$ and $\pi$. The first
+   two then give $\cos\varphi$ and $\sin\varphi$, which fix $\varphi$;
+   at the poles, where $\sin\theta = 0$, $\varphi$ does not matter. The
+   solution exists because $m_x^2 + m_y^2 + m_z^2 = 1$, and it says that
+   $\theta$ and $\varphi$ are the spherical angles of $\hat m$. With
+   them the state vector is
    $$|\hat m\rangle = \cos\tfrac{\theta}{2}\,|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}\,|d\rangle .$$
    The state prepared along $\hat m$ sits on the sphere at the point
    $\hat m$.
