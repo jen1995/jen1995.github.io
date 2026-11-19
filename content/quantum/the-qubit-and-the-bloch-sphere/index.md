@@ -339,10 +339,16 @@ The argument has three steps.
    Pauli matrices and
    $\hat n \cdot \vec\sigma = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$.
    The last step holds because the bracket is linear in the operator.
-3. **The operator.** Step 2 is about prepared states, but every state
-   is one of them. A state with Bloch vector $\hat v$ and the state
-   prepared along $\hat v$ sit at the same point (step 1), and each
-   point of the sphere has one state, up to a global phase.
+3. **The operator.** Step 2 gives the equality of averages only in the
+   states $|\hat m\rangle$, the ones a spin is prepared in along some
+   direction $\hat m$. The polarization lemma below needs it in every
+   vector of $\mathbb C^2$.
+
+   Every vector of $\mathbb C^2$ is one of the $|\hat m\rangle$. Take
+   any state, and let $\hat v$ be its Bloch vector. By step 1,
+   $|\hat v\rangle$ has the same Bloch vector, and each point of the
+   sphere has one state, up to a global phase. So the state is
+   $|\hat v\rangle$.
 
    So $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have the same
    average in every state.
