@@ -340,8 +340,9 @@ The argument has three steps.
    $\hat n \cdot \vec\sigma = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$.
    The last step holds because the bracket is linear in the operator.
 3. **The operator.** Step 1 gives every direction $\hat m$ in the lab
-   a state $|\hat m\rangle$, and step 2 holds in these states. Does every
-   state come from some direction in this way?
+   a state $|\hat m\rangle$. Step 2 showed that in these states the
+   unknown $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have the same
+   average. Does every state come from some direction in this way?
 
    It does. Every state has a Bloch vector $\hat v$, and by
    [*The averages are the coordinates*](#the-averages-are-the-coordinates)
