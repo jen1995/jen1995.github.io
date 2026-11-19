@@ -346,11 +346,10 @@ The argument has three steps.
    that is, can every state be prepared by the apparatus turned along
    some direction?
 
-   It does. Every state has a Bloch vector $\hat v$, and by
-   [*The averages are the coordinates*](#the-averages-are-the-coordinates)
-   it is a direction in the lab. By step 1, $|\hat v\rangle$ sits at the
-   same point $\hat v$, and each point of the sphere has one state, up
-   to a global phase. So the state is $|\hat v\rangle$.
+   It can. Every state has a Bloch vector $\hat v$, a unit vector, and
+   the apparatus can be turned along it. By step 1, $|\hat v\rangle$ sits
+   at the same point $\hat v$, and each point of the sphere has one
+   state, up to a global phase. So the state is $|\hat v\rangle$.
 
    Hence $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have the same
    average in every state.
