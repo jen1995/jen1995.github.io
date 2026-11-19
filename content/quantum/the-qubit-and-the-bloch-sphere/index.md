@@ -356,8 +356,10 @@ or $z$. Now point it along any unit vector $\hat n$.
 
 **Why an operator.** Experiment three already gives the average along
 $\hat n$ in every state, since every state is prepared along some
-direction. With two outcomes the average also fixes the probabilities,
-$P(+1) = (1 + \langle \sigma \rangle)/2$. The operator gives what
+direction. With two outcomes the average also fixes the probabilities.
+The average is $\langle \sigma \rangle = (+1) P(+1) + (-1) P(-1)$, and
+the probabilities add up to $P(+1) + P(-1) = 1$. Adding the two
+equations gives $P(+1) = (1 + \langle \sigma \rangle)/2$. The operator gives what
 averages cannot: *the state after a measurement along $\hat n$*, which
 is an eigenvector of the operator, and *a way to combine measurements
 along different axes*, which the next posts need for the uncertainty
