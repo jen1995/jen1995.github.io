@@ -332,15 +332,15 @@ $|\hat v\rangle$.
 > Bloch vector is $\hat m$. Every state of the spin is prepared in this
 > way along its own Bloch vector.
 
-So the Bloch vector of a state is the direction in the lab along which
-it is prepared. The classical model of the first post imagined the spin
-as such an arrow, a vector $\vec\sigma$ whose components the apparatus
-would read. The window never shows such components, only $\pm 1$. But
-the *averages* of the three readings are the components of an arrow of
-unit length, the Bloch vector. The classical arrow had one more
-property: an apparatus turned along any direction $\hat n$ would read
-its projection on $\hat n$. The next section shows that the average
-along $\hat n$ is the projection of the Bloch vector on $\hat n$.
+So the Bloch vector of a state is the unit vector along which it is
+prepared. The classical model of the first post also described the spin
+by a vector, $\vec\sigma$, whose components the apparatus would read.
+The window never shows such components, only $\pm 1$. But the
+*averages* of the three readings are the components of a unit vector,
+the Bloch vector. The classical vector had one more property: an
+apparatus turned along any unit vector $\hat n$ would read its
+projection on $\hat n$. The next section shows that the average along
+$\hat n$ is the projection of the Bloch vector on $\hat n$.
 
 Many texts take the equality
 $\hat n = (\langle \sigma_x \rangle, \langle \sigma_y \rangle, \langle \sigma_z \rangle)$
@@ -404,7 +404,7 @@ $$
 
 > **Averages along any axis.** In every state, the average shown by
 > the apparatus along $\hat n$ is the projection of the Bloch vector on
-> $\hat n$, as the classical arrow was expected to behave.
+> $\hat n$, as for the classical vector $\vec\sigma$.
 
 **Outcomes.** Square the matrix:
 
