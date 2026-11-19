@@ -339,10 +339,7 @@ prepared. The classical model of the first post also described the spin
 by a vector, $\vec\sigma$, whose components the apparatus would read.
 The window never shows such components, only $\pm 1$. But the
 *averages* of the three readings are the components of a unit vector,
-the Bloch vector. The classical vector had one more property: an
-apparatus turned along any unit vector $\hat n$ would read its
-projection on $\hat n$. The next section shows that the average along
-$\hat n$ is the projection of the Bloch vector on $\hat n$.
+the Bloch vector.
 
 Many texts take the equality
 $\hat n = (\langle \sigma_x \rangle, \langle \sigma_y \rangle, \langle \sigma_z \rangle)$
@@ -398,7 +395,10 @@ $$
 > **The spin along $\hat n$.**
 > $$\sigma_{\hat n} = \hat n \cdot \vec\sigma = \begin{pmatrix} n_z & n_x - i n_y \\ n_x + i n_y & -n_z \end{pmatrix} .$$
 
-**The projection.** In any state, the average of
+**The projection.** The classical model of the first post expected an
+apparatus turned along $\hat n$ to read the projection of the vector
+$\vec\sigma$ on $\hat n$. The readings are $\pm 1$ instead, but their
+average behaves in this way. In any state, the average of
 $\sigma_{\hat n} = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$ is the
 same sum of averages, because the bracket is linear in the operator:
 
