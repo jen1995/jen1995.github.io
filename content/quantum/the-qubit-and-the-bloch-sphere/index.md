@@ -352,10 +352,21 @@ averages (see the references).
 ## The operator of the spin along any axis
 
 So far the operators were known only for the apparatus along $x$, $y$
-or $z$. Now point it along any unit vector $\hat n$. Which operator
-$\sigma_{\hat n}$ belongs to this measurement? The answer comes from
-experiment three again, now with the apparatus along $\hat n$: a spin
-prepared along $\hat m$ gives the average $\hat m \cdot \hat n$.
+or $z$. Now point it along any unit vector $\hat n$.
+
+**Why an operator.** Experiment three already gives the average along
+$\hat n$ in every state, since every state is prepared along some
+direction. With two outcomes the average also fixes the probabilities,
+$P(+1) = (1 + \langle \sigma \rangle)/2$. The operator gives what
+averages cannot: *the state after a measurement along $\hat n$*, which
+is an eigenvector of the operator, and *a way to combine measurements
+along different axes*, which the next posts need for the uncertainty
+relation and for pairs of spins.
+
+Which operator $\sigma_{\hat n}$ belongs to this measurement? The answer
+comes from experiment three again, now with the apparatus along
+$\hat n$: a spin prepared along $\hat m$ gives the average
+$\hat m \cdot \hat n$.
 
 ![Experiment three of the first post: a spin prepared with +1 along m, the apparatus turned to n at an angle Θ, single readings ±1, and their average following cos Θ](experiment_three.png)
 
