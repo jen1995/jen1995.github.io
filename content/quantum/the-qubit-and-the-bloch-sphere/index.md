@@ -272,7 +272,11 @@ and $z$ axes:
 [*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/#sigma-y)
 built them from these measurements. So the first coordinate of a
 point is the average shown by the apparatus along the lab's $x$ axis,
-and the same holds for $y$ and $z$. The axes of the sphere are the axes of the lab.
+and the same holds for $y$ and $z$.
+
+> **The axes of the sphere.** The $x$, $y$ and $z$ axes of the Bloch
+> sphere are the axes of the lab: the coordinate of a point along an
+> axis is the average shown by the apparatus along that axis.
 
 <a id="prepared-state"></a>**The state prepared along a direction.** Which
 vector of $\mathbb C^2$ describes a spin prepared with $+1$ along a
@@ -304,14 +308,8 @@ exists because $m_x^2 + m_y^2 + m_z^2 = 1$.
 
 The three equations are the formulas for the coordinates of a unit
 vector through its spherical angles. So the $\theta$ and $\varphi$ they
-give are the spherical angles of $\hat m$, and the state vector is
-
-$$
-|\hat m\rangle = \cos\tfrac{\theta}{2}\,|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}\,|d\rangle .
-$$
-
-The state prepared along $\hat m$ sits on the sphere at the point
-$\hat m$.
+give are the spherical angles of $\hat m$, and the Bloch vector of
+$|\hat m\rangle$ is $\hat m$ itself.
 
 The converse holds too: every state can be prepared by the apparatus
 turned along some direction. A state has a Bloch vector $\hat v$, a
@@ -319,6 +317,13 @@ unit vector, and the apparatus can be turned along it. The state
 $|\hat v\rangle$ sits at the same point $\hat v$, and each point of the
 sphere has one state, up to a global phase. So the state is
 $|\hat v\rangle$.
+
+> **The prepared state.** A spin prepared with $+1$ along a direction
+> $\hat m$ of the lab is in the state
+> $$|\hat m\rangle = \cos\tfrac{\theta}{2}\,|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}\,|d\rangle ,$$
+> where $\theta$ and $\varphi$ are the spherical angles of $\hat m$. Its
+> Bloch vector is $\hat m$. Every state of the spin is prepared in this
+> way along its own Bloch vector.
 
 So the Bloch vector of a state is the direction in the lab along which
 it is prepared. The classical model of the first post imagined the spin
@@ -390,8 +395,9 @@ $$
 \langle \sigma_{\hat n} \rangle = n_x \langle \sigma_x \rangle + n_y \langle \sigma_y \rangle + n_z \langle \sigma_z \rangle = \hat n \cdot (\text{Bloch vector}) .
 $$
 
-The average along $\hat n$ is the projection of the Bloch vector on
-$\hat n$, the property the classical arrow was expected to have.
+> **Averages along any axis.** In every state, the average shown by
+> the apparatus along $\hat n$ is the projection of the Bloch vector on
+> $\hat n$, as the classical arrow was expected to behave.
 
 **Outcomes.** Square the matrix:
 
