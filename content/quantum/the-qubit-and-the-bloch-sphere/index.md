@@ -263,6 +263,8 @@ vector can be measured:
 > coordinates of the state's Bloch vector:
 > $$\hat n = \big( \langle \sigma_x \rangle,\ \langle \sigma_y \rangle,\ \langle \sigma_z \rangle \big) .$$
 
+![The averages of three measurements, along x, y and z, in one state: each is a number between −1 and +1, and together they are the coordinates of the Bloch vector of the state](averages_vector.png)
+
 This also says what the axes of the sphere are. Until now $x$, $y$ and
 $z$ were only names of coordinates. But $\sigma_x$, $\sigma_y$ and
 $\sigma_z$ are the operators of the apparatus along the lab's $x$, $y$
@@ -288,8 +290,7 @@ by an angle $\Theta$ from $\hat m$ gives the average $\cos\Theta$.
 Let $\theta$ and $\varphi$ be the angles of $|\hat m\rangle$. With the
 apparatus along $\hat x$, the cosine is $\hat m \cdot \hat x = m_x$. By
 the box *The averages are the Bloch vector*, the same average is
-$\sin\theta\cos\varphi$. With $y$
-and $z$ in the same way:
+$\sin\theta\cos\varphi$. With $y$ and $z$ in the same way:
 
 $$
 m_x = \sin\theta\cos\varphi , \qquad m_y = \sin\theta\sin\varphi , \qquad m_z = \cos\theta .
@@ -329,8 +330,6 @@ property: an apparatus turned along any direction $\hat n$ would read
 its projection on $\hat n$. The next section shows that the average
 along $\hat n$ is the projection of the Bloch vector on $\hat n$.
 
-![The averages of three measurements, along x, y and z, in one state: each is a number between −1 and +1, and together they are the coordinates of the Bloch vector of the state](averages_vector.png)
-
 Many texts take the equality
 $\hat n = (\langle \sigma_x \rangle, \langle \sigma_y \rangle, \langle \sigma_z \rangle)$
 as the definition of the Bloch vector. Here it is a result, because the
@@ -341,12 +340,11 @@ averages (see the references).
 
 ## The spin along any axis
 
-So far the apparatus pointed along $x$, $y$ or $z$. Now point it along
-any unit vector $\hat n$. Which operator $\sigma_{\hat n}$ belongs to
-this measurement? The answer comes from the first post's
-[experiment three](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow):
-a spin prepared with $+1$ along $\hat m$ and measured along $\hat n$
-gives the average $\hat m \cdot \hat n$.
+So far the operators were known only for the apparatus along $x$, $y$
+or $z$. Now point it along any unit vector $\hat n$. Which operator
+$\sigma_{\hat n}$ belongs to this measurement? The answer comes from
+experiment three again, now with the apparatus along $\hat n$: a spin
+prepared along $\hat m$ gives the average $\hat m \cdot \hat n$.
 
 The argument has two steps.
 
