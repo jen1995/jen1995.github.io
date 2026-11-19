@@ -128,7 +128,7 @@ The sphere is the natural surface here, for three reasons:
 > corresponds to the point of the unit sphere with
 > [spherical angles](https://en.wikipedia.org/wiki/Spherical_coordinate_system)
 > $\theta$ and $\varphi$, that is, to the unit vector
-> $\hat n = (\sin\theta\cos\varphi,\ \sin\theta\sin\varphi,\ \cos\theta)$,
+> $\hat v = (\sin\theta\cos\varphi,\ \sin\theta\sin\varphi,\ \cos\theta)$,
 > called its **Bloch vector**. Every state has one
 > point, and every point has one state, up to a global phase.
 
@@ -255,13 +255,13 @@ $$
 since $e^{i\varphi} - e^{-i\varphi} = 2i\sin\varphi$ and
 $-\tfrac{i}{2} \cdot 2i = 1$.
 
-The three averages are the three coordinates of $\hat n$, so the Bloch
+The three averages are the three coordinates of $\hat v$, so the Bloch
 vector can be measured:
 
 > **The averages are the Bloch vector.** In every state of the spin,
 > the averages of $\sigma_x$, $\sigma_y$ and $\sigma_z$ are the three
 > coordinates of the state's Bloch vector:
-> $$\hat n = \big( \langle \sigma_x \rangle,\ \langle \sigma_y \rangle,\ \langle \sigma_z \rangle \big) .$$
+> $$\hat v = \big( \langle \sigma_x \rangle,\ \langle \sigma_y \rangle,\ \langle \sigma_z \rangle \big) .$$
 
 ![The averages of three measurements, along x, y and z, in one state: each is a number between −1 and +1, and together they are the coordinates of the Bloch vector of the state](averages_vector.png)
 
@@ -342,7 +342,7 @@ The window never shows such components, only $\pm 1$. But the
 the Bloch vector.
 
 Many texts take the equality
-$\hat n = (\langle \sigma_x \rangle, \langle \sigma_y \rangle, \langle \sigma_z \rangle)$
+$\hat v = (\langle \sigma_x \rangle, \langle \sigma_y \rangle, \langle \sigma_z \rangle)$
 as the definition of the Bloch vector. Here it is a result, because the
 sphere was built from the two angles alone. Nielsen and Chuang have
 both: in their first chapter the sphere comes from the two angles, and
@@ -421,15 +421,16 @@ $$
 $$
 
 The inner product with $|\psi\rangle$ splits over this sum term by
-term, and each term is an average along an axis, that is, a coordinate
-of $\hat v$:
+term, and each term is an average along an axis:
 
 $$
 \begin{aligned}
 \langle \psi | \sigma_{\hat n} | \psi \rangle &= n_x \langle \psi | \sigma_x | \psi \rangle + n_y \langle \psi | \sigma_y | \psi \rangle + n_z \langle \psi | \sigma_z | \psi \rangle \\
-&= n_x v_x + n_y v_y + n_z v_z = \hat n \cdot \hat v .
+&= \hat n \cdot \big( \langle \sigma_x \rangle, \langle \sigma_y \rangle, \langle \sigma_z \rangle \big) = \hat n \cdot \hat v ,
 \end{aligned}
 $$
+
+by the box *The averages are the Bloch vector*.
 
 > **Averages along any axis.** In every state, the average shown by
 > the apparatus along $\hat n$ is the projection of the Bloch vector on
