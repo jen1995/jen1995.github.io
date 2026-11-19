@@ -349,7 +349,7 @@ both: in their first chapter the sphere comes from the two angles, and
 in an exercise of the second chapter the Bloch vector comes from the
 averages (see the references).
 
-## The spin along any axis
+## The operator of the spin along any axis
 
 So far the operators were known only for the apparatus along $x$, $y$
 or $z$. Now point it along any unit vector $\hat n$. Which operator
@@ -625,7 +625,7 @@ Wishlist item 5 is paid: the geometry of the lab is in the state space.
 - **The averages.** The averages of $\sigma_x$, $\sigma_y$, $\sigma_z$
   in a state are the coordinates of its point, and the point is the
   direction in the lab along which the state is prepared.
-- **The spin along any axis.** From the first post's cosine, the
+- **The operator along any axis.** From the first post's cosine, the
   operator of the apparatus along $\hat n$ is $\hat n \cdot \vec\sigma$.
   Its outcomes are $\pm 1$, and its definite states are the points
   $\pm\hat n$.
