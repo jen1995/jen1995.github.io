@@ -282,34 +282,41 @@ and the same holds for $y$ and $z$.
 is prepared with $+1$ along a direction $\hat m$ of the lab. Which
 vector $|\hat m\rangle$ of $\mathbb C^2$ describes it?
 
-Each point of the sphere has one state, so it is enough to find the
-Bloch vector of $|\hat m\rangle$. Its coordinates are the averages along
-the lab's axes, and the first post measured them: in
-[experiment three](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow),
-a spin prepared along $\hat m$ and measured with the apparatus turned
-by an angle $\Theta$ from $\hat m$ gives the average $\cos\Theta$.
+The state is fixed by its two angles $\theta$ and $\varphi$, still
+unknown. To find them, take the averages of $|\hat m\rangle$ along the
+three axes of the lab. They can be written in two ways: as measured
+numbers and as formulas in $\theta$ and $\varphi$. Setting the two equal
+gives equations for the angles.
+
+**Measured.** In
+[experiment three](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow)
+of the first post, a spin prepared along $\hat m$ and measured with the
+apparatus turned by an angle $\Theta$ from $\hat m$ gives the average
+$\cos\Theta$. With the apparatus along $\hat x$, this cosine is
+$\hat m \cdot \hat x = m_x$. Along $\hat y$ and $\hat z$ it is $m_y$ and
+$m_z$.
 
 ![Experiment three of the first post: a spin prepared with +1 along m, the apparatus turned to n at an angle Θ, single readings ±1, and their average following cos Θ](experiment_three.png)
 
-Let $\theta$ and $\varphi$ be the angles of $|\hat m\rangle$. With the
-apparatus along $\hat x$, the cosine is $\hat m \cdot \hat x = m_x$. By
-the box *The averages are the Bloch vector*, the same average is
-$\sin\theta\cos\varphi$. With $y$ and $z$ in the same way:
+**Formulas.** By the box *The averages are the Bloch vector*, the
+averages of a state with angles $\theta$ and $\varphi$ along $x$, $y$
+and $z$ are $\sin\theta\cos\varphi$, $\sin\theta\sin\varphi$ and
+$\cos\theta$.
+
+**Equations.** Both describe the same averages of the same state:
 
 $$
 m_x = \sin\theta\cos\varphi , \qquad m_y = \sin\theta\sin\varphi , \qquad m_z = \cos\theta .
 $$
 
-These are equations for the unknown angles. The third,
-$\cos\theta = m_z$, gives $\theta$ between $0$ and $\pi$. The first two
-then give $\cos\varphi$ and $\sin\varphi$, which fix $\varphi$; at the
-poles, where $\sin\theta = 0$, $\varphi$ does not matter. The solution
-exists because $m_x^2 + m_y^2 + m_z^2 = 1$.
-
-The three equations are the formulas for the coordinates of a unit
-vector through its spherical angles. So the $\theta$ and $\varphi$ they
-give are the spherical angles of $\hat m$, and the Bloch vector of
-$|\hat m\rangle$ is $\hat m$ itself.
+**Solution.** The third equation, $\cos\theta = m_z$, gives $\theta$
+between $0$ and $\pi$. The first two then give $\cos\varphi$ and
+$\sin\varphi$, which fix $\varphi$; at the poles, where
+$\sin\theta = 0$, $\varphi$ does not matter. The solution exists because
+$m_x^2 + m_y^2 + m_z^2 = 1$. The equations are the formulas for the
+coordinates of a unit vector through its spherical angles, so $\theta$
+and $\varphi$ are the spherical angles of $\hat m$. With the angles
+known, the state is known, and its Bloch vector is $\hat m$ itself.
 
 The converse holds too: every state can be prepared by the apparatus
 turned along some direction. A state has a Bloch vector $\hat v$, a
