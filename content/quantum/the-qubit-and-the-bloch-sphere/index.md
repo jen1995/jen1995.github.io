@@ -411,12 +411,24 @@ $$
 **The projection.** The classical model of the first post expected an
 apparatus turned along $\hat n$ to read the projection of the vector
 $\vec\sigma$ on $\hat n$. The readings are $\pm 1$ instead, but their
-average behaves in this way. In any state, the average of
-$\sigma_{\hat n} = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$ is the
-same sum of averages, because the bracket is linear in the operator:
+average behaves in this way. Take any state $|\psi\rangle$ with Bloch
+vector $\hat v$. Applied to $|\psi\rangle$, the matrix
+$\sigma_{\hat n} = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$ gives the
+same combination of the three vectors $\sigma_k |\psi\rangle$:
 
 $$
-\langle \sigma_{\hat n} \rangle = n_x \langle \sigma_x \rangle + n_y \langle \sigma_y \rangle + n_z \langle \sigma_z \rangle = \hat n \cdot (\text{Bloch vector}) .
+\sigma_{\hat n} |\psi\rangle = n_x\, \sigma_x |\psi\rangle + n_y\, \sigma_y |\psi\rangle + n_z\, \sigma_z |\psi\rangle .
+$$
+
+The inner product with $|\psi\rangle$ splits over this sum term by
+term, and each term is an average along an axis, that is, a coordinate
+of $\hat v$:
+
+$$
+\begin{aligned}
+\langle \psi | \sigma_{\hat n} | \psi \rangle &= n_x \langle \psi | \sigma_x | \psi \rangle + n_y \langle \psi | \sigma_y | \psi \rangle + n_z \langle \psi | \sigma_z | \psi \rangle \\
+&= n_x v_x + n_y v_y + n_z v_z = \hat n \cdot \hat v .
+\end{aligned}
 $$
 
 > **Averages along any axis.** In every state, the average shown by
