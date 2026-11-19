@@ -332,6 +332,8 @@ $|\hat v\rangle$.
 > Bloch vector is $\hat m$. Every state of the spin is prepared in this
 > way along its own Bloch vector.
 
+![The Bloch vector as the link between the lab and the state space: a spin prepared with +1 along a direction m of the lab has averages (m_x, m_y, m_z) along the axes, which make the Bloch vector m; its spherical angles θ, φ give the state in C². Back: the averages of the Pauli matrices in a state give its Bloch vector, and turning the apparatus along it prepares the state](bridge.png)
+
 So the Bloch vector of a state is the unit vector along which it is
 prepared. The classical model of the first post also described the spin
 by a vector, $\vec\sigma$, whose components the apparatus would read.
