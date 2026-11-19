@@ -272,12 +272,62 @@ built them from these measurements. So the first coordinate of a
 point is the average shown by the apparatus along the lab's $x$ axis,
 and the same holds for $y$ and $z$. The axes of the sphere are the axes of the lab.
 
-So the Bloch vector is an arrow in the lab itself. The classical model
-of the first post imagined such an arrow: the spin as a vector
-$\vec\sigma$ whose components the apparatus would read. The window never
-shows such components, only $\pm 1$. But the *averages* of the three
-readings form exactly such an arrow, of unit length, and it is the
-Bloch vector.
+<a id="prepared-state"></a>**The state prepared along a direction.** Which
+vector of $\mathbb C^2$ describes a spin prepared with $+1$ along a
+direction $\hat m$ of the lab? Call it $|\hat m\rangle$.
+
+Each point of the sphere has one state, so it is enough to find the
+Bloch vector of $|\hat m\rangle$. Its coordinates are the averages along
+the lab's axes, and the first post measured them: in
+[experiment three](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow),
+a spin prepared along $\hat m$ and measured with the apparatus turned
+by an angle $\Theta$ from $\hat m$ gives the average $\cos\Theta$.
+
+![Experiment three of the first post: a spin prepared with +1 along m, the apparatus turned to n at an angle Θ, single readings ±1, and their average following cos Θ](experiment_three.png)
+
+Let $\theta$ and $\varphi$ be the angles of $|\hat m\rangle$. With the
+apparatus along $\hat x$, the cosine is $\hat m \cdot \hat x = m_x$. By
+the box *The averages are the Bloch vector*, the same average is
+$\sin\theta\cos\varphi$. With $y$
+and $z$ in the same way:
+
+$$
+m_x = \sin\theta\cos\varphi , \qquad m_y = \sin\theta\sin\varphi , \qquad m_z = \cos\theta .
+$$
+
+These are equations for the unknown angles. The third,
+$\cos\theta = m_z$, gives $\theta$ between $0$ and $\pi$. The first two
+then give $\cos\varphi$ and $\sin\varphi$, which fix $\varphi$; at the
+poles, where $\sin\theta = 0$, $\varphi$ does not matter. The solution
+exists because $m_x^2 + m_y^2 + m_z^2 = 1$.
+
+The three equations are the formulas for the coordinates of a unit
+vector through its spherical angles. So the $\theta$ and $\varphi$ they
+give are the spherical angles of $\hat m$, and the state vector is
+
+$$
+|\hat m\rangle = \cos\tfrac{\theta}{2}\,|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}\,|d\rangle .
+$$
+
+The state prepared along $\hat m$ sits on the sphere at the point
+$\hat m$.
+
+The converse holds too: every state can be prepared by the apparatus
+turned along some direction. A state has a Bloch vector $\hat v$, a
+unit vector, and the apparatus can be turned along it. The state
+$|\hat v\rangle$ sits at the same point $\hat v$, and each point of the
+sphere has one state, up to a global phase. So the state is
+$|\hat v\rangle$.
+
+So the Bloch vector of a state is the direction in the lab along which
+it is prepared. The classical model of the first post imagined the spin
+as such an arrow, a vector $\vec\sigma$ whose components the apparatus
+would read. The window never shows such components, only $\pm 1$. But
+the *averages* of the three readings are the components of an arrow of
+unit length, the Bloch vector. The classical arrow had one more
+property: an apparatus turned along any direction $\hat n$ would read
+its projection on $\hat n$. The next section shows that the average
+along $\hat n$ is the projection of the Bloch vector on $\hat n$.
 
 ![The averages of three measurements, along x, y and z, in one state: each is a number between −1 and +1, and together they are the coordinates of the Bloch vector of the state](averages_vector.png)
 
@@ -298,64 +348,27 @@ this measurement? The answer comes from the first post's
 a spin prepared with $+1$ along $\hat m$ and measured along $\hat n$
 gives the average $\hat m \cdot \hat n$.
 
-![Experiment three of the first post: a spin prepared with +1 along m, the apparatus turned to n at an angle Θ, single readings ±1, and their average following cos Θ](experiment_three.png)
+The argument has two steps.
 
-The argument has three steps.
-
-1. **The prepared state.** Which vector of $\mathbb C^2$ describes a
-   spin prepared with $+1$ along $\hat m$? Call it $|\hat m\rangle$.
-
-   Each point of the sphere has one state, so it is enough to find the
-   Bloch vector of $|\hat m\rangle$.
-
-   Let $\theta$ and $\varphi$ be the angles of $|\hat m\rangle$.
-   Experiment three with the apparatus along $\hat x$ gives the average
-   $\hat m \cdot \hat x = m_x$. By
-   [*The averages are the coordinates*](#the-averages-are-the-coordinates),
-   the same average is $\sin\theta\cos\varphi$. With $y$ and $z$ in the
-   same way:
-   $$m_x = \sin\theta\cos\varphi , \qquad m_y = \sin\theta\sin\varphi , \qquad m_z = \cos\theta .$$
-
-   These are equations for the unknown angles. The third,
-   $\cos\theta = m_z$, gives $\theta$ between $0$ and $\pi$. The first
-   two then give $\cos\varphi$ and $\sin\varphi$, which fix $\varphi$;
-   at the poles, where $\sin\theta = 0$, $\varphi$ does not matter. The
-   solution exists because $m_x^2 + m_y^2 + m_z^2 = 1$.
-
-   The three equations are the formulas for the coordinates of a unit
-   vector through its spherical angles. So the $\theta$ and $\varphi$
-   they give are the spherical angles of $\hat m$, and the state vector
-   is
-   $$|\hat m\rangle = \cos\tfrac{\theta}{2}\,|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}\,|d\rangle .$$
-   The state prepared along $\hat m$ sits on the sphere at the point
-   $\hat m$.
-2. **The averages along $\hat n$.** Let $\sigma_{\hat n}$ be the
+1. **The averages along $\hat n$.** Let $\sigma_{\hat n}$ be the
    operator of the apparatus along $\hat n$, not known yet. Experiment
-   three gives its average in the prepared state:
+   three gives its average in the state $|\hat m\rangle$ prepared along
+   $\hat m$:
    $$\langle \hat m | \sigma_{\hat n} | \hat m \rangle = \hat m \cdot \hat n .$$
-   The right side can be written through the averages of step 1:
+   The right side can be written through the averages along the axes,
+   which are $m_x$, $m_y$, $m_z$ in this state
+   ([*The state prepared along a direction*](#prepared-state)):
    $$\hat m \cdot \hat n = \sum_k n_k\, m_k = \sum_k n_k \langle \hat m | \sigma_k | \hat m \rangle = \langle \hat m | \hat n \cdot \vec\sigma | \hat m \rangle ,$$
    where $\vec\sigma = (\sigma_x, \sigma_y, \sigma_z)$ is the triple of
    Pauli matrices and
    $\hat n \cdot \vec\sigma = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$.
    The last step holds because the bracket is linear in the operator.
-3. **The operator.** Step 1 gives every direction $\hat m$ in the lab
-   a state $|\hat m\rangle$. Step 2 showed that in these states the
-   unknown $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have the same
-   average. Is every state of the spin one of these $|\hat m\rangle$,
-   that is, can every state be prepared by the apparatus turned along
-   some direction?
-
-   It can. Every state has a Bloch vector $\hat v$, a unit vector, and
-   the apparatus can be turned along it. By step 1, $|\hat v\rangle$ sits
-   at the same point $\hat v$, and each point of the sphere has one
-   state, up to a global phase. So the state is $|\hat v\rangle$.
-
-   Hence $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have the same
-   average in every state.
-
-   By the [polarization lemma](/quantum/heisenbergs-table/#polarization),
-   two operators with the same averages in every state are equal:
+2. **The operator.** Every state is one of the $|\hat m\rangle$
+   ([*The state prepared along a direction*](#prepared-state)), so
+   $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have the same average
+   in every state. By the
+   [polarization lemma](/quantum/heisenbergs-table/#polarization), two
+   operators with the same averages in every state are equal:
    $\sigma_{\hat n} = \hat n \cdot \vec\sigma$.
 
 The matrix of $\hat n \cdot \vec\sigma$ is the sum of
@@ -370,6 +383,17 @@ $$
 
 > **The spin along $\hat n$.**
 > $$\sigma_{\hat n} = \hat n \cdot \vec\sigma = \begin{pmatrix} n_z & n_x - i n_y \\ n_x + i n_y & -n_z \end{pmatrix} .$$
+
+**The projection.** In any state, the average of
+$\sigma_{\hat n} = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$ is the
+same sum of averages, because the bracket is linear in the operator:
+
+$$
+\langle \sigma_{\hat n} \rangle = n_x \langle \sigma_x \rangle + n_y \langle \sigma_y \rangle + n_z \langle \sigma_z \rangle = \hat n \cdot (\text{Bloch vector}) .
+$$
+
+The average along $\hat n$ is the projection of the Bloch vector on
+$\hat n$, the property the classical arrow was expected to have.
 
 **Outcomes.** Square the matrix:
 
@@ -435,8 +459,8 @@ step is $\tfrac{1 + \cos\Theta}{2} = \cos^2\tfrac{\Theta}{2}$.
 
 </details>
 
-**Definite states.** Step 1 placed the state prepared with $+1$ along
-$\hat n$ at the point $\hat n$. The matrix agrees: the state with Bloch
+**Definite states.** [*The state prepared along a direction*](#prepared-state)
+placed the state prepared with $+1$ along $\hat n$ at the point $\hat n$. The matrix agrees: the state with Bloch
 vector $\hat n$ is its eigenvector with eigenvalue $+1$. With
 $\hat n = (\sin\theta\cos\varphi, \sin\theta\sin\varphi, \cos\theta)$,
 the off-diagonal entries are $n_x \mp i n_y = \sin\theta\, e^{\mp i\varphi}$,
@@ -584,7 +608,8 @@ Wishlist item 5 is paid: the geometry of the lab is in the state space.
   sphere. Orthogonal states sit at opposite points, so the sphere
   doubles angles.
 - **The averages.** The averages of $\sigma_x$, $\sigma_y$, $\sigma_z$
-  in a state are the coordinates of its point.
+  in a state are the coordinates of its point, and the point is the
+  direction in the lab along which the state is prepared.
 - **The spin along any axis.** From the first post's cosine, the
   operator of the apparatus along $\hat n$ is $\hat n \cdot \vec\sigma$.
   Its outcomes are $\pm 1$, and its definite states are the points
