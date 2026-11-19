@@ -339,16 +339,15 @@ The argument has three steps.
    Pauli matrices and
    $\hat n \cdot \vec\sigma = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$.
    The last step holds because the bracket is linear in the operator.
-3. **The operator.** Step 2 gives the equality of averages only in the
-   states $|\hat m\rangle$, the ones a spin is prepared in along some
-   direction $\hat m$. The polarization lemma below needs it in every
-   state.
+3. **The operator.** Step 1 gives every direction $\hat m$ in the lab
+   a state $|\hat m\rangle$, and step 2 holds in these states. Does every
+   state come from some direction in this way?
 
-   Every state is one of the $|\hat m\rangle$. Take
-   any state, and let $\hat v$ be its Bloch vector. By step 1,
-   $|\hat v\rangle$ has the same Bloch vector, and each point of the
-   sphere has one state, up to a global phase. So the state is
-   $|\hat v\rangle$.
+   It does. Every state has a Bloch vector $\hat v$, and by
+   [*The averages are the coordinates*](#the-averages-are-the-coordinates)
+   it is a direction in the lab. By step 1, $|\hat v\rangle$ sits at the
+   same point $\hat v$, and each point of the sphere has one state, up
+   to a global phase. So the state is $|\hat v\rangle$.
 
    Hence $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have the same
    average in every state.
