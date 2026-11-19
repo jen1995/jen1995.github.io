@@ -342,15 +342,15 @@ The argument has three steps.
 3. **The operator.** Step 2 gives the equality of averages only in the
    states $|\hat m\rangle$, the ones a spin is prepared in along some
    direction $\hat m$. The polarization lemma below needs it in every
-   vector of $\mathbb C^2$.
+   state.
 
-   Every vector of $\mathbb C^2$ is one of the $|\hat m\rangle$. Take
+   Every state is one of the $|\hat m\rangle$. Take
    any state, and let $\hat v$ be its Bloch vector. By step 1,
    $|\hat v\rangle$ has the same Bloch vector, and each point of the
    sphere has one state, up to a global phase. So the state is
    $|\hat v\rangle$.
 
-   So $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have the same
+   Hence $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have the same
    average in every state.
 
    By the [polarization lemma](/quantum/heisenbergs-table/#polarization),
