@@ -308,17 +308,19 @@ The argument has three steps.
    Each point of the sphere has one state, so it is enough to find the
    Bloch vector of $|\hat m\rangle$.
 
-   By [*The averages are the coordinates*](#the-averages-are-the-coordinates),
-   the coordinates of the Bloch vector are the averages along the lab's
-   axes, and these are measured. Experiment three with the apparatus
-   along $\hat x$ gives $\hat m \cdot \hat x = m_x$, and along $\hat y$
-   and $\hat z$ it gives $m_y$ and $m_z$.
+   Let $\theta$ and $\varphi$ be the angles of $|\hat m\rangle$.
+   Experiment three with the apparatus along $\hat x$ gives the average
+   $\hat m \cdot \hat x = m_x$. By
+   [*The averages are the coordinates*](#the-averages-are-the-coordinates),
+   the same average is $\sin\theta\cos\varphi$. With $y$ and $z$ in the
+   same way:
+   $$m_x = \sin\theta\cos\varphi , \qquad m_y = \sin\theta\sin\varphi , \qquad m_z = \cos\theta .$$
 
-   So the Bloch vector of $|\hat m\rangle$ is $(m_x, m_y, m_z) = \hat m$,
-   and
-   $$|\hat m\rangle = \cos\tfrac{\theta}{2}\,|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}\,|d\rangle ,$$
-   where $\theta$ and $\varphi$ are the spherical angles of $\hat m$. The
-   state prepared along $\hat m$ sits on the sphere at the point $\hat m$.
+   So the Bloch vector of $|\hat m\rangle$ is $\hat m$: its angles
+   $\theta$ and $\varphi$ are the spherical angles of $\hat m$, and
+   $$|\hat m\rangle = \cos\tfrac{\theta}{2}\,|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}\,|d\rangle .$$
+   The state prepared along $\hat m$ sits on the sphere at the point
+   $\hat m$.
 2. **The averages along $\hat n$.** Let $\sigma_{\hat n}$ be the
    operator of the apparatus along $\hat n$, not known yet. Experiment
    three gives its average in the prepared state:
