@@ -342,7 +342,9 @@ The argument has three steps.
 3. **The operator.** Step 1 gives every direction $\hat m$ in the lab
    a state $|\hat m\rangle$. Step 2 showed that in these states the
    unknown $\sigma_{\hat n}$ and $\hat n \cdot \vec\sigma$ have the same
-   average. Does every state come from some direction in this way?
+   average. Is every state of the spin one of these $|\hat m\rangle$,
+   that is, can every state be prepared by the apparatus turned along
+   some direction?
 
    It does. Every state has a Bloch vector $\hat v$, and by
    [*The averages are the coordinates*](#the-averages-are-the-coordinates)
