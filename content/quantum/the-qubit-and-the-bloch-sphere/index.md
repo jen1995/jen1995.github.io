@@ -302,30 +302,32 @@ gives the average $\hat m \cdot \hat n$.
 
 The argument has three steps.
 
-1. **The prepared state.** Call $|\hat m\rangle$ the state of a spin
-   prepared with $+1$ along $\hat m$. Its vector in $\mathbb C^2$ is not
-   known yet, but its averages along the three axes of the lab can be
-   found in two ways.
-   - *Measured.* Experiment three with the apparatus along $\hat x$
-     gives the average $\hat m \cdot \hat x = m_x$. Along $\hat y$ and
-     $\hat z$ it gives $m_y$ and $m_z$.
-   - *Computed.* By
-     [*The averages are the coordinates*](#the-averages-are-the-coordinates),
-     the three averages of a state, whatever its vector in
-     $\mathbb C^2$, are the coordinates of its Bloch vector.
+1. **The prepared state.** Which vector of $\mathbb C^2$ describes a
+   spin prepared with $+1$ along $\hat m$? Call it $|\hat m\rangle$.
 
-   The two results are the same three numbers:
-   $$\text{Bloch vector of } |\hat m\rangle = \big( \langle \sigma_x \rangle, \langle \sigma_y \rangle, \langle \sigma_z \rangle \big) = (m_x, m_y, m_z) = \hat m .$$
-   The state prepared along $\hat m$ sits on the sphere at the point
-   $\hat m$. From here on, $\vec\sigma = (\sigma_x, \sigma_y, \sigma_z)$
-   is the triple of Pauli matrices.
+   Each point of the sphere has one state, so it is enough to find the
+   Bloch vector of $|\hat m\rangle$.
+
+   By [*The averages are the coordinates*](#the-averages-are-the-coordinates),
+   the coordinates of the Bloch vector are the averages along the lab's
+   axes, and these are measured. Experiment three with the apparatus
+   along $\hat x$ gives $\hat m \cdot \hat x = m_x$, and along $\hat y$
+   and $\hat z$ it gives $m_y$ and $m_z$.
+
+   So the Bloch vector of $|\hat m\rangle$ is $(m_x, m_y, m_z) = \hat m$,
+   and
+   $$|\hat m\rangle = \cos\tfrac{\theta}{2}\,|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}\,|d\rangle ,$$
+   where $\theta$ and $\varphi$ are the spherical angles of $\hat m$. The
+   state prepared along $\hat m$ sits on the sphere at the point $\hat m$.
 2. **The averages along $\hat n$.** Let $\sigma_{\hat n}$ be the
    operator of the apparatus along $\hat n$, not known yet. Experiment
    three gives its average in the prepared state:
    $$\langle \hat m | \sigma_{\hat n} | \hat m \rangle = \hat m \cdot \hat n .$$
    The right side can be written through the averages of step 1:
    $$\hat m \cdot \hat n = \sum_k n_k\, m_k = \sum_k n_k \langle \hat m | \sigma_k | \hat m \rangle = \langle \hat m | \hat n \cdot \vec\sigma | \hat m \rangle ,$$
-   where $\hat n \cdot \vec\sigma = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$.
+   where $\vec\sigma = (\sigma_x, \sigma_y, \sigma_z)$ is the triple of
+   Pauli matrices and
+   $\hat n \cdot \vec\sigma = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z$.
    The last step holds because the bracket is linear in the operator.
 3. **The operator.** Take any state, and let $\hat v$ be its Bloch
    vector. By step 1, the state prepared along $\hat v$ has the same
