@@ -455,10 +455,20 @@ $$
 
 On the other hand, $(\hat n \cdot \vec\sigma)^2 |e\rangle = \hat I |e\rangle = |e\rangle$.
 So $\lambda^2 |e\rangle = |e\rangle$, and since $|e\rangle$ is not
-zero, $\lambda^2 = 1$ and $\lambda = \pm 1$. Along every
-axis the window shows $+1$ or $-1$, never anything in between: the
-[first post's](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow)
-"never $0$" now follows from the formula.
+zero, $\lambda^2 = 1$ and $\lambda = \pm 1$.
+
+> **Only $\pm 1$, along every axis.** Whatever the direction of the
+> apparatus, the window shows $+1$ or $-1$, never anything in between.
+> The [first post](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow)
+> saw this as a fact of experiment ("never $0$"); here it follows from
+> the operator.
+
+## The dictionary
+
+The operator $\hat n \cdot \vec\sigma$ has two definite states, one
+for $+1$ and one for $-1$. This section finds where they sit on the
+sphere. The answer needs one more fact about the sphere: how the
+overlap of two states depends on their points.
 
 <a id="overlap-formula"></a>**The overlap formula.** The states $|u\rangle$ and $|d\rangle$ are
 orthogonal: in $\mathbb C^2$ they are at $90°$ to each other. On the
