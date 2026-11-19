@@ -460,7 +460,7 @@ axis the window shows $+1$ or $-1$, never anything in between: the
 [first post's](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow)
 "never $0$" now follows from the formula.
 
-<a id="why-half-angles"></a>**Why half angles.** The states $|u\rangle$ and $|d\rangle$ are
+<a id="overlap-formula"></a>**The overlap formula.** The states $|u\rangle$ and $|d\rangle$ are
 orthogonal: in $\mathbb C^2$ they are at $90°$ to each other. On the
 sphere they are at the two poles, $180°$ apart. The same doubling
 holds for any two states, not only these two. If their Bloch vectors
@@ -530,8 +530,8 @@ $$
 
 by the formulas for $\cos(\theta - \tfrac{\theta}{2})$ and
 $\sin(\theta - \tfrac{\theta}{2})$. The vector comes back unchanged. The
-eigenvector with eigenvalue $-1$ is orthogonal to it, and by the overlap
-formula of [*Why half angles*](#why-half-angles) orthogonal states sit at
+eigenvector with eigenvalue $-1$ is orthogonal to it, and by the [overlap formula](#overlap-formula)
+orthogonal states sit at
 opposite points, so it is $-\hat n$.
 
 > **The dictionary.** The point $\hat n$ of the Bloch sphere is the
@@ -583,8 +583,7 @@ $\Theta$ between them; the first post called this angle $\theta$, a
 letter that here belongs to the polar angle. By the
 [definition of a measurement](/quantum/what-a-measurement-does/#the-definition),
 the probability of $+1$ is the squared overlap with the definite state
-$|\hat n\rangle$, and the overlap formula from
-[*Why half angles*](#why-half-angles)
+$|\hat n\rangle$, and the [overlap formula](#overlap-formula)
 gives it at once:
 
 $$
