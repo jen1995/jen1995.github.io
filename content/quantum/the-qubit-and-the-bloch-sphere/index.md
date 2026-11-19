@@ -436,14 +436,26 @@ by the box *The averages are the Bloch vector*.
 > the apparatus along $\hat n$ is the projection of the Bloch vector on
 > $\hat n$, as for the classical vector $\vec\sigma$.
 
-**Outcomes.** Square the matrix:
+**Outcomes.** Square the matrix. Its diagonal entries are
+$n_z^2 + (n_x - i n_y)(n_x + i n_y) = n_x^2 + n_y^2 + n_z^2$, and its
+off-diagonal entries are $n_z (n_x - i n_y) - (n_x - i n_y) n_z = 0$
+and the same with $+i n_y$:
 
 $$
-(\hat n \cdot \vec\sigma)^2 = \begin{pmatrix} n_z^2 + n_x^2 + n_y^2 & 0 \\ 0 & n_x^2 + n_y^2 + n_z^2 \end{pmatrix} = \hat I ,
+(\hat n \cdot \vec\sigma)^2 = \begin{pmatrix} n_x^2 + n_y^2 + n_z^2 & 0 \\ 0 & n_x^2 + n_y^2 + n_z^2 \end{pmatrix} = \hat I ,
 $$
 
-since $\hat n$ has unit length. If $\hat n \cdot \vec\sigma\,|v\rangle = \lambda |v\rangle$,
-then $|v\rangle = \lambda^2 |v\rangle$, so $\lambda = \pm 1$. Along every
+since $\hat n$ has unit length. Now let $|e\rangle$ be an eigenvector,
+$(\hat n \cdot \vec\sigma)\,|e\rangle = \lambda |e\rangle$, and apply
+the operator twice. On one hand,
+
+$$
+(\hat n \cdot \vec\sigma)^2 |e\rangle = (\hat n \cdot \vec\sigma) \big( \lambda |e\rangle \big) = \lambda\, (\hat n \cdot \vec\sigma)\, |e\rangle = \lambda^2 |e\rangle .
+$$
+
+On the other hand, $(\hat n \cdot \vec\sigma)^2 |e\rangle = \hat I |e\rangle = |e\rangle$.
+So $\lambda^2 |e\rangle = |e\rangle$, and since $|e\rangle$ is not
+zero, $\lambda^2 = 1$ and $\lambda = \pm 1$. Along every
 axis the window shows $+1$ or $-1$, never anything in between: the
 [first post's](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow)
 "never $0$" now follows from the formula.
