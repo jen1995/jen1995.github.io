@@ -320,9 +320,12 @@ The argument has three steps.
    $\cos\theta = m_z$, gives $\theta$ between $0$ and $\pi$. The first
    two then give $\cos\varphi$ and $\sin\varphi$, which fix $\varphi$;
    at the poles, where $\sin\theta = 0$, $\varphi$ does not matter. The
-   solution exists because $m_x^2 + m_y^2 + m_z^2 = 1$, and it says that
-   $\theta$ and $\varphi$ are the spherical angles of $\hat m$. With
-   them the state vector is
+   solution exists because $m_x^2 + m_y^2 + m_z^2 = 1$.
+
+   The three equations are the formulas for the coordinates of a unit
+   vector through its spherical angles. So the $\theta$ and $\varphi$
+   they give are the spherical angles of $\hat m$, and the state vector
+   is
    $$|\hat m\rangle = \cos\tfrac{\theta}{2}\,|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}\,|d\rangle .$$
    The state prepared along $\hat m$ sits on the sphere at the point
    $\hat m$.
