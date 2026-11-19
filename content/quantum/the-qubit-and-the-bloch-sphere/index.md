@@ -486,29 +486,63 @@ the lab, is the dictionary below.
 
 Write $|\psi_{\hat n}\rangle = \cos\tfrac{\theta}{2}|u\rangle + e^{i\varphi}\sin\tfrac{\theta}{2}|d\rangle$
 and $|\psi_{\hat m}\rangle = \cos\tfrac{\theta'}{2}|u\rangle + e^{i\varphi'}\sin\tfrac{\theta'}{2}|d\rangle$.
-Then
+
+**The inner product.** The bra conjugates the coordinates of
+$|\psi_{\hat n}\rangle$, so $e^{i\varphi}$ becomes $e^{-i\varphi}$:
 
 $$
-\langle \psi_{\hat n} | \psi_{\hat m} \rangle = \cos\tfrac{\theta}{2}\cos\tfrac{\theta'}{2} + e^{i(\varphi' - \varphi)} \sin\tfrac{\theta}{2}\sin\tfrac{\theta'}{2} .
+\langle \psi_{\hat n} | \psi_{\hat m} \rangle = \cos\tfrac{\theta}{2}\cos\tfrac{\theta'}{2} + e^{i(\varphi' - \varphi)} \sin\tfrac{\theta}{2}\sin\tfrac{\theta'}{2} = A + B e^{i\delta} ,
 $$
 
-With $A = \cos\tfrac{\theta}{2}\cos\tfrac{\theta'}{2}$,
+with $A = \cos\tfrac{\theta}{2}\cos\tfrac{\theta'}{2}$,
 $B = \sin\tfrac{\theta}{2}\sin\tfrac{\theta'}{2}$ and
-$\delta = \varphi' - \varphi$, the squared modulus is
+$\delta = \varphi' - \varphi$.
+
+**The squared modulus.** Multiply the number by its conjugate:
 
 $$
 \begin{aligned}
-|A + B e^{i\delta}|^2 &= A^2 + B^2 + 2AB\cos\delta \\
-&= \tfrac12 \big( 1 + \cos\theta\cos\theta' + \sin\theta\sin\theta'\cos\delta \big) ,
+|A + B e^{i\delta}|^2 &= (A + B e^{i\delta})(A + B e^{-i\delta}) \\
+&= A^2 + B^2 + AB\,\big( e^{i\delta} + e^{-i\delta} \big) = A^2 + B^2 + 2AB\cos\delta .
 \end{aligned}
 $$
 
-using $\cos^2\tfrac{x}{2} = \tfrac{1 + \cos x}{2}$,
-$\sin^2\tfrac{x}{2} = \tfrac{1 - \cos x}{2}$ and
-$2\sin\tfrac{x}{2}\cos\tfrac{x}{2} = \sin x$. The bracket contains
-$\cos\theta\cos\theta' + \sin\theta\sin\theta'\cos(\varphi' - \varphi)$,
-which is $\hat m \cdot \hat n$ written in spherical angles. The last
-step is $\tfrac{1 + \cos\Theta}{2} = \cos^2\tfrac{\Theta}{2}$.
+**From half angles to whole ones.** With
+$\cos^2\tfrac{x}{2} = \tfrac{1 + \cos x}{2}$ and
+$\sin^2\tfrac{x}{2} = \tfrac{1 - \cos x}{2}$,
+
+$$
+\begin{aligned}
+A^2 + B^2 &= \tfrac14 (1 + \cos\theta)(1 + \cos\theta') + \tfrac14 (1 - \cos\theta)(1 - \cos\theta') \\
+&= \tfrac12 \big( 1 + \cos\theta\cos\theta' \big) ,
+\end{aligned}
+$$
+
+and with $2\sin\tfrac{x}{2}\cos\tfrac{x}{2} = \sin x$,
+
+$$
+2AB = \tfrac12 \big( 2\sin\tfrac{\theta}{2}\cos\tfrac{\theta}{2} \big) \big( 2\sin\tfrac{\theta'}{2}\cos\tfrac{\theta'}{2} \big) = \tfrac12 \sin\theta\sin\theta' .
+$$
+
+Together:
+
+$$
+|\langle \psi_{\hat n} | \psi_{\hat m} \rangle|^2 = \tfrac12 \big( 1 + \cos\theta\cos\theta' + \sin\theta\sin\theta'\cos(\varphi' - \varphi) \big) .
+$$
+
+**The dot product.** In spherical angles,
+
+$$
+\begin{aligned}
+\hat m \cdot \hat n &= \sin\theta\cos\varphi\,\sin\theta'\cos\varphi' + \sin\theta\sin\varphi\,\sin\theta'\sin\varphi' + \cos\theta\cos\theta' \\
+&= \sin\theta\sin\theta'\cos(\varphi' - \varphi) + \cos\theta\cos\theta' ,
+\end{aligned}
+$$
+
+by $\cos\varphi\cos\varphi' + \sin\varphi\sin\varphi' = \cos(\varphi' - \varphi)$.
+This is the bracket above, so the squared overlap is
+$\tfrac12 (1 + \hat m \cdot \hat n)$. With $\hat m \cdot \hat n = \cos\Theta$,
+it is $\tfrac{1 + \cos\Theta}{2} = \cos^2\tfrac{\Theta}{2}$.
 
 </details>
 
