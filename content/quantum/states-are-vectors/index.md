@@ -46,7 +46,17 @@ or chosen at random when the beam splits makes no difference.
 Probabilities of alternatives then add: if something can happen by way
 of one alternative or another, its
 probability is the sum of the two contributions, each of them
-nonnegative. Opening one more way for it to happen can only make it
+nonnegative. In formulas this is the
+[law of total probability](https://en.wikipedia.org/wiki/Law_of_total_probability):
+for an outcome $A$ that happens by way 1 or by way 2,
+
+$$
+P(A) = P(1)\, P(A \mid 1) + P(2)\, P(A \mid 2) ,
+$$
+
+where $P(1)$ is the probability of taking way 1 and $P(A \mid 1)$ the
+probability of $A$ for an electron that took it. Every factor is
+nonnegative, so opening one more way for $A$ to happen can only make it
 more likely.
 
 ![A mixture: an outcome happens by way 1 with probability 0.3, by way 2 with probability 0.2, and with both ways open with probability 0.5; every bar adds up to one, and opening a way can only enlarge the part where the outcome happens](mixture_abstract.png)
@@ -83,12 +93,18 @@ With the $-1$ path blocked, a quarter do.
 
 **What the mixture predicts.** Each electron inside the middle
 apparatus takes one of the two paths. By the first post's experiment
-three it takes the $+1$ path half the time, and from either path the
-last filter, at $90°$ to it, passes half the electrons. With one path
-blocked this gives $\tfrac12 \cdot \tfrac12 = \tfrac14$, as observed.
-With both open it gives
-$\tfrac12 \cdot \tfrac12 + \tfrac12 \cdot \tfrac12 = \tfrac12$, but
-the observed number is $0$.
+three it takes either path half the time, $P(+1) = P(-1) = \tfrac12$,
+and from either path the last filter, at $90°$ to it, passes half the
+electrons: $P(\text{pass} \mid +1) = P(\text{pass} \mid -1) = \tfrac12$.
+With one path blocked only one term of the law of total probability is
+left, $\tfrac12 \cdot \tfrac12 = \tfrac14$, as observed. With both
+open,
+
+$$
+P(\text{pass}) = \tfrac12 \cdot \tfrac12 + \tfrac12 \cdot \tfrac12 = \tfrac12 ,
+$$
+
+but the observed number is $0$.
 
 ![What a mixture predicts for the electrons leaving the first filter: with the −1 path blocked, a quarter reach the counter by the +1 path and three quarters do not; with both paths open, a quarter by each path, one half in all, and one half do not](mixture_prediction.png)
 
