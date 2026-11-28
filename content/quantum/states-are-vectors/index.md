@@ -38,7 +38,7 @@ rather than pretend the difficulties do not exist.
 
 An electron prepared with $+1$ along $z$ and measured along $x$ gives
 half $+1$ and half $-1$. The words "half and half" can be read in two
-ways, and the first one is the familiar one.
+ways.
 
 **A mixture.** Each electron goes one definite way, and the weights
 are the probabilities of the ways. It does not matter when the way is
@@ -50,6 +50,13 @@ add: if something can happen by way of one alternative or another, its
 probability is the sum of the two contributions, each of them
 nonnegative. Opening one more way for it to happen can only make it
 more likely.
+
+**Amplitudes.** Each way contributes a number that can be negative
+(later also complex), called a **probability amplitude**. The
+amplitudes of the ways are added first, and the probability is
+computed from their sum: it will turn out to be the squared magnitude
+of the sum. Two ways can then cancel each other, and opening one more
+way can make an outcome *less* likely.
 
 **The experiment that decides.** Feynman describes it with a beam of
 atoms and filters, in chapter 5 of the third volume of his lectures;
@@ -67,25 +74,27 @@ With the $-1$ path blocked, a quarter do.
 
 ![The filter experiment for the spin: a filter for +1 along z, an apparatus along x whose two beams are brought together again, a filter for −1 along z; with both paths open no electron reaches the counter, with one path blocked a quarter do](filters_interference.png)
 
-The mixture cannot give these numbers. Suppose each electron inside
-the middle apparatus takes one of the two paths. By the first post's
-experiment three it takes the $+1$ path half the time, and from either
-path the last filter, at $90°$ to it, passes half the electrons. With
-one path blocked this predicts $\tfrac12 \cdot \tfrac12 = \tfrac14$,
-as observed. With both open it predicts
-$\tfrac12 \cdot \tfrac12 + \tfrac12 \cdot \tfrac12 = \tfrac12$, and
-the observed number is $0$. Opening the second path took the count
-from a quarter down to nothing.
+**What the mixture predicts.** Each electron inside the middle
+apparatus takes one of the two paths. By the first post's experiment
+three it takes the $+1$ path half the time, and from either path the
+last filter, at $90°$ to it, passes half the electrons. With one path
+blocked this gives $\tfrac12 \cdot \tfrac12 = \tfrac14$, as observed.
+With both open it gives
+$\tfrac12 \cdot \tfrac12 + \tfrac12 \cdot \tfrac12 = \tfrac12$, but
+the observed number is $0$.
 
-**The other way: amplitudes.** Probabilities are nonnegative, and adding
-them can never give less. What adds along the two paths must therefore
-be numbers that can cancel: one path contributes $+\tfrac12$, the
-other $-\tfrac12$, the two sum to zero, and the probability is computed
-from the sum (it will turn out to be its squared magnitude, which with
-one path blocked gives $(\tfrac12)^2 = \tfrac14$). Such numbers are
-called **probability amplitudes**, and objects that are added with
-weights that can cancel are vectors. This is why the state will be a
-vector.
+**What the amplitudes predict.** The two paths contribute the
+amplitudes $+\tfrac12$ and $-\tfrac12$ (where these numbers come from
+is [computed below](#filter-amplitudes), once the states of the $x$
+axis are found; here only their signs matter). With one
+path blocked the amplitude is $\tfrac12$ and the probability is
+$(\tfrac12)^2 = \tfrac14$. With both open the amplitudes add to
+$\tfrac12 - \tfrac12 = 0$, and so does the probability. Both numbers
+match the experiment.
+
+So the weights of a blend are amplitudes, not probabilities. Objects
+that are added with weights that can cancel are vectors, and this is
+why the state will be a vector.
 
 **What this experiment does not settle.** It rules out one particular
 mixture: the picture in which each electron goes one definite way
@@ -591,6 +600,24 @@ This **resolution of identity** is the single most-used identity of
 the entire road: inserting $\hat I$ in this form between any bra and
 any ket splits a quantum computation along a basis of our choosing.
 We will spend it constantly.
+
+<a id="filter-amplitudes"></a>Its first use pays a debt of the
+[opening experiment](#two-ways-to-blend). An electron that leaves the
+first filter is in $|u\rangle$, and the last filter asks for
+$|d\rangle$; the middle apparatus splits the beam along the $x$ basis.
+Insert the resolution of identity of that basis,
+$\hat I = |r\rangle\langle r| + |l\rangle\langle l|$, between the bra
+and the ket:
+
+$$
+\langle d | u \rangle = \langle d | r \rangle \langle r | u \rangle + \langle d | l \rangle \langle l | u \rangle = \tfrac{1}{\sqrt 2} \cdot \tfrac{1}{\sqrt 2} + \big( -\tfrac{1}{\sqrt 2} \big) \cdot \tfrac{1}{\sqrt 2} = \tfrac12 - \tfrac12 = 0 .
+$$
+
+Each term is the amplitude of one path: through $|r\rangle$ it is
+$+\tfrac12$, through $|l\rangle$ it is $-\tfrac12$, the numbers of the
+opening experiment. With both paths open they cancel, and no electron
+reaches the counter. With the $|l\rangle$ path blocked only the first
+term is left, and the probability is $(\tfrac12)^2 = \tfrac14$.
 
 <details>
 <summary>What kind of object is $|E_i\rangle \langle E_i|$? A ket times a bra, in the column model</summary>
