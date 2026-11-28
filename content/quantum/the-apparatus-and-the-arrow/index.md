@@ -197,19 +197,25 @@ will meet that menu again in the final post of the road.)
 first measurement along a new axis, the outcome repeats along that axis
 — but the electron has *lost* its previous certainty: measure along the
 old axis again and the answer is random once more. The apparatus does
-not reveal a pre-existing value; it *forces* the system into one of its
-two answers, and the system stays there until some other axis is
-measured. In classical mechanics a measurement is a glance; here it is
-a grab.
+not merely read the electron; it changes it. It puts the system into
+one of its two answers, and the system stays there until some other
+axis is measured. In classical mechanics a measurement is a glance;
+here it is a grab.
 
 **The value–state bookkeeping dies.** Classical mechanics identifies
 the state of a system with the list of its measured values: record
-$(x, v)$ and you *are* holding the state. Here that identification is
-impossible — the electron that reads $+1$ along $z$ does not *have* a
-value along $x$; it has only a coin it will flip when asked. Whatever
-the "state" of a quantum system is, it is not a list of answers. It is
-something that *generates* answers, with probabilities, and is changed
-by the very act of asking.
+$(x, v)$ and you *are* holding the state. Here that identification
+fails. Prepare the electron as $+1$ along $z$, and its answer along $x$
+is still a coin flip: knowing how the electron was prepared does not
+tell us that answer. Whatever the "state" of a quantum system is, it is
+not a list of answers we can read off. It is something that *generates*
+answers, with probabilities, and is changed by the very act of asking.
+
+Could the electron still carry a value along $x$, hidden from us,
+which the apparatus then reports? These three experiments cannot tell.
+The question has a definite answer, but it needs two electrons instead
+of one, and it comes much later on this road, in the post on
+entanglement.
 
 ## The wishlist
 
