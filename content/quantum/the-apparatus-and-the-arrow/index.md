@@ -211,8 +211,9 @@ tell us that answer. Whatever the "state" of a quantum system is, it is
 not a list of answers we can read off. It is something that *generates*
 answers, with probabilities, and is changed by the very act of asking.
 
-Could the electron still carry a value along $x$, hidden from us,
-which the apparatus then reports? These three experiments cannot tell.
+Could the electron carry its answer along $x$ before the measurement
+along $x$, an answer we simply do not know, so that the apparatus
+reports it rather than makes it? These three experiments cannot tell.
 The question has a definite answer, but it needs two electrons instead
 of one, and it comes much later on this road, in the post on
 entanglement.
