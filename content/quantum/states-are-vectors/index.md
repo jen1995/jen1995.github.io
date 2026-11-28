@@ -51,7 +51,7 @@ probability is the sum of the two contributions, each of them
 nonnegative. Opening one more way for it to happen can only make it
 more likely.
 
-![A mixture: the probabilities of the two paths, a quarter each, add up to one half; every contribution is nonnegative, so a second path can only add](mixture_bars.png)
+![A mixture: an outcome happens by way 1 with probability 0.3, by way 2 with probability 0.2, and with both ways open with probability 0.5; every bar adds up to one, and opening a way can only enlarge the part where the outcome happens](mixture_abstract.png)
 
 **Amplitudes, the way waves add.** When two waves on water meet at a
 point, their heights add: a crest plus a crest makes a higher crest,
@@ -65,7 +65,7 @@ ways are added, and the probability is the square of the sum. Two ways
 can then cancel, and opening one more way can make an outcome *less*
 likely.
 
-![Amplitudes add like waves: the two paths contribute waves of opposite sign, with amplitudes plus one half and minus one half; a crest meets a trough, the sum is zero, and so is the probability, the square of the sum](amplitude_waves.png)
+![Amplitudes add like the heights of waves: when a crest meets a crest the waves add up, when a crest meets an equal trough they cancel](waves_abstract.png)
 
 **The experiment that decides.** Feynman describes it with a beam of
 atoms and filters, in chapter 5 of the third volume of his lectures;
@@ -92,6 +92,8 @@ With both open it gives
 $\tfrac12 \cdot \tfrac12 + \tfrac12 \cdot \tfrac12 = \tfrac12$, but
 the observed number is $0$.
 
+![What a mixture predicts for the electrons leaving the first filter: with the −1 path blocked, a quarter reach the counter by the +1 path and three quarters do not; with both paths open, a quarter by each path, one half in all, and one half do not](mixture_prediction.png)
+
 **What the amplitudes predict.** The two paths contribute the
 amplitudes $+\tfrac12$ and $-\tfrac12$ (where these numbers come from
 is [computed below](#filter-amplitudes), once the states of the $x$
@@ -100,6 +102,8 @@ path blocked the amplitude is $\tfrac12$ and the probability is
 $(\tfrac12)^2 = \tfrac14$. With both open the amplitudes add to
 $\tfrac12 - \tfrac12 = 0$, and so does the probability. Both numbers
 match the experiment.
+
+![What amplitudes predict: the two paths to the counter contribute waves of opposite sign, with amplitudes plus one half and minus one half; a crest meets a trough, the sum is zero, and so is the probability](amplitude_waves.png)
 
 So the weights of a blend are amplitudes, not probabilities. Objects
 that are added with weights that can cancel are vectors, and this is
