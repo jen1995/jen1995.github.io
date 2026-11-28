@@ -51,12 +51,19 @@ probability is the sum of the two contributions, each of them
 nonnegative. Opening one more way for it to happen can only make it
 more likely.
 
-**Amplitudes.** Each way contributes a number that can be negative
-(later also complex), called a **probability amplitude**. The
-amplitudes of the ways are added first, and the probability is
-computed from their sum: it will turn out to be the squared magnitude
-of the sum. Two ways can then cancel each other, and opening one more
-way can make an outcome *less* likely.
+**Amplitudes, the way waves add.** When two waves on water meet at a
+point, their heights add: a crest plus a crest makes a higher crest,
+and a crest plus an equal trough makes calm water. What the wave
+carries, its energy, goes with the *square* of the height. So two
+waves can cancel, and a second wave can leave a point calmer than one
+wave alone. In the second reading the ways of the electron behave like
+this. Each way contributes a number that can be negative (later also
+complex), called a **probability amplitude**; the amplitudes of the
+ways are added, and the probability is the square of the sum. Two ways
+can then cancel, and opening one more way can make an outcome *less*
+likely.
+
+![Two ways to blend: in a mixture the probabilities of the two paths, a quarter each, add up to one half; with amplitudes the two paths contribute waves of opposite sign, plus one half and minus one half, which add up to zero, and the probability, the square of the sum, is zero](two_ways.png)
 
 **The experiment that decides.** Feynman describes it with a beam of
 atoms and filters, in chapter 5 of the third volume of his lectures;
