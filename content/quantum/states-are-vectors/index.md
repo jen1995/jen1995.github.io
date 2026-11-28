@@ -10,8 +10,9 @@ aliases: ["/posts/states-are-vectors/"]
 ---
 
 [Last time](/quantum/the-apparatus-and-the-arrow/) we ran three
-experiments and wrote down a wishlist over the wreckage of classical
-measurement. Item 1 asked for a *state object* — one mathematical thing
+experiments and wrote down a
+[wishlist](/quantum/the-apparatus-and-the-arrow/#the-wishlist) over the
+wreckage of classical measurement. Item 1 asked for a *state object* — one mathematical thing
 per electron, carrying all possible outcomes with probabilities
 attached. Item 2 asked for a way to *blend* definite outcomes into
 states, with weights, and the three experiments did not say how the
