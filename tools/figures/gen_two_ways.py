@@ -38,17 +38,17 @@ def bars(fname,title,sub,cols,legend,ylab,width=10.0):
 # 1. a mixture, in general
 bars("mixture_abstract.png","a mixture: probabilities of the ways add",
      "the coloured part is $P(A)$, the sum of the terms of the open ways; it can only grow",
-     [("only way 1\nopen",[(0.3,BLUE,"$P(1)\\,P(A\\mid 1)$\n$= 0.3$"),(0.7,LIGHT,"$P(\\mathrm{not}\\ A)$\n$= 0.7$")]),
-      ("only way 2\nopen",[(0.2,ORANGE,"$P(2)\\,P(A\\mid 2)$\n$= 0.2$"),(0.8,LIGHT,"$P(\\mathrm{not}\\ A)$\n$= 0.8$")]),
-      ("both ways\nopen",[(0.3,BLUE,"$P(1)\\,P(A\\mid 1)$\n$= 0.3$"),(0.2,ORANGE,"$P(2)\\,P(A\\mid 2)$\n$= 0.2$"),(0.5,LIGHT,"$P(\\mathrm{not}\\ A)$\n$= 0.5$")])],
+     [("only way 1 open\n$P(A) = 0.3$",[(0.3,BLUE,"$P(1)\\,P(A\\mid 1)$\n$= 0.3$"),(0.7,LIGHT,"$1 - P(A)$\n$= 0.7$")]),
+      ("only way 2 open\n$P(A) = 0.2$",[(0.2,ORANGE,"$P(2)\\,P(A\\mid 2)$\n$= 0.2$"),(0.8,LIGHT,"$1 - P(A)$\n$= 0.8$")]),
+      ("both ways open\n$P(A) = 0.5$",[(0.3,BLUE,"$P(1)\\,P(A\\mid 1)$\n$= 0.3$"),(0.2,ORANGE,"$P(2)\\,P(A\\mid 2)$\n$= 0.2$"),(0.5,LIGHT,"$1 - P(A)$\n$= 0.5$")])],
      [(BLUE,"$A$ happens by way 1"),(ORANGE,"$A$ happens by way 2"),(LIGHT,"$A$ does not happen")],
      "probability")
 
 # 2. what a mixture predicts for the filter experiment
 bars("mixture_prediction.png","what a mixture predicts",
      "of the electrons leaving the first filter",
-     [("path $-1$\nblocked",[(0.25,BLUE,"$P(+1)\\,P(\\mathrm{pass}\\mid {+1})$\n= ½ · ½ = ¼"),(0.75,LIGHT,"$P(\\mathrm{not\\ pass})$\n= ¾")]),
-      ("both paths\nopen",[(0.25,BLUE,"$P(+1)\\,P(\\mathrm{pass}\\mid {+1})$\n= ¼"),(0.25,ORANGE,"$P(-1)\\,P(\\mathrm{pass}\\mid {-1})$\n= ¼"),(0.5,LIGHT,"$P(\\mathrm{not\\ pass})$\n= ½")])],
+     [("path $-1$ blocked\n$P(\\mathrm{pass}) = ¼$",[(0.25,BLUE,"$P(+1)\\,P(\\mathrm{pass}\\mid {+1})$\n= ½ · ½ = ¼"),(0.75,LIGHT,"$1 - P(\\mathrm{pass})$\n= ¾")]),
+      ("both paths open\n$P(\\mathrm{pass}) = ½$",[(0.25,BLUE,"$P(+1)\\,P(\\mathrm{pass}\\mid {+1})$\n= ¼"),(0.25,ORANGE,"$P(-1)\\,P(\\mathrm{pass}\\mid {-1})$\n= ¼"),(0.5,LIGHT,"$1 - P(\\mathrm{pass})$\n= ½")])],
      [(BLUE,"reach the counter by path $+1$"),(ORANGE,"reach the counter by path $-1$"),(LIGHT,"do not reach it")],
      "probability")
 
