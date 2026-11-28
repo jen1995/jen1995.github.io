@@ -238,7 +238,8 @@ So the mathematics we need must supply, at minimum:
 2. **A way to combine outcomes into states.** The electron prepared
    along $z$ and asked along $x$ behaves like "half $+1$, half $-1$" —
    the state must be able to *blend* the definite outcomes, with
-   weights.
+   weights. *How* they blend, these three experiments do not say: as
+   a mixture of definite answers, or in some other way.
 3. **Measurable quantities as actors, not numbers.** "Spin along
    $\hat n$" is not a number attached to the electron; it is a
    *question*, with its own menu of answers, and different questions
@@ -253,11 +254,13 @@ So the mathematics we need must supply, at minimum:
    three-dimensional geometry, while somehow holding two-valued
    answers.
 
-There is a branch of mathematics whose native speech is "combine
-objects with weights" and "extract numbers from pairs of objects":
-linear algebra — vectors, bases, inner products. The next post opens
-that toolbox and makes item 1 and item 2 precise: states will be
-vectors, and blends will be *superpositions*. The cosine of item 5 will
+The next post starts with one more experiment, which decides how the
+outcomes blend: the weights must be numbers that can cancel each
+other, not probabilities. There is a branch of mathematics whose native
+speech is "combine objects with weights" and "extract numbers from
+pairs of objects": linear algebra — vectors, bases, inner products.
+The next post opens that toolbox and makes item 1 and item 2 precise:
+states will be vectors, and blends will be *superpositions*. The cosine of item 5 will
 have to wait a little longer — it will fall out, squared and halved, on
 the surface of a sphere.
 

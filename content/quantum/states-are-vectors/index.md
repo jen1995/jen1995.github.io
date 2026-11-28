@@ -30,6 +30,72 @@ spaces. The infinite-dimensional analogues are true but harder; we
 will flag each such point and put the references in collapsible cuts
 rather than pretend the difficulties do not exist.
 
+## Two ways to blend
+
+Item 2 of the wishlist asked for a way to blend outcomes with weights.
+An electron prepared with $+1$ along $z$ and measured along $x$ gives
+half $+1$ and half $-1$. The words "half and half" can be read in two
+ways, and the first one is the familiar one.
+
+**A mixture.** Each electron goes one definite way, and we only do not
+know which; the weights are probabilities. This is the coin under a
+cup of the [first post](/quantum/the-apparatus-and-the-arrow/#what-exactly-broke).
+In a mixture, probabilities of alternatives add: if something can
+happen by way of one alternative or another, its probability is the
+sum of the two contributions, each of them nonnegative. Opening one
+more way for it to happen can only make it more likely.
+
+**The experiment that decides.** Feynman describes it with a beam of
+atoms and filters, in chapter 5 of the third volume of his lectures;
+here it is retold for our spin. Three devices stand in a row.
+
+1. A filter that passes only the electrons with $+1$ along $z$.
+2. An apparatus along $x$ that splits the beam into the two beams of
+   $+1$ and $-1$ along $x$ and then brings them together again, without
+   anything in its window: nobody reads which way an electron went.
+3. A filter that passes only the electrons with $-1$ along $z$.
+
+Count the electrons that come out of the first filter and reach the
+end. With both paths of the middle apparatus open, none of them do.
+With the $-1$ path blocked, a quarter do.
+
+![The filter experiment for the spin: a filter for +1 along z, an apparatus along x whose two beams are brought together again, a filter for −1 along z; with both paths open no electron reaches the counter, with one path blocked a quarter do](filters_interference.png)
+
+The mixture cannot give these numbers. Suppose each electron inside
+the middle apparatus takes one of the two paths. By the first post's
+experiment three it takes the $+1$ path half the time, and from either
+path the last filter, at $90°$ to it, passes half the electrons. With
+one path blocked this predicts $\tfrac12 \cdot \tfrac12 = \tfrac14$,
+as observed. With both open it predicts
+$\tfrac12 \cdot \tfrac12 + \tfrac12 \cdot \tfrac12 = \tfrac12$, and
+the observed number is $0$. Opening the second path took the count
+from a quarter down to nothing.
+
+**What the numbers demand.** Probabilities are nonnegative, and adding
+them can never give less. What adds along the two paths must therefore
+be numbers that can cancel: one path contributes $+\tfrac12$, the
+other $-\tfrac12$, the two sum to zero, and the probability is computed
+from the sum (it will turn out to be its squared magnitude, which with
+one path blocked gives $(\tfrac12)^2 = \tfrac14$). Such numbers are
+called **probability amplitudes**, and objects that are added with
+weights that can cancel are vectors. This is why the state will be a
+vector.
+
+**What this experiment does not settle.** It rules out one particular
+mixture: the picture in which each electron goes one definite way
+through the apparatus. It does not rule out every picture with a
+hidden answer. For a single spin there is a cleverer classical model,
+built by John Bell in 1966, in which the hidden quantity is not the
+path; it reproduces every reading of one electron, this experiment
+included. Two electrons rule it out, as the first post promised:
+that is the post on entanglement.
+
+Mixtures do not disappear from quantum mechanics either. A beam that
+comes straight from a hot oven is a real mixture: each electron is in
+some state, and we do not know which. Such beams have their own
+mathematical object, the density matrix, which a later post introduces.
+Until then every state is one that an apparatus has prepared.
+
 ## From outcomes to objects
 
 The apparatus pointed along $z$ can prepare exactly two states: the one
@@ -44,12 +110,11 @@ The half-bracket notation $|\cdot\rangle$ is Dirac's; an object written
 this way is called a **ket**. For now a ket is just a label — the
 content will come from the operations we allow.
 
-And the operation we need is dictated by the wishlist. An electron
-prepared along $z$ and asked along $x$ behaved like "half $+1$, half
-$-1$" — the state must be able to *blend* definite outcomes with
-weights. Mathematics has a structure whose entire job is weighted
+And the operation we need is dictated by the filter experiment. The
+state must blend definite outcomes with weights that are added and can
+cancel. Mathematics has a structure whose entire job is this kind of
 blending: a *vector space*, where objects can be added and scaled. So
-here is the design decision that this whole road rests on:
+here is the decision that this whole road rests on:
 
 **States are vectors. A general state is a linear combination of
 outcome states:**
@@ -59,8 +124,16 @@ $$
 $$
 
 Such a combination is called a **superposition** of $|u\rangle$ and
-$|d\rangle$, and the weights $\alpha_u, \alpha_d$ will turn out to
-carry the probabilities — in a way we will make exact below.
+$|d\rangle$, and the weights $\alpha_u, \alpha_d$ are the amplitudes:
+they will turn out to carry the probabilities, in a way we will make
+exact below.
+
+Two kets are enough because a measurement along $z$ has two outcomes,
+and it has them for every electron: prepared along any axis and
+measured along $z$, an electron answers $+1$ or $-1$. So the states
+prepared along every axis, $x$ and $y$ included, are combinations of
+the same two kets $|u\rangle$ and $|d\rangle$, and all of them live in
+one space.
 
 ![Each outcome gets its own object; the state is a weighted blend of the two](outcomes_to_vectors.png)
 
@@ -162,13 +235,18 @@ even be stated.
 
 </details>
 
-Now that we have an inner product, let us agree that our basis kets
-are **orthonormal** — each of unit length, and orthogonal to each
-other. (Agreeing costs nothing: in finite dimensions any basis can be
-turned into an orthonormal one by the
-[Gram–Schmidt process](https://en.wikipedia.org/wiki/Gram%E2%80%93Schmidt_process);
-the theorem with proof is on p. 54 of Panov's lectures — see the
-references.) In formulas:
+Now that we have an inner product, our basis kets are taken to be
+**orthonormal**: orthogonal to each other, and each of unit length.
+The two requirements have different sources. Orthogonality is
+physics: up and down exclude each other, and the next section turns
+that into $\langle u | d \rangle = 0$. Unit length is a choice of
+scale for now, and it gets its physical meaning, total probability
+one, further below. (In a general space with an inner product, any
+basis can be made orthonormal by the
+[Gram–Schmidt process](https://en.wikipedia.org/wiki/Gram%E2%80%93Schmidt_process),
+proved on p. 54 of Panov's lectures — see the references. We do not
+need it here, since the experiments hand us orthogonal states.) In
+formulas:
 
 $$
 \langle u | u \rangle = \langle d | d \rangle = 1, \qquad \langle u | d \rangle = \langle d | u \rangle = 0.
@@ -272,10 +350,10 @@ $$
 
 and likewise $P_d = |\alpha_d|^2$. This squared-magnitude rule is
 known as the [**Born rule**](https://en.wikipedia.org/wiki/Born_rule).
-The weights themselves are called **probability amplitudes** — they are not probabilities (they are
-complex; they can cancel each other in a superposition, which is
-exactly the freedom the road will spend later), but their squared
-magnitudes are. Two outcomes must exhaust all possibilities, so
+The amplitudes themselves are not probabilities: they are complex,
+and they can cancel each other, as the two paths of the filter
+experiment did. Their squared magnitudes are probabilities. Two
+outcomes must exhaust all possibilities, so
 
 $$
 |\alpha_u|^2 + |\alpha_d|^2 = 1,
@@ -301,6 +379,12 @@ The simplest vector satisfying the first fact:
 $$
 |r\rangle = \frac{1}{\sqrt 2} |u\rangle + \frac{1}{\sqrt 2} |d\rangle.
 $$
+
+Any relative phase would satisfy it as well,
+$\tfrac{1}{\sqrt 2}(|u\rangle + e^{i\varphi}|d\rangle)$. Choosing
+$\varphi = 0$ fixes which horizontal direction we call $x$; the other
+values belong to the other horizontal directions, as the qubit post
+will show.
 
 For $|l\rangle$, the first fact allows any half-and-half combination,
 but the second pins it down (up to the usual freedom, discussed just below):
@@ -755,6 +839,16 @@ rather than postulated.
   Minimum*. Basic Books, 2014 — lecture 1's vector-space interlude and
   lecture 2's representation of spin states are this post's spine;
   [free video course](https://theoreticalminimum.com/courses/quantum-mechanics/2012/winter).
+- R. P. Feynman, R. B. Leighton, M. Sands. *The Feynman Lectures on
+  Physics*, vol. III, chapter 5,
+  ["Spin One"](https://www.feynmanlectures.caltech.edu/III_05.html):
+  the end of §5-4 "Base states" and §5-5 "Interfering amplitudes" are
+  the filter experiment of this post, done with spin-one atoms and
+  three beams (Russian edition: vol. 8, chapter 3, §§4–5, experiments
+  (3.14)–(3.17)).
+- J. S. Bell, "On the problem of hidden variables in quantum mechanics",
+  *Reviews of Modern Physics* 38, 447 (1966) — a classical model with a
+  hidden variable that reproduces every measurement on a single spin.
 - The [Quantum Sense](https://www.youtube.com/@quantumsensechannel)
   series, *Maths of Quantum Mechanics* — videos 2–4 and 6 cover kets,
   inner products, Hilbert spaces, and bras; the "outcome objects"
