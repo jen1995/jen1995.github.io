@@ -211,12 +211,22 @@ tell us that answer. Whatever the "state" of a quantum system is, it is
 not a list of answers we can read off. It is something that *generates*
 answers, with probabilities, and is changed by the very act of asking.
 
-Could the electron carry its answer along $x$ before the measurement
-along $x$, an answer we simply do not know, so that the apparatus
-reports it rather than makes it? These three experiments cannot tell.
-The question has a definite answer, but it needs two electrons instead
-of one, and it comes much later on this road, in the post on
-entanglement.
+Did the electron have its answer along $x$ before the measurement,
+unknown to us, the way a coin under a cup has a side before the cup is
+lifted? Or does the answer appear only at the measurement, at random?
+Both pictures give the same random readings, and for one electron no
+experiment can tell them apart.
+
+![Two pictures of a random reading: on the left the answer is already there, like a coin under a cup, and measuring lifts the cup; on the right there is no answer yet, and measuring tosses the coin; both give the same sequence of readings](two_pictures.png)
+
+With two electrons the question moves into the laboratory. The first
+picture, together with the assumption that nothing travels faster than
+light, limits how strongly the readings of two distant electrons can
+agree: this limit is
+[Bell's inequality](https://en.wikipedia.org/wiki/Bell%27s_theorem).
+Quantum mechanics predicts that the limit is broken, and experiments
+break it. We will work this out in the post on entanglement, much
+later on this road.
 
 ## The wishlist
 
