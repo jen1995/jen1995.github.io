@@ -11,19 +11,19 @@ INK="#0b0b0b"; SEC="#52514e"; GREY="#8a8983"; FAINT="#c9c8c2"; LIGHT="#e4e2dc"; 
 plt.rcParams.update({"font.family":"DejaVu Sans","font.size":13,"text.color":INK})
 D="/Users/eelistr/git_repos/my_blog/content/quantum/states-are-vectors/"
 
-def stacked(ax,x,parts,w=0.55):
+def stacked(ax,x,parts,w=0.84):
     b=0
     for v,c,t in parts:
         ax.bar([x],[v],bottom=[b],width=w,color=c,edgecolor=BG,lw=2)
-        if t: ax.text(x,b+v/2,t,ha="center",va="center",fontsize=13,color="white" if c!=LIGHT else SEC)
+        if t: ax.text(x,b+v/2,t,ha="center",va="center",fontsize=11,color="white" if c!=LIGHT else SEC,linespacing=1.5)
         b+=v
 
-def bars(fname,title,sub,cols,legend,ylab):
-    fig=plt.figure(figsize=(8.4,5.0),facecolor=BG)
-    ax=fig.add_axes([0.1,0.2,0.62,0.6]); ax.set_facecolor(BG)
+def bars(fname,title,sub,cols,legend,ylab,width=10.0):
+    fig=plt.figure(figsize=(width,5.2),facecolor=BG)
+    ax=fig.add_axes([0.08,0.2,0.64,0.6]); ax.set_facecolor(BG)
     for k,(lab,parts) in enumerate(cols):
         stacked(ax,k,parts); ax.text(k,-0.05,lab,ha="center",va="top",fontsize=11.5,color=SEC)
-    ax.set_xlim(-0.6,len(cols)-0.4); ax.set_ylim(0,1.0)
+    ax.set_xlim(-0.55,len(cols)-0.45); ax.set_ylim(0,1.0)
     ax.set_xticks([]); ax.set_yticks([0,0.5,1]); ax.set_yticklabels(["0","½","1"])
     for sp in ("top","right","bottom"): ax.spines[sp].set_visible(False)
     ax.spines["left"].set_color(GREY); ax.tick_params(colors=SEC)
@@ -37,18 +37,18 @@ def bars(fname,title,sub,cols,legend,ylab):
 
 # 1. a mixture, in general
 bars("mixture_abstract.png","a mixture: probabilities of the ways add",
-     "the coloured part is the probability that the outcome happens; it can only grow",
-     [("only way 1\nopen",[(0.3,BLUE,"0.3"),(0.7,LIGHT,"0.7")]),
-      ("only way 2\nopen",[(0.2,ORANGE,"0.2"),(0.8,LIGHT,"0.8")]),
-      ("both ways\nopen",[(0.3,BLUE,"0.3"),(0.2,ORANGE,"0.2"),(0.5,LIGHT,"0.5")])],
-     [(BLUE,"happens by way 1"),(ORANGE,"happens by way 2"),(LIGHT,"does not happen")],
+     "the coloured part is $P(A)$, the sum of the terms of the open ways; it can only grow",
+     [("only way 1\nopen",[(0.3,BLUE,"$P(1)\\,P(A\\mid 1)$\n$= 0.3$"),(0.7,LIGHT,"$P(\\mathrm{not}\\ A)$\n$= 0.7$")]),
+      ("only way 2\nopen",[(0.2,ORANGE,"$P(2)\\,P(A\\mid 2)$\n$= 0.2$"),(0.8,LIGHT,"$P(\\mathrm{not}\\ A)$\n$= 0.8$")]),
+      ("both ways\nopen",[(0.3,BLUE,"$P(1)\\,P(A\\mid 1)$\n$= 0.3$"),(0.2,ORANGE,"$P(2)\\,P(A\\mid 2)$\n$= 0.2$"),(0.5,LIGHT,"$P(\\mathrm{not}\\ A)$\n$= 0.5$")])],
+     [(BLUE,"$A$ happens by way 1"),(ORANGE,"$A$ happens by way 2"),(LIGHT,"$A$ does not happen")],
      "probability")
 
 # 2. what a mixture predicts for the filter experiment
 bars("mixture_prediction.png","what a mixture predicts",
      "of the electrons leaving the first filter",
-     [("path $-1$\nblocked",[(0.25,BLUE,"¼"),(0.75,LIGHT,"¾")]),
-      ("both paths\nopen",[(0.25,BLUE,"¼"),(0.25,ORANGE,"¼"),(0.5,LIGHT,"½")])],
+     [("path $-1$\nblocked",[(0.25,BLUE,"$P(+1)\\,P(\\mathrm{pass}\\mid {+1})$\n= ½ · ½ = ¼"),(0.75,LIGHT,"$P(\\mathrm{not\\ pass})$\n= ¾")]),
+      ("both paths\nopen",[(0.25,BLUE,"$P(+1)\\,P(\\mathrm{pass}\\mid {+1})$\n= ¼"),(0.25,ORANGE,"$P(-1)\\,P(\\mathrm{pass}\\mid {-1})$\n= ¼"),(0.5,LIGHT,"$P(\\mathrm{not\\ pass})$\n= ½")])],
      [(BLUE,"reach the counter by path $+1$"),(ORANGE,"reach the counter by path $-1$"),(LIGHT,"do not reach it")],
      "probability")
 
