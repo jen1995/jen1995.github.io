@@ -51,6 +51,8 @@ probability is the sum of the two contributions, each of them
 nonnegative. Opening one more way for it to happen can only make it
 more likely.
 
+![A mixture: the probabilities of the two paths, a quarter each, add up to one half; every contribution is nonnegative, so a second path can only add](mixture_bars.png)
+
 **Amplitudes, the way waves add.** When two waves on water meet at a
 point, their heights add: a crest plus a crest makes a higher crest,
 and a crest plus an equal trough makes calm water. What the wave
@@ -63,7 +65,7 @@ ways are added, and the probability is the square of the sum. Two ways
 can then cancel, and opening one more way can make an outcome *less*
 likely.
 
-![Two ways to blend: in a mixture the probabilities of the two paths, a quarter each, add up to one half; with amplitudes the two paths contribute waves of opposite sign, plus one half and minus one half, which add up to zero, and the probability, the square of the sum, is zero](two_ways.png)
+![Amplitudes add like waves: the two paths contribute waves of opposite sign, with amplitudes plus one half and minus one half; a crest meets a trough, the sum is zero, and so is the probability, the square of the sum](amplitude_waves.png)
 
 **The experiment that decides.** Feynman describes it with a beam of
 atoms and filters, in chapter 5 of the third volume of his lectures;
