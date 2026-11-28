@@ -37,13 +37,16 @@ An electron prepared with $+1$ along $z$ and measured along $x$ gives
 half $+1$ and half $-1$. The words "half and half" can be read in two
 ways, and the first one is the familiar one.
 
-**A mixture.** Each electron goes one definite way, and we only do not
-know which; the weights are probabilities. This is the coin under a
-cup of the [first post](/quantum/the-apparatus-and-the-arrow/#what-exactly-broke).
-In a mixture, probabilities of alternatives add: if something can
-happen by way of one alternative or another, its probability is the
-sum of the two contributions, each of them nonnegative. Opening one
-more way for it to happen can only make it more likely.
+**A mixture.** Each electron goes one definite way, and the weights
+are the probabilities of the ways. It does not matter when the way is
+chosen: in advance, like the side of a coin under a cup, or at random
+at the moment the beam splits, like a coin tossed — the two pictures of
+the [first post](/quantum/the-apparatus-and-the-arrow/#what-exactly-broke).
+In both, each electron goes one way, and probabilities of alternatives
+add: if something can happen by way of one alternative or another, its
+probability is the sum of the two contributions, each of them
+nonnegative. Opening one more way for it to happen can only make it
+more likely.
 
 **The experiment that decides.** Feynman describes it with a beam of
 atoms and filters, in chapter 5 of the third volume of his lectures;
