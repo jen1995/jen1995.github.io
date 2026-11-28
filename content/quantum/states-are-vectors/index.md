@@ -3,7 +3,7 @@ title: "States Are Vectors"
 date: 2026-09-06
 draft: false
 tags: ["quantum", "math"]
-summary: "The wreckage of the last post demanded a state object that blends outcomes with weights. We build one — inside the smallest quantum system there is — and discover that the blueprint was linear algebra all along: kets, inner products, bras, and one theorem of Riesz."
+summary: "The wreckage of the last post demanded a state object that blends outcomes with weights. One more experiment decides how they blend: with amplitudes that can cancel, not with probabilities. We build that object inside the smallest quantum system there is, and the blueprint is linear algebra: kets, inner products, bras, and one theorem of Riesz."
 math: true
 weight: 48
 aliases: ["/posts/states-are-vectors/"]
@@ -14,7 +14,9 @@ experiments and wrote down a wishlist over the wreckage of classical
 measurement. Item 1 asked for a *state object* — one mathematical thing
 per electron, carrying all possible outcomes with probabilities
 attached. Item 2 asked for a way to *blend* definite outcomes into
-states, with weights. Today we build both.
+states, with weights, and the three experiments did not say how the
+blending works. So this post starts with one more experiment, which
+decides it, and then builds both items.
 
 The strategy is borrowed from Susskind and Friedman (see the references
 below), and it is the same strategy this blog used for the Fourier
@@ -22,7 +24,8 @@ road: build the machinery inside the smallest example that exhibits
 everything, and only then say the general words. Our smallest example
 is ready — the spin from the last post, a system with exactly two
 outcomes per measurement. Every abstract move we make will be checkable
-against experiments we have already run.
+against experiments: the three of the last post and the one that opens
+this post.
 
 One honesty note before we start, in the spirit of this road's rigor
 policy: everything in this post is proved for *finite-dimensional*
@@ -32,7 +35,6 @@ rather than pretend the difficulties do not exist.
 
 ## Two ways to blend
 
-Item 2 of the wishlist asked for a way to blend outcomes with weights.
 An electron prepared with $+1$ along $z$ and measured along $x$ gives
 half $+1$ and half $-1$. The words "half and half" can be read in two
 ways, and the first one is the familiar one.
@@ -74,7 +76,7 @@ $\tfrac12 \cdot \tfrac12 + \tfrac12 \cdot \tfrac12 = \tfrac12$, and
 the observed number is $0$. Opening the second path took the count
 from a quarter down to nothing.
 
-**What the numbers demand.** Probabilities are nonnegative, and adding
+**The other way: amplitudes.** Probabilities are nonnegative, and adding
 them can never give less. What adds along the two paths must therefore
 be numbers that can cancel: one path contributes $+\tfrac12$, the
 other $-\tfrac12$, the two sum to zero, and the probability is computed
@@ -800,8 +802,9 @@ The wishlist, revisited:
 1. **A state object** — a unit vector $|\psi\rangle$ in a Hilbert
    space. ✓
 2. **A way to blend outcomes into states** — superposition with
-   complex amplitudes; probabilities are squared magnitudes, subject
-   to the promised derivation. ✓
+   complex amplitudes, not a mixture: the filter experiment showed that
+   what adds along two paths can cancel. Probabilities are squared
+   magnitudes, subject to the promised derivation. ✓
 3. **Measurable quantities as mathematical actors** — each axis donated
    a basis, but the *quantity itself* (spin along $\hat n$) still has no object
    of its own. That is the observables post, two stops ahead.
