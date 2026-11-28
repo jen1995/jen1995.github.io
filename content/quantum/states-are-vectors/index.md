@@ -41,12 +41,10 @@ half $+1$ and half $-1$. The words "half and half" can be read in two
 ways.
 
 **A mixture.** Each electron goes one definite way, and the weights
-are the probabilities of the ways. It does not matter when the way is
-chosen: in advance, like the side of a coin under a cup, or at random
-at the moment the beam splits, like a coin tossed — the two pictures of
-the [first post](/quantum/the-apparatus-and-the-arrow/#what-exactly-broke).
-In both, each electron goes one way, and probabilities of alternatives
-add: if something can happen by way of one alternative or another, its
+are the probabilities of the ways; whether the way is fixed in advance
+or chosen at random when the beam splits makes no difference.
+Probabilities of alternatives then add: if something can happen by way
+of one alternative or another, its
 probability is the sum of the two contributions, each of them
 nonnegative. Opening one more way for it to happen can only make it
 more likely.
