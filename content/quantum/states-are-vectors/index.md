@@ -47,13 +47,13 @@ carries, its energy, goes with the
 waves can cancel, and a second wave can leave a point calmer than one
 wave alone.
 
-Amplitudes treat the ways of an electron like these waves. Each way contributes a number that can be negative (later also
-complex), called a **probability amplitude**; the amplitudes of the
+![Amplitudes add like the heights of waves: when a crest meets a crest the waves add up, when a crest meets an equal trough they cancel](waves_abstract.png)
+
+Amplitudes treat the ways of an electron like these waves. Each way
+contributes a number that can be negative (later also complex), called a **probability amplitude**; the amplitudes of the
 ways are added, and the probability is the square of the sum. Two ways
 can then cancel, and opening one more way can make an outcome *less*
 likely.
-
-![Amplitudes add like the heights of waves: when a crest meets a crest the waves add up, when a crest meets an equal trough they cancel](waves_abstract.png)
 
 **The experiment that decides.** Feynman describes it with a beam of
 atoms and filters, in chapter 5 of the third volume of his lectures;
