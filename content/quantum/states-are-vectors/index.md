@@ -354,7 +354,8 @@ geometry:
   because the number under the root is positive;
 - two kets are **orthogonal** if $\langle \phi | \psi \rangle = 0$.
 
-## What the geometry means physically
+<a id="what-the-geometry-means-physically"></a>
+## What the inner product means physically
 
 Here is where the mathematics clicks onto the experiments. Two
 readings, both fixed by the last post.
@@ -867,7 +868,9 @@ The wishlist, revisited:
    axis gives a basis, but the quantity itself, the spin along
    $\hat n$, has no object of its own.
 4. **Measurement as an operation on states** — not yet.
-5. **Geometry must enter** — not yet. The $y$ axis shows that real
+5. **Geometry must enter** — not yet. The geometry built here is that
+   of the state space; the geometry of the lab, its directions and the
+   cosine between them, has not entered. The $y$ axis shows that real
    amplitudes are not enough, but how a direction in the lab becomes a
    state is still open.
 
