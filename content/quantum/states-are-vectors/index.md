@@ -45,10 +45,9 @@ and a crest plus an equal trough makes calm water. What the wave
 carries, its energy, goes with the
 [*square* of the height](https://en.wikipedia.org/wiki/Wave_power#Energy_and_energy_flux). So two
 waves can cancel, and a second wave can leave a point calmer than one
-wave alone. Feynman opens his volume on quantum mechanics with this
-experiment, water waves passing two holes, and then repeats it with
-electrons ([vol. III, §1-3](https://www.feynmanlectures.caltech.edu/III_01.html#Ch1-S3)). In the second reading the ways of the electron behave like
-this. Each way contributes a number that can be negative (later also
+wave alone.
+
+Amplitudes treat the ways of an electron like these waves. Each way contributes a number that can be negative (later also
 complex), called a **probability amplitude**; the amplitudes of the
 ways are added, and the probability is the square of the sum. Two ways
 can then cancel, and opening one more way can make an outcome *less*
