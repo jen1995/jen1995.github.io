@@ -103,8 +103,6 @@ $$
 
 but the observed number is $0$.
 
-![What a mixture predicts for the electrons leaving the first filter: with the −1 path blocked, a quarter reach the counter by the +1 path and three quarters do not; with both paths open, a quarter by each path, one half in all, and one half do not](mixture_prediction.png)
-
 **What the amplitudes predict.** The two paths contribute the
 amplitudes $+\tfrac12$ and $-\tfrac12$ (where these numbers come from
 is [computed below](#filter-amplitudes), once the states of the $x$
