@@ -45,7 +45,9 @@ and a crest plus an equal trough makes calm water. What the wave
 carries, its energy, goes with the
 [*square* of the height](https://en.wikipedia.org/wiki/Wave_power#Energy_and_energy_flux). So two
 waves can cancel, and a second wave can leave a point calmer than one
-wave alone. In the second reading the ways of the electron behave like
+wave alone. Feynman opens his volume on quantum mechanics with this
+experiment, water waves passing two holes, and then repeats it with
+electrons ([vol. III, §1-3](https://www.feynmanlectures.caltech.edu/III_01.html#Ch1-S3)). In the second reading the ways of the electron behave like
 this. Each way contributes a number that can be negative (later also
 complex), called a **probability amplitude**; the amplitudes of the
 ways are added, and the probability is the square of the sum. Two ways
@@ -880,7 +882,10 @@ rather than postulated.
   lecture 2's representation of spin states are this post's spine;
   [free video course](https://theoreticalminimum.com/courses/quantum-mechanics/2012/winter).
 - R. P. Feynman, R. B. Leighton, M. Sands. *The Feynman Lectures on
-  Physics*, vol. III, chapter 5,
+  Physics*, vol. III, chapter 1,
+  ["Quantum Behavior"](https://www.feynmanlectures.caltech.edu/III_01.html):
+  §1-3 "An experiment with waves", the intensity of a water wave as the
+  square of its height, $I_{12} = |h_1 + h_2|^2$, Eq. (1.2); chapter 5,
   ["Spin One"](https://www.feynmanlectures.caltech.edu/III_05.html):
   the end of §5-4 "Base states" and §5-5 "Interfering amplitudes" are
   the filter experiment of this post, done with spin-one atoms and
