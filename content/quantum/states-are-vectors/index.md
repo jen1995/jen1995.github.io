@@ -49,10 +49,12 @@ wave alone.
 
 ![Amplitudes add like the heights of waves: when a crest meets a crest the waves add up, when a crest meets an equal trough they cancel](waves_abstract.png)
 
-Amplitudes treat the ways of an electron like these waves. Each way
-contributes a number that can be negative, called a **probability
-amplitude**: $a_1$ for way 1 and $a_2$ for way 2. The amplitudes of the
-ways are added, and the probability is the square of the sum:
+Amplitudes treat the ways of an electron like these waves, and the
+simplest picture of an amplitude is an arrow. Each way contributes an
+arrow, its **probability amplitude**; the arrows of the ways are added
+head to tail, like vectors, and the probability is the squared length
+of the sum. When the arrows lie on one line, each of them is a number
+with a sign, $a_1$ for way 1 and $a_2$ for way 2, and
 
 $$
 P(A) = (a_1 + a_2)^2 = a_1^2 + a_2^2 + 2\, a_1 a_2 .
@@ -60,23 +62,25 @@ $$
 
 The first two terms are the probabilities of the ways alone, the same
 sum as in a mixture. The third, the **interference term**, is new, and
-it is negative when $a_1$ and $a_2$ have opposite signs; with
-$a_2 = -a_1$ the whole probability is zero. Opening one more way can
-then make an outcome *less* likely.
+it is negative when the arrows point in opposite directions; with
+$a_2 = -a_1$ the sum and the probability are zero. Opening one more way
+can then make an outcome *less* likely.
 
-Later the amplitudes will be complex numbers. A complex number carries
-a size and a phase, as on the
+![Amplitudes as arrows, added head to tail: pointing the same way they make a long sum; pointing in opposite directions they cancel and the probability is zero; at an angle δ the squared length of the sum is given by the law of cosines](amplitude_arrows.png)
+
+In general the arrows can point anywhere in a plane. An arrow in the
+plane is a complex number, with a size and a phase, as on the
 [Fourier road](/fourier/fourier-series-to-spectrogram-part-1/#the-exponential-form),
-and the square becomes the squared magnitude:
+and the squared length of the sum is given by the
+[law of cosines](https://en.wikipedia.org/wiki/Law_of_cosines):
 
 $$
 |a_1 + a_2|^2 = |a_1|^2 + |a_2|^2 + 2\, |a_1|\, |a_2| \cos\delta ,
 $$
 
-where $\delta$ is the difference of the two phases. This is the rule
-for two sinusoids of one frequency, shifted by $\delta$: at
-$\delta = 0$ a crest meets a crest, at $\delta = \pi$ a crest meets a
-trough.
+where $\delta$ is the angle between the two arrows. The same rule adds
+two sinusoids of one frequency shifted by $\delta$: at $\delta = 0$ a
+crest meets a crest, at $\delta = \pi$ a crest meets a trough.
 
 **The experiment that decides.** Feynman describes it with a beam of
 atoms and filters, in chapter 5 of the third volume of his lectures;
@@ -122,9 +126,9 @@ match the experiment.
 
 ![What amplitudes predict: the two paths to the counter contribute waves of opposite sign, with amplitudes plus one half and minus one half; a crest meets a trough, the sum is zero, and so is the probability](amplitude_waves.png)
 
-So the weights of a blend are amplitudes, not probabilities. Objects
-that are added with weights that can cancel are vectors, and this is
-why the state will be a vector.
+So the weights of a blend are amplitudes, not probabilities: arrows
+that are added like vectors, with the probability as the squared length
+of the sum. This is why the state will be a vector.
 
 **What this experiment does not settle.** It rules out one particular
 mixture: the picture in which each electron goes one definite way
@@ -913,6 +917,10 @@ rather than postulated.
   the filter experiment of this post, done with spin-one atoms and
   three beams (Russian edition: vol. 8, chapter 3, §§4–5, experiments
   (3.14)–(3.17)).
+- R. P. Feynman. *QED: The Strange Theory of Light and Matter*.
+  Princeton University Press, 1985 — amplitudes drawn as little arrows,
+  added head to tail, with the probability as the square of the final
+  arrow; the picture of this post's opening.
 - J. S. Bell, "On the problem of hidden variables in quantum mechanics",
   *Reviews of Modern Physics* 38, 447 (1966) — a classical model with a
   hidden variable that reproduces every measurement on a single spin.
