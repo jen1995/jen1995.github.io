@@ -25,24 +25,19 @@ An electron prepared with $+1$ along $z$ and measured along $x$ gives
 half $+1$ and half $-1$. The words "half and half" can be read in two
 ways.
 
-**A mixture.** Each electron goes one definite way, and the weights
-are the probabilities of the ways; whether the way is fixed in advance
-or chosen at random when the beam splits makes no difference.
-Probabilities of alternatives then add: if something can happen by way
-of one alternative or another, its
-probability is the sum of the two contributions, each of them
-nonnegative. In formulas this is the
-[law of total probability](https://en.wikipedia.org/wiki/Law_of_total_probability):
-for an outcome $A$ that happens by way 1 or by way 2,
+**A mixture.** Each electron goes one definite way, fixed in advance
+or chosen at random when the beam splits, and the weights are the
+probabilities of the ways. An outcome $A$ that can happen by way 1 or
+by way 2 then has, by the
+[law of total probability](https://en.wikipedia.org/wiki/Law_of_total_probability),
 
 $$
 P(A) = P(1)\, P(A \mid 1) + P(2)\, P(A \mid 2) ,
 $$
 
 where $P(1)$ is the probability of taking way 1 and $P(A \mid 1)$ the
-probability of $A$ for an electron that took it. Every factor is
-nonnegative, so opening one more way for $A$ to happen can only make it
-more likely.
+probability of $A$ for an electron that took it. Every term is
+nonnegative, so opening one more way can only make $A$ more likely.
 
 ![A mixture: an outcome happens by way 1 with probability 0.3, by way 2 with probability 0.2, and with both ways open with probability 0.5; every bar adds up to one, and opening a way can only enlarge the part where the outcome happens](mixture_abstract.png)
 
