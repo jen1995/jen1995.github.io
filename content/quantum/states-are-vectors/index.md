@@ -49,9 +49,10 @@ trough makes calm water.
 ![Amplitudes add like the heights of waves: when a crest meets a crest the waves add up, when a crest meets an equal trough they cancel](waves_abstract.png)
 
 In the same way, let each way of the electron contribute a number that
-can be negative, the analogue of the height of a wave. It is called
-the **probability amplitude** of the way. The amplitudes of the ways
-add, and the probability is the square of the sum:
+can be negative, called the **probability amplitude** of the way. The
+amplitude plays the part of the height of a wave, and the probability
+plays the part of its energy: the amplitudes of the ways add, and the
+probability is the square of the sum,
 
 $$
 P(A) = (a_1 + a_2)^2 = a_1^2 + a_2^2 + 2\, a_1 a_2 .
