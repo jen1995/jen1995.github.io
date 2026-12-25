@@ -144,9 +144,8 @@ vector.
 
 ## From outcomes to objects
 
-From now on we work with vectors, and a vector is written as a
-combination of basis vectors. For the spin the basis vectors are the
-outcomes of a measurement. The apparatus pointed along $z$
+We start with the states that a measurement prepares. The apparatus
+pointed along $z$
 can prepare exactly two states: the one that answers $+1$ (we called it
 *up*) and the one that answers $-1$ (*down*). Let us give each of them a
 mathematical symbol:
