@@ -115,6 +115,8 @@ experiment three:
   successive steps do, so the amplitude of a path has size
   $\tfrac{1}{\sqrt 2} \cdot \tfrac{1}{\sqrt 2} = \tfrac12$.
 
+![The two steps of each path: step 1 from the first filter into the path, step 2 from the path through the last filter; each step has probability one half and an amplitude of size one over root two, and the amplitude of a path, the product of its two steps, has size one half](path_steps.png)
+
 With one path blocked, one amplitude is left, and it matches the
 experiment:
 
