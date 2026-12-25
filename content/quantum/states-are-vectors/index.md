@@ -39,8 +39,8 @@ where $P(1)$ is the probability of taking way 1 and $P(A \mid 1)$ the
 probability of $A$ for an electron that took it. Every term is
 nonnegative, so opening one more way can only make $A$ more likely.
 
-**Amplitudes, the way waves add.** When two waves on water meet at a
-point, their heights add: a crest plus a crest makes a higher crest,
+**Amplitudes.** The second reading follows the rule by which waves
+add. When two waves on water meet at a point, their heights add: a crest plus a crest makes a higher crest,
 and a crest plus an equal trough makes calm water. What the wave
 carries, its energy, goes with the
 [*square* of the height](https://en.wikipedia.org/wiki/Wave_power#Energy_and_energy_flux). So two
