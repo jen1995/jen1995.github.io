@@ -49,11 +49,13 @@ wave alone.
 
 ![Amplitudes add like the heights of waves: when a crest meets a crest the waves add up, when a crest meets an equal trough they cancel](waves_abstract.png)
 
-Amplitudes treat the ways of an electron like these waves, and the
-simplest picture of an amplitude is an arrow. Each way contributes an
-arrow, its **probability amplitude**; the arrows of the ways are added
-head to tail, like vectors, and the probability is the squared length
-of the sum. When the arrows lie on one line, each of them is a number
+Amplitudes treat the ways of an electron like these waves. Each way
+contributes an arrow, its **probability amplitude**. The word has two
+uses: for a wave, the amplitude usually means the size of the
+oscillation, the length of the arrow alone; in quantum mechanics it
+names the whole arrow, its length together with its direction. The
+arrows of the ways are added head to tail, like vectors, and the
+probability is the squared length of the sum. When the arrows lie on one line, each of them is a number
 with a sign, $a_1$ for way 1 and $a_2$ for way 2, and
 
 $$
