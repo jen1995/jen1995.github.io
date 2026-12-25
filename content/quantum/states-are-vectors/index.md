@@ -103,14 +103,35 @@ $$
 
 but the observed number is $0$.
 
-**What the amplitudes predict.** The two paths contribute the
-amplitudes $+\tfrac12$ and $-\tfrac12$ (where these numbers come from
-is [computed below](#filter-amplitudes), once the states of the $x$
-axis are found; here only their signs matter). With one
-path blocked the amplitude is $\tfrac12$ and the probability is
-$(\tfrac12)^2 = \tfrac14$. With both open the amplitudes add to
-$\tfrac12 - \tfrac12 = 0$, and so does the probability. Both numbers
-match the experiment.
+**What the amplitudes predict.** Each path has two steps: from the
+first filter into the path, and from the path through the last filter.
+The sizes of the amplitudes follow from the same two numbers of
+experiment three:
+
+- each step happens with probability $\tfrac12$, and a probability is
+  the square of an amplitude, so the amplitude of a step has size
+  $\tfrac{1}{\sqrt 2}$;
+- amplitudes of successive steps multiply, as probabilities of
+  successive steps do, so the amplitude of a path has size
+  $\tfrac{1}{\sqrt 2} \cdot \tfrac{1}{\sqrt 2} = \tfrac12$.
+
+With one path blocked, one amplitude is left, and it matches the
+experiment:
+
+$$
+P(\text{pass}) = \big( \tfrac12 \big)^2 = \tfrac14 .
+$$
+
+With both paths open, the observed $0$ tells us that the two amplitudes
+have opposite signs:
+
+$$
+P(\text{pass}) = \big( \tfrac12 - \tfrac12 \big)^2 = 0 .
+$$
+
+No choice of probabilities lets a mixture reach $0$; amplitudes reach
+it with one choice of sign. That sign is not a fit: the states of the
+$x$ axis, found further below, [produce it](#filter-amplitudes).
 
 ![What amplitudes predict: the two paths to the counter contribute waves of opposite sign, with amplitudes plus one half and minus one half; a crest meets a trough, the sum is zero, and so is the probability](amplitude_waves.png)
 
