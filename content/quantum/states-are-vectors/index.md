@@ -144,9 +144,12 @@ vector.
 
 ## From outcomes to objects
 
-The apparatus pointed along $z$ can prepare exactly two states: the one
-that answers $+1$ (we called it *up*) and the one that answers $-1$
-(*down*). Let us give each of them a mathematical symbol:
+If the amplitudes are to be coordinates, we must first say what they are
+coordinates along: which objects the amplitudes weigh. For the spin
+these are the outcomes of a measurement. The apparatus pointed along $z$
+can prepare exactly two states: the one that answers $+1$ (we called it
+*up*) and the one that answers $-1$ (*down*). Let us give each of them a
+mathematical symbol:
 
 $$
 \text{up} \; \mapsto \; |u\rangle, \qquad \text{down} \; \mapsto \; |d\rangle.
