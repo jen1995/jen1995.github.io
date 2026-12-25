@@ -131,14 +131,14 @@ a vector: the amplitudes as its coordinates, the probability as a
 squared length. The next section takes up this suggestion and makes
 the state a vector.
 
-**What this experiment does not settle.** It rules out one particular
-mixture: the picture in which each electron goes one definite way
-through the apparatus. It does not rule out every picture with a
-hidden answer. For a single spin there is a cleverer classical model,
-built by John Bell in 1966, in which the hidden quantity is not the
-path; it reproduces every reading of one electron, this experiment
-included. Two electrons rule it out, as the first post promised:
-that is the post on entanglement.
+**What this experiment does not settle.** The experiment rules out the
+picture in which each electron goes one definite way through the
+apparatus. A hidden answer of another kind survives it. In 1966 John
+Bell built a classical model of a single spin in which the hidden
+quantity is not the path, and the model gives the same readings as
+quantum mechanics in every experiment with one electron, this one
+included. Ruling it out takes two electrons, in the post on
+entanglement.
 
 Mixtures do not disappear from quantum mechanics either. A beam that
 comes straight from a hot oven is a real mixture: each electron is in
