@@ -39,8 +39,6 @@ where $P(1)$ is the probability of taking way 1 and $P(A \mid 1)$ the
 probability of $A$ for an electron that took it. Every term is
 nonnegative, so opening one more way can only make $A$ more likely.
 
-![A mixture: an outcome happens by way 1 with probability 0.3, by way 2 with probability 0.2, and with both ways open with probability 0.5; every bar adds up to one, and opening a way can only enlarge the part where the outcome happens](mixture_abstract.png)
-
 **Amplitudes, the way waves add.** When two waves on water meet at a
 point, their heights add: a crest plus a crest makes a higher crest,
 and a crest plus an equal trough makes calm water. What the wave

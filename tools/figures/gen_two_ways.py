@@ -1,6 +1,5 @@
 # -*- coding: utf-8 -*-
 # States Are Vectors: two ways to blend.
-#   mixture_abstract.png   — at the definition of a mixture: probabilities of ways add, every bar sums to one
 #   waves_abstract.png     — at the definition of amplitudes: crest + crest, crest + trough
 #   mixture_prediction.png — what a mixture predicts for the filter experiment
 #   amplitude_waves.png    — what amplitudes predict for the filter experiment
@@ -34,15 +33,6 @@ def bars(fname,title,sub,cols,legend,ylab,width=10.0):
     fig.text(0.5,0.93,title,ha="center",fontsize=14.5,fontweight="bold")
     fig.text(0.5,0.86,sub,ha="center",fontsize=12,color=SEC)
     fig.savefig(D+fname,dpi=160,bbox_inches="tight",facecolor=BG); plt.close(fig)
-
-# 1. a mixture, in general
-bars("mixture_abstract.png","a mixture: probabilities of the ways add",
-     "the coloured part is $P(A)$, the sum of the terms of the open ways; it can only grow",
-     [("only way 1 open\n$P(A) = 0.3$",[(0.3,BLUE,"$P(1)\\,P(A\\mid 1)$\n$= 0.3$"),(0.7,LIGHT,"$1 - P(A)$\n$= 0.7$")]),
-      ("only way 2 open\n$P(A) = 0.2$",[(0.2,ORANGE,"$P(2)\\,P(A\\mid 2)$\n$= 0.2$"),(0.8,LIGHT,"$1 - P(A)$\n$= 0.8$")]),
-      ("both ways open\n$P(A) = 0.5$",[(0.3,BLUE,"$P(1)\\,P(A\\mid 1)$\n$= 0.3$"),(0.2,ORANGE,"$P(2)\\,P(A\\mid 2)$\n$= 0.2$"),(0.5,LIGHT,"$1 - P(A)$\n$= 0.5$")])],
-     [(BLUE,"$A$ happens by way 1"),(ORANGE,"$A$ happens by way 2"),(LIGHT,"$A$ does not happen")],
-     "probability")
 
 # 2. what a mixture predicts for the filter experiment
 bars("mixture_prediction.png","what a mixture predicts",
