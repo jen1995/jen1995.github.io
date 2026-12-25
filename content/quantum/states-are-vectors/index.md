@@ -124,13 +124,6 @@ mixture reach $0$; amplitudes reach it with opposite signs. That sign
 is not a fit: the states of the $x$ axis, found further below,
 [produce it](#filter-amplitudes).
 
-So the mixture of paths fails, and amplitudes account for both numbers
-of the experiment. From here on we blend with amplitudes: numbers that
-add, with the probability given by their square. Such numbers suggest
-a vector: the amplitudes as its coordinates, the probability as a
-squared length. The next section takes up this suggestion and makes
-the state a vector.
-
 **What this experiment does not settle.** The experiment rules out the
 picture in which each electron goes one definite way through the
 apparatus. It does not rule out every classical model in which the
@@ -142,6 +135,12 @@ hidden quantity is not the path, and it gives the same readings as
 quantum mechanics in every experiment with one electron, this one
 included. Ruling it out takes two electrons, in the post on
 entanglement.
+
+From here on we blend with amplitudes: numbers that add, with the
+probability given by their square. Such numbers suggest a vector: the
+amplitudes as its coordinates, the probability as a squared length.
+The next section takes up this suggestion and makes the state a
+vector.
 
 ## From outcomes to objects
 
@@ -157,11 +156,9 @@ The half-bracket notation $|\cdot\rangle$ is Dirac's; an object written
 this way is called a **ket**. For now a ket is just a label — the
 content will come from the operations we allow.
 
-And the operation we need is dictated by the filter experiment. The
-state must blend definite outcomes with weights that are added and can
-cancel. Mathematics has a structure whose entire job is this kind of
-blending: a *vector space*, where objects can be added and scaled. So
-here is the decision that this whole road rests on:
+Kets are to be blended with amplitudes, and the structure whose job is
+this kind of blending is a *vector space*, where objects can be added
+and scaled. So here is the decision that this whole road rests on:
 
 **States are vectors. A general state is a linear combination of
 outcome states:**
@@ -185,8 +182,9 @@ one space.
 ![Each outcome gets its own object; the state is a weighted blend of the two](outcomes_to_vectors.png)
 
 One more design decision hides in the fine print: the weights are
-**complex numbers**. We cannot motivate that yet — no experiment of the
-last post forces it — so we flag it as a debt: when we reach the qubit
+**complex numbers**. We cannot motivate that yet — no experiment so far
+forces it, and the amplitudes of the filter experiment are real — so we
+flag it as a debt: when we reach the qubit
 post, the three experimental axes $z$, $x$, $y$ together will leave no
 room for real weights. For now, take "complex" on credit and notice
 only that nothing below becomes harder because of it.
@@ -867,8 +865,11 @@ The wishlist, revisited:
    magnitudes, subject to the promised derivation. ✓
 3. **Measurable quantities as mathematical actors** — each axis donated
    a basis, but the *quantity itself* (spin along $\hat n$) still has no object
-   of its own. That is the observables post, two stops ahead.
-4. **Measurement as an operation on states** — same address.
+   of its own. That is
+   [*Heisenberg's Table: Where the Matrices and the Born Rule Come From*](/quantum/heisenbergs-table/)
+   and [*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/).
+4. **Measurement as an operation on states** — that is
+   [*What a Measurement Does*](/quantum/what-a-measurement-does/).
 5. **Geometry must enter** — the $y$-axis states have already
    whispered that complex numbers are unavoidable; the full dictionary
    between lab directions and state space is the Bloch sphere post.
