@@ -59,8 +59,7 @@ $$
 
 The first two terms are what a mixture would give. The third can be
 negative, and with $a_2 = -a_1$ the probability is zero: opening one
-more way can make an outcome *less* likely. (Later the amplitudes will
-be complex numbers, and the square becomes the squared magnitude.)
+more way can make an outcome *less* likely.
 
 **The experiment that decides.** Feynman describes it with a beam of
 atoms and filters, in chapter 5 of the third volume of his lectures;
