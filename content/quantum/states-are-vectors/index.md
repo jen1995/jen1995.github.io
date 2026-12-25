@@ -139,8 +139,6 @@ entanglement.
 From here on we blend with amplitudes: numbers that add, with the
 probability given by their square. Such numbers suggest a vector: the
 amplitudes as its coordinates, the probability as a squared length.
-The next section takes up this suggestion and makes the state a
-vector.
 
 ## From outcomes to objects
 
