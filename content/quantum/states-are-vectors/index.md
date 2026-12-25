@@ -124,8 +124,6 @@ mixture reach $0$; amplitudes reach it with opposite signs. That sign
 is not a fit: the states of the $x$ axis, found further below,
 [produce it](#filter-amplitudes).
 
-![What amplitudes predict: the two paths to the counter contribute waves of opposite sign, with amplitudes plus one half and minus one half; a crest meets a trough, the sum is zero, and so is the probability](amplitude_waves.png)
-
 So the weights of a blend are amplitudes, not probabilities: numbers
 that add, with the probability given by their square. Numbers like
 these behave as the coordinates of a vector, and the probability as a
