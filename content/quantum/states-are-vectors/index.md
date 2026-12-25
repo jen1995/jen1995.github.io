@@ -73,10 +73,10 @@ here it is retold for our spin. Three devices stand in a row.
 3. A filter that passes only the electrons with $-1$ along $z$.
 
 Count the electrons that come out of the first filter and reach the
-end. With the $-1$ path of the middle apparatus blocked, a quarter of
-them do. With both paths open, none of them do.
+end. With both paths of the middle apparatus open, none of them do.
+With the $-1$ path blocked, a quarter do.
 
-![The filter experiment for the spin: a filter for +1 along z, an apparatus along x whose two beams are brought together again, a filter for −1 along z; with one path blocked a quarter of the electrons reach the counter, with both paths open none do](filters_interference.png)
+![The filter experiment for the spin: a filter for +1 along z, an apparatus along x whose two beams are brought together again, a filter for −1 along z; with both paths open no electron reaches the counter, with one path blocked a quarter do](filters_interference.png)
 
 **What the mixture predicts.** Each electron inside the middle
 apparatus takes one of the two paths. By the first post's experiment
