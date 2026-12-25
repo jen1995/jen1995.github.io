@@ -103,26 +103,25 @@ $$
 
 but the observed number is $0$.
 
-**What the amplitudes predict.** With the $-1$ path blocked, a quarter
-of the electrons pass. A probability is the square of an amplitude, so
-the amplitude of the open path has size $\tfrac12$:
+**What the amplitudes predict.** Let $a_1$ and $a_2$ be the amplitudes
+of the $+1$ and $-1$ paths. With both paths open they add, and the
+observed $0$ says that they cancel, $a_2 = -a_1$:
 
 $$
-P(\text{pass}) = \big( \tfrac12 \big)^2 = \tfrac14 .
+P(\text{pass}) = (a_1 + a_2)^2 = 0 .
 $$
 
-Blocking the other path instead gives the same quarter, so the other
-amplitude has size $\tfrac12$ as well. With both paths open the two
-amplitudes add, and there are two possibilities: with equal signs the
-probability is $(\tfrac12 + \tfrac12)^2 = 1$, with opposite signs it is
+With the $-1$ path blocked only $a_1$ is left, and the observed quarter
+fixes its size:
 
 $$
-P(\text{pass}) = \big( \tfrac12 - \tfrac12 \big)^2 = 0 ,
+P(\text{pass}) = a_1^2 = \tfrac14 , \qquad |a_1| = \tfrac12 .
 $$
 
-the observed number. No choice of probabilities lets a mixture reach
-$0$; amplitudes reach it with opposite signs. That sign is not a fit:
-the states of the $x$ axis, found further below,
+So the paths carry the amplitudes $+\tfrac12$ and $-\tfrac12$, and both
+numbers of the experiment come out. No choice of probabilities lets a
+mixture reach $0$; amplitudes reach it with opposite signs. That sign
+is not a fit: the states of the $x$ axis, found further below,
 [produce it](#filter-amplitudes).
 
 ![What amplitudes predict: the two paths to the counter contribute waves of opposite sign, with amplitudes plus one half and minus one half; a crest meets a trough, the sum is zero, and so is the probability](amplitude_waves.png)
