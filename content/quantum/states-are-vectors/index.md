@@ -144,9 +144,9 @@ vector.
 
 ## From outcomes to objects
 
-We start with the states that a measurement prepares. The apparatus
-pointed along $z$
-can prepare exactly two states: the one that answers $+1$ (we called it
+Let us now develop the suggestion that the state is a vector. We start
+with the states that a measurement prepares. The apparatus pointed
+along $z$ can prepare exactly two states: the one that answers $+1$ (we called it
 *up*) and the one that answers $-1$ (*down*). Let us give each of them a
 mathematical symbol:
 
