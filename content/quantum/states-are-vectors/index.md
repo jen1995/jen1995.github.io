@@ -124,10 +124,11 @@ mixture reach $0$; amplitudes reach it with opposite signs. That sign
 is not a fit: the states of the $x$ axis, found further below,
 [produce it](#filter-amplitudes).
 
-So the weights of a blend are amplitudes, not probabilities: numbers
-that add, with the probability given by their square. Numbers like
-these behave as the coordinates of a vector, and the probability as a
-squared length. This is why the state will be a vector.
+So the mixture of paths fails, and amplitudes account for both numbers
+of the experiment. From here on we blend with amplitudes: numbers that
+add, with the probability given by their square. Numbers like these
+behave as the coordinates of a vector, and the probability as a squared
+length. This is why the state will be a vector.
 
 **What this experiment does not settle.** It rules out one particular
 mixture: the picture in which each electron goes one definite way
