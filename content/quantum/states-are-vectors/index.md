@@ -143,12 +143,6 @@ quantum mechanics in every experiment with one electron, this one
 included. Ruling it out takes two electrons, in the post on
 entanglement.
 
-Mixtures do not disappear from quantum mechanics either. A beam that
-comes straight from a hot oven is a real mixture: each electron is in
-some state, and we do not know which. Such beams have their own
-mathematical object, the density matrix, which a later post introduces.
-Until then every state is one that an apparatus has prepared.
-
 ## From outcomes to objects
 
 The apparatus pointed along $z$ can prepare exactly two states: the one
