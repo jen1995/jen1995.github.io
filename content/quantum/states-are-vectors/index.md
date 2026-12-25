@@ -39,50 +39,28 @@ where $P(1)$ is the probability of taking way 1 and $P(A \mid 1)$ the
 probability of $A$ for an electron that took it. Every term is
 nonnegative, so opening one more way can only make $A$ more likely.
 
-**Amplitudes.** The second reading follows the rule by which waves
-add. When two waves on water meet at a point, their heights add: a crest plus a crest makes a higher crest,
-and a crest plus an equal trough makes calm water. What the wave
-carries, its energy, goes with the
-[*square* of the height](https://en.wikipedia.org/wiki/Wave_power#Energy_and_energy_flux). So two
-waves can cancel, and a second wave can leave a point calmer than one
-wave alone.
+**Amplitudes.** The second reading copies the way waves add. When two
+waves on water meet, their heights add, and the energy at that point
+goes with the
+[square of the summed height](https://en.wikipedia.org/wiki/Wave_power#Energy_and_energy_flux):
+a crest meeting a crest makes a big wave, a crest meeting an equal
+trough makes calm water.
 
 ![Amplitudes add like the heights of waves: when a crest meets a crest the waves add up, when a crest meets an equal trough they cancel](waves_abstract.png)
 
-Amplitudes treat the ways of an electron like these waves. Each way
-contributes an arrow, its **probability amplitude**. The word has two
-uses: for a wave, the amplitude usually means the size of the
-oscillation, the length of the arrow alone; in quantum mechanics it
-names the whole arrow, its length together with its direction. The
-arrows of the ways are added head to tail, like vectors, and the
-probability is the squared length of the sum. When the arrows lie on one line, each of them is a number
-with a sign, $a_1$ for way 1 and $a_2$ for way 2, and
+In the same way, let each way of the electron contribute a number that
+can be negative, the analogue of the height of a wave. It is called
+the **probability amplitude** of the way. The amplitudes of the ways
+add, and the probability is the square of the sum:
 
 $$
 P(A) = (a_1 + a_2)^2 = a_1^2 + a_2^2 + 2\, a_1 a_2 .
 $$
 
-The first two terms are the probabilities of the ways alone, the same
-sum as in a mixture. The third, the **interference term**, is new, and
-it is negative when the arrows point in opposite directions; with
-$a_2 = -a_1$ the sum and the probability are zero. Opening one more way
-can then make an outcome *less* likely.
-
-![Amplitudes as arrows, added head to tail: pointing the same way they make a long sum; pointing in opposite directions they cancel and the probability is zero; at an angle δ the squared length of the sum is given by the law of cosines](amplitude_arrows.png)
-
-In general the arrows can point anywhere in a plane. An arrow in the
-plane is a complex number, with a size and a phase, as on the
-[Fourier road](/fourier/fourier-series-to-spectrogram-part-1/#the-exponential-form),
-and the squared length of the sum is given by the
-[law of cosines](https://en.wikipedia.org/wiki/Law_of_cosines):
-
-$$
-|a_1 + a_2|^2 = |a_1|^2 + |a_2|^2 + 2\, |a_1|\, |a_2| \cos\delta ,
-$$
-
-where $\delta$ is the angle between the two arrows. The same rule adds
-two sinusoids of one frequency shifted by $\delta$: at $\delta = 0$ a
-crest meets a crest, at $\delta = \pi$ a crest meets a trough.
+The first two terms are what a mixture would give. The third can be
+negative, and with $a_2 = -a_1$ the probability is zero: opening one
+more way can make an outcome *less* likely. (Later the amplitudes will
+be complex numbers, and the square becomes the squared magnitude.)
 
 **The experiment that decides.** Feynman describes it with a beam of
 atoms and filters, in chapter 5 of the third volume of his lectures;
@@ -128,9 +106,10 @@ match the experiment.
 
 ![What amplitudes predict: the two paths to the counter contribute waves of opposite sign, with amplitudes plus one half and minus one half; a crest meets a trough, the sum is zero, and so is the probability](amplitude_waves.png)
 
-So the weights of a blend are amplitudes, not probabilities: arrows
-that are added like vectors, with the probability as the squared length
-of the sum. This is why the state will be a vector.
+So the weights of a blend are amplitudes, not probabilities: numbers
+that add, with the probability given by their square. Numbers like
+these behave as the coordinates of a vector, and the probability as a
+squared length. This is why the state will be a vector.
 
 **What this experiment does not settle.** It rules out one particular
 mixture: the picture in which each electron goes one definite way
@@ -919,10 +898,6 @@ rather than postulated.
   the filter experiment of this post, done with spin-one atoms and
   three beams (Russian edition: vol. 8, chapter 3, §§4–5, experiments
   (3.14)–(3.17)).
-- R. P. Feynman. *QED: The Strange Theory of Light and Matter*.
-  Princeton University Press, 1985 — amplitudes drawn as little arrows,
-  added head to tail, with the probability as the square of the final
-  arrow; the picture of this post's opening.
 - J. S. Bell, "On the problem of hidden variables in quantum mechanics",
   *Reviews of Modern Physics* 38, 447 (1966) — a classical model with a
   hidden variable that reproduces every measurement on a single spin.
