@@ -126,9 +126,10 @@ is not a fit: the states of the $x$ axis, found further below,
 
 So the mixture of paths fails, and amplitudes account for both numbers
 of the experiment. From here on we blend with amplitudes: numbers that
-add, with the probability given by their square. Numbers like these
-behave as the coordinates of a vector, and the probability as a squared
-length. This is why the state will be a vector.
+add, with the probability given by their square. Such numbers suggest
+a vector: the amplitudes as its coordinates, the probability as a
+squared length. The next section takes up this suggestion and makes
+the state a vector.
 
 **What this experiment does not settle.** It rules out one particular
 mixture: the picture in which each electron goes one definite way
