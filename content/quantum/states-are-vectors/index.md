@@ -42,7 +42,8 @@ nonnegative, so opening one more way can only make $A$ more likely.
 **Amplitudes, the way waves add.** When two waves on water meet at a
 point, their heights add: a crest plus a crest makes a higher crest,
 and a crest plus an equal trough makes calm water. What the wave
-carries, its energy, goes with the *square* of the height. So two
+carries, its energy, goes with the
+[*square* of the height](https://en.wikipedia.org/wiki/Wave_power#Energy_and_energy_flux). So two
 waves can cancel, and a second wave can leave a point calmer than one
 wave alone. In the second reading the ways of the electron behave like
 this. Each way contributes a number that can be negative (later also
