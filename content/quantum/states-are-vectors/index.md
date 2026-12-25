@@ -50,10 +50,33 @@ wave alone.
 ![Amplitudes add like the heights of waves: when a crest meets a crest the waves add up, when a crest meets an equal trough they cancel](waves_abstract.png)
 
 Amplitudes treat the ways of an electron like these waves. Each way
-contributes a number that can be negative (later also complex), called a **probability amplitude**; the amplitudes of the
-ways are added, and the probability is the square of the sum. Two ways
-can then cancel, and opening one more way can make an outcome *less*
-likely.
+contributes a number that can be negative, called a **probability
+amplitude**: $a_1$ for way 1 and $a_2$ for way 2. The amplitudes of the
+ways are added, and the probability is the square of the sum:
+
+$$
+P(A) = (a_1 + a_2)^2 = a_1^2 + a_2^2 + 2\, a_1 a_2 .
+$$
+
+The first two terms are the probabilities of the ways alone, the same
+sum as in a mixture. The third, the **interference term**, is new, and
+it is negative when $a_1$ and $a_2$ have opposite signs; with
+$a_2 = -a_1$ the whole probability is zero. Opening one more way can
+then make an outcome *less* likely.
+
+Later the amplitudes will be complex numbers. A complex number carries
+a size and a phase, as on the
+[Fourier road](/fourier/fourier-series-to-spectrogram-part-1/#the-exponential-form),
+and the square becomes the squared magnitude:
+
+$$
+|a_1 + a_2|^2 = |a_1|^2 + |a_2|^2 + 2\, |a_1|\, |a_2| \cos\delta ,
+$$
+
+where $\delta$ is the difference of the two phases. This is the rule
+for two sinusoids of one frequency, shifted by $\delta$: at
+$\delta = 0$ a crest meets a crest, at $\delta = \pi$ a crest meets a
+trough.
 
 **The experiment that decides.** Feynman describes it with a beam of
 atoms and filters, in chapter 5 of the third volume of his lectures;
