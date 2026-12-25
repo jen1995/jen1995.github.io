@@ -103,37 +103,27 @@ $$
 
 but the observed number is $0$.
 
-**What the amplitudes predict.** Each path has two steps: from the
-first filter into the path, and from the path through the last filter.
-The sizes of the amplitudes follow from the same two numbers of
-experiment three:
-
-- each step happens with probability $\tfrac12$, and a probability is
-  the square of an amplitude, so the amplitude of a step has size
-  $\tfrac{1}{\sqrt 2}$;
-- amplitudes of successive steps multiply, as probabilities of
-  successive steps do, so the amplitude of a path has size
-  $\tfrac{1}{\sqrt 2} \cdot \tfrac{1}{\sqrt 2} = \tfrac12$.
-
-![The two steps of each path: step 1 from the first filter into the path, step 2 from the path through the last filter; each step has probability one half and an amplitude of size one over root two, and the amplitude of a path, the product of its two steps, has size one half](path_steps.png)
-
-With one path blocked, one amplitude is left, and it matches the
-experiment:
+**What the amplitudes predict.** With the $-1$ path blocked, a quarter
+of the electrons pass. A probability is the square of an amplitude, so
+the amplitude of the open path has size $\tfrac12$:
 
 $$
 P(\text{pass}) = \big( \tfrac12 \big)^2 = \tfrac14 .
 $$
 
-With both paths open, the observed $0$ tells us that the two amplitudes
-have opposite signs:
+Blocking the other path instead gives the same quarter, so the other
+amplitude has size $\tfrac12$ as well. With both paths open the two
+amplitudes add, and there are two possibilities: with equal signs the
+probability is $(\tfrac12 + \tfrac12)^2 = 1$, with opposite signs it is
 
 $$
-P(\text{pass}) = \big( \tfrac12 - \tfrac12 \big)^2 = 0 .
+P(\text{pass}) = \big( \tfrac12 - \tfrac12 \big)^2 = 0 ,
 $$
 
-No choice of probabilities lets a mixture reach $0$; amplitudes reach
-it with one choice of sign. That sign is not a fit: the states of the
-$x$ axis, found further below, [produce it](#filter-amplitudes).
+the observed number. No choice of probabilities lets a mixture reach
+$0$; amplitudes reach it with opposite signs. That sign is not a fit:
+the states of the $x$ axis, found further below,
+[produce it](#filter-amplitudes).
 
 ![What amplitudes predict: the two paths to the counter contribute waves of opposite sign, with amplitudes plus one half and minus one half; a crest meets a trough, the sum is zero, and so is the probability](amplitude_waves.png)
 
