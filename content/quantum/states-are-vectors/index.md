@@ -19,21 +19,6 @@ states, with weights, and the three experiments did not say how the
 blending works. So this post starts with one more experiment, which
 decides it, and then builds both items.
 
-The strategy is borrowed from Susskind and Friedman (see the references
-below), and it is the same strategy this blog used for the Fourier
-road: build the machinery inside the smallest example that exhibits
-everything, and only then say the general words. Our smallest example
-is ready — the spin from the last post, a system with exactly two
-outcomes per measurement. Every abstract move we make will be checkable
-against experiments: the three of the last post and the one that opens
-this post.
-
-One honesty note before we start, in the spirit of this road's rigor
-policy: everything in this post is proved for *finite-dimensional*
-spaces. The infinite-dimensional analogues are true but harder; we
-will flag each such point and put the references in collapsible cuts
-rather than pretend the difficulties do not exist.
-
 ## Two ways to blend
 
 An electron prepared with $+1$ along $z$ and measured along $x$ gives
