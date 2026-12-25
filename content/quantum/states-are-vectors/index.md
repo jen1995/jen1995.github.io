@@ -79,14 +79,23 @@ With the $-1$ path blocked, a quarter do.
 ![The filter experiment for the spin: a filter for +1 along z, an apparatus along x whose two beams are brought together again, a filter for −1 along z; with both paths open no electron reaches the counter, with one path blocked a quarter do](filters_interference.png)
 
 **What the mixture predicts.** Each electron inside the middle
-apparatus takes one of the two paths. By the first post's
+apparatus takes one of the two paths. The first post's
 [experiment three](/quantum/the-apparatus-and-the-arrow/#experiment-three-turning-the-arrow)
-it takes either path half the time, $P(+1) = P(-1) = \tfrac12$,
-and from either path the last filter, at $90°$ to it, passes half the
-electrons: $P(\text{pass} \mid +1) = P(\text{pass} \mid -1) = \tfrac12$.
-With one path blocked only one term of the law of total probability is
-left, $\tfrac12 \cdot \tfrac12 = \tfrac14$, as observed. With both
-open,
+gives the two numbers we need:
+
+- the electron takes each path half the time,
+  $P(+1) = P(-1) = \tfrac12$;
+- from either path, the last filter, at $90°$ to it, passes half the
+  electrons, $P(\text{pass} \mid +1) = P(\text{pass} \mid -1) = \tfrac12$.
+
+With one path blocked, only one term of the law of total probability is
+left, and it matches the experiment:
+
+$$
+P(\text{pass}) = \tfrac12 \cdot \tfrac12 = \tfrac14 .
+$$
+
+With both paths open, the two terms add:
 
 $$
 P(\text{pass}) = \tfrac12 \cdot \tfrac12 + \tfrac12 \cdot \tfrac12 = \tfrac12 ,
