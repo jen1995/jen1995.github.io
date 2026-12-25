@@ -860,19 +860,16 @@ The wishlist, revisited:
 1. **A state object** — a unit vector $|\psi\rangle$ in a Hilbert
    space. ✓
 2. **A way to blend outcomes into states** — superposition with
-   complex amplitudes, not a mixture: the filter experiment showed that
-   what adds along two paths can cancel. Probabilities are squared
-   magnitudes, subject to the promised derivation. ✓
-3. **Measurable quantities as mathematical actors** — each axis donated
-   a basis, but the *quantity itself* (spin along $\hat n$) still has no object
-   of its own. That is
-   [*Heisenberg's Table: Where the Matrices and the Born Rule Come From*](/quantum/heisenbergs-table/)
-   and [*Observables Are Hermitian Operators*](/quantum/observables-are-hermitian-operators/).
-4. **Measurement as an operation on states** — that is
-   [*What a Measurement Does*](/quantum/what-a-measurement-does/).
-5. **Geometry must enter** — the $y$-axis states have already
-   whispered that complex numbers are unavoidable; the full dictionary
-   between lab directions and state space is the Bloch sphere post.
+   complex amplitudes, not a mixture: in the filter experiment the
+   amplitudes of the two paths cancel. That the probabilities are the
+   squared magnitudes is still taken on credit. ✓
+3. **Measurable quantities as mathematical actors** — not yet. Each
+   axis gives a basis, but the quantity itself, the spin along
+   $\hat n$, has no object of its own.
+4. **Measurement as an operation on states** — not yet.
+5. **Geometry must enter** — not yet. The $y$ axis shows that real
+   amplitudes are not enough, but how a direction in the lab becomes a
+   state is still open.
 
 ## Onward
 
