@@ -133,11 +133,10 @@ the state a vector.
 
 **What this experiment does not settle.** The experiment rules out the
 picture in which each electron goes one definite way through the
-apparatus. A hidden answer of another kind survives it. In 1966 John
-Bell built a classical model of a single spin in which the hidden
-quantity is not the path, and the model gives the same readings as
-quantum mechanics in every experiment with one electron, this one
-included. Ruling it out takes two electrons, in the post on
+apparatus, but not every classical model with a hidden answer. In 1966
+John Bell built one for a single spin in which the hidden quantity is
+not the path, and it gives the same readings as quantum mechanics in
+every experiment with one electron, this one included. Ruling it out takes two electrons, in the post on
 entanglement.
 
 Mixtures do not disappear from quantum mechanics either. A beam that
